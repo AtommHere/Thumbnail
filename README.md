@@ -1,7 +1,5 @@
-# Atom Thumbnail Portfolio
+# Atomm Portfolio
 
-This repository contains the public static portfolio for GitHub Pages.
+Static GitHub Pages export of the React portfolio. The `data/` JSON files provide project, creator, and review content when the local API is unavailable.
 
-The local admin panel and Node backend are intentionally not included. They remain private on the owner’s PC at `http://127.0.0.1:4174` and `http://127.0.0.1:4173`.
-
-GitHub Pages serves a static snapshot. Content changes made in the local admin panel continue to update the local portfolio immediately, but they require a separate publish step before appearing on GitHub Pages.
+SEO files: `/robots.txt`, `/sitemap.xml`, and `/404.html`.
