@@ -493,3 +493,15 @@ if (hireCta && 'IntersectionObserver' in window) {
   }, { threshold: 0 });
   galleryObserver.observe(viewport);
 }
+if (!reducedMotion.matches) {
+  const loadDecorativeBackground = () => {
+    const stylesheet = document.createElement('link');
+    stylesheet.rel = 'stylesheet';
+    stylesheet.href = './assets/background.css';
+    stylesheet.onload = () => import('./assets/background.js').catch(() => {});
+    stylesheet.onerror = () => import('./assets/background.js').catch(() => {});
+    document.head.append(stylesheet);
+  };
+  if ('requestIdleCallback' in window) requestIdleCallback(loadDecorativeBackground, { timeout: 2200 });
+  else setTimeout(loadDecorativeBackground, 1200);
+}
