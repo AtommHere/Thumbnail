@@ -293,7 +293,7 @@ const animateViews = () => {
     return;
   }
   const startedAt = performance.now();
-  const duration = 1800;
+  const duration = 1000;
   const step = now => {
     const progress = Math.min(1, (now - startedAt) / duration);
     const eased = 1 - Math.pow(1 - progress, 3);
