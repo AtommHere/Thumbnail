@@ -43,7 +43,7 @@ function createTile() {
   const button = document.createElement('button');
   button.className = 'project-tile';
   const image = document.createElement('img');
-  image.alt = '';
+        image.alt = 'Minecraft thumbnail design by Atomm';
   image.decoding = 'async';
   image.draggable = false;
   const caption = document.createElement('span');
@@ -105,6 +105,9 @@ function paint() {
         tile.button.dataset.project = index;
         tile.button.setAttribute('aria-label', `View ${project.title}`);
         tile.image.src = project.image;
+        tile.image.alt = project.title.toLowerCase() === 'untitled thumbnail'
+          ? 'Minecraft thumbnail design by Atomm'
+          : `${project.title} — Minecraft thumbnail by Atomm`;
         tile.category.textContent = `MINECRAFT\n${project.kind.toUpperCase()}`;
       }
       const left = px - cardWidth / 2, right = px + cardWidth / 2;
