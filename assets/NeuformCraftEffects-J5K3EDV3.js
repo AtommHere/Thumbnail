@@ -1,17 +1,4 @@
-import {
-  require_jsx_runtime,
-  require_react
-} from "./chunk-N6UGQIPG.js";
-import {
-  __toESM
-} from "./chunk-JSBRDJBE.js";
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/NeuformCraftEffects.js
-var import_jsx_runtime = __toESM(require_jsx_runtime(), 1);
-var import_react = __toESM(require_react(), 1);
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/aeonix-ember-storm.html.js
-var e = `<!DOCTYPE html>
+import{b as h,c as R,d as M}from"./chunk-O4OECIKR.js";var f=h(M(),1),A=h(R(),1);var u=`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -476,10 +463,7 @@ var e = `<!DOCTYPE html>
         })();
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/aura-ui-fluid.html.js
-var t = `<!doctype html>
+</html>`;var b=`<!doctype html>
 <html lang="en"><head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -898,10 +882,7 @@ var t = `<!doctype html>
         });
     <\/script>
 
-</body></html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/glassblown-neon.html.js
-var n = `<!doctype html>
+</body></html>`;var v=`<!doctype html>
 <html lang="en-GB">
 <head>
   <meta charset="utf-8">
@@ -1345,10 +1326,7 @@ var n = `<!doctype html>
   <\/script>
 </body>
 </html>
-`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/julian-vance-nebula.html.js
-var n2 = `<!DOCTYPE html>
+`;var w=`<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -1672,10 +1650,7 @@ var n2 = `<!DOCTYPE html>
     })();
   <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/kinetic-lathe-certificate.html.js
-var n3 = `<!doctype html>
+</html>`;var y=`<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -2251,10 +2226,7 @@ var n3 = `<!doctype html>
 <\/script>
 </body>
 </html>
-`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/lumina-weavers-cloth.html.js
-var n4 = `<!DOCTYPE html>
+`;var k=`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -2623,10 +2595,7 @@ var n4 = `<!DOCTYPE html>
         })();
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/nexus-unified-flow.html.js
-var e2 = `<!DOCTYPE html>
+</html>`;var _=`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -2907,105 +2876,7 @@ var e2 = `<!DOCTYPE html>
         });
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/NeuformCraftEffects.js
-var u = {
-  hue: 0,
-  saturation: 1,
-  brightness: 1
-};
-var n5 = {
-  neon: {
-    title: "Animated neon typography",
-    source: n,
-    background: (e3) => e3 === "light" ? "#f4f4f2" : "#090909",
-    targets: [{ selector: "#board", role: "ui", width: "1040px" }],
-    presentation: "animated-typography"
-  },
-  luminaWeaversCloth: {
-    title: "Woven Cloth kinetic textile",
-    source: n4,
-    background: "#16090b",
-    targets: [{ selector: "body > div.fixed.inset-0.overflow-hidden.z-0", role: "background" }],
-    presentation: "woven-cloth-label"
-  },
-  julianVanceNebula: {
-    title: "Julian Vance nebula background",
-    source: n2,
-    background: "#09090b",
-    targets: [{ selector: "#bg-canvas", role: "background" }]
-  },
-  fluid: {
-    title: "Aura UI fluid background",
-    source: t,
-    background: "#030306",
-    targets: [{ selector: "#bg-canvas", role: "background" }]
-  },
-  nexusUnifiedFlow: {
-    title: "Nexus unified halftone flow",
-    source: e2,
-    background: "#000000",
-    targets: [{ selector: "#glcanvas", role: "background" }]
-  },
-  emberStorm: {
-    title: "Aeonix ember storm",
-    source: e,
-    background: "#080503",
-    targets: [{ selector: "#gl", role: "background" }]
-  },
-  engravedCertificate: {
-    title: "Kinetic Lathe certificate",
-    source: n3,
-    background: "#ded6c2",
-    targets: [{ selector: "#cert", role: "ui", width: "720px" }]
-  }
-};
-function d(e3, t2, o) {
-  return Math.min(o, Math.max(t2, e3));
-}
-function b(e3, t2, o) {
-  if (!e3.includes(t2))
-    throw new Error(`Neuform source adapter could not find: ${t2}`);
-  return e3.replace(t2, o);
-}
-function A(e3) {
-  return [
-    [
-      "return { t0: after + 5.6 + frnd() * 7.2, dur: total, segs: segs };",
-      "return { t0: after + 1.25 + frnd() * 1.75, dur: total, segs: segs };"
-    ],
-    ["if (!ev) ev = nextEvent(4.2);", "if (!ev) ev = nextEvent(0.55);"],
-    [
-      "cap = Math.min((W - W * 0.12) / blockW, (H - H * 0.18) / blockH);",
-      "cap = Math.min((W - W * 0.20) / blockW, (H - H * 0.28) / blockH);"
-    ],
-    ["var y0 = (H - blockH * cap) * 0.48;", "var y0 = (H - blockH * cap) / 2;"]
-  ].reduce(
-    (t2, [o, r]) => b(t2, o, r),
-    e3
-  );
-}
-function F(e3) {
-  return [
-    ["x.fillText('L\u2009W', W/2, 190);", "x.fillText('W\u2009C', W/2, 190);"],
-    ["x.fillText('\xB7 KYOTO \xB7', W/2, 246);", "x.fillText('\xB7 WOVEN CLOTH \xB7', W/2, 246);"],
-    ["x.fillText('LUMINA', W/2, 400);", "x.fillText('WOVEN', W/2, 400);"],
-    ["x.fillText('WEAVERS', W/2, 520);", "x.fillText('CLOTH', W/2, 520);"],
-    [
-      "x.fillText('K I N E T I C   T E X T I L E S   \xB7   2 0 2 4', W/2, 626);",
-      "x.fillText('T E X T I L E   S I M U L A T I O N', W/2, 626);"
-    ]
-  ].reduce(
-    (t2, [o, r]) => b(t2, o, r),
-    e3
-  );
-}
-function y(e3, t2) {
-  return typeof e3.background == "function" ? e3.background(t2) : e3.background;
-}
-function H(e3, t2) {
-  const o = JSON.stringify(e3.targets).replace(/</g, "\\u003c"), r = y(e3, t2), c = t2 === "light" ? "grayscale(1) invert(1) contrast(1.08)" : "grayscale(1) contrast(1.08)", s = e3.presentation === "animated-typography" ? `
+</html>`;var d={hue:0,saturation:1,brightness:1},r={neon:{title:"Animated neon typography",source:v,background:e=>e==="light"?"#f4f4f2":"#090909",targets:[{selector:"#board",role:"ui",width:"1040px"}],presentation:"animated-typography"},luminaWeaversCloth:{title:"Woven Cloth kinetic textile",source:k,background:"#16090b",targets:[{selector:"body > div.fixed.inset-0.overflow-hidden.z-0",role:"background"}],presentation:"woven-cloth-label"},julianVanceNebula:{title:"Julian Vance nebula background",source:w,background:"#09090b",targets:[{selector:"#bg-canvas",role:"background"}]},fluid:{title:"Aura UI fluid background",source:b,background:"#030306",targets:[{selector:"#bg-canvas",role:"background"}]},nexusUnifiedFlow:{title:"Nexus unified halftone flow",source:_,background:"#000000",targets:[{selector:"#glcanvas",role:"background"}]},emberStorm:{title:"Aeonix ember storm",source:u,background:"#080503",targets:[{selector:"#gl",role:"background"}]},engravedCertificate:{title:"Kinetic Lathe certificate",source:y,background:"#ded6c2",targets:[{selector:"#cert",role:"ui",width:"720px"}]}};function p(e,t,i){return Math.min(i,Math.max(t,e))}function E(e,t,i){if(!e.includes(t))throw new Error(`Neuform source adapter could not find: ${t}`);return e.replace(t,i)}function j(e){return[["return { t0: after + 5.6 + frnd() * 7.2, dur: total, segs: segs };","return { t0: after + 1.25 + frnd() * 1.75, dur: total, segs: segs };"],["if (!ev) ev = nextEvent(4.2);","if (!ev) ev = nextEvent(0.55);"],["cap = Math.min((W - W * 0.12) / blockW, (H - H * 0.18) / blockH);","cap = Math.min((W - W * 0.20) / blockW, (H - H * 0.28) / blockH);"],["var y0 = (H - blockH * cap) * 0.48;","var y0 = (H - blockH * cap) / 2;"]].reduce((t,[i,a])=>E(t,i,a),e)}function L(e){return[["x.fillText('L\u2009W', W/2, 190);","x.fillText('W\u2009C', W/2, 190);"],["x.fillText('\xB7 KYOTO \xB7', W/2, 246);","x.fillText('\xB7 WOVEN CLOTH \xB7', W/2, 246);"],["x.fillText('LUMINA', W/2, 400);","x.fillText('WOVEN', W/2, 400);"],["x.fillText('WEAVERS', W/2, 520);","x.fillText('CLOTH', W/2, 520);"],["x.fillText('K I N E T I C   T E X T I L E S   \xB7   2 0 2 4', W/2, 626);","x.fillText('T E X T I L E   S I M U L A T I O N', W/2, 626);"]].reduce((t,[i,a])=>E(t,i,a),e)}function S(e,t){return typeof e.background=="function"?e.background(t):e.background}function H(e,t){let i=JSON.stringify(e.targets).replace(/</g,"\\u003c"),a=S(e,t),s=t==="light"?"grayscale(1) invert(1) contrast(1.08)":"grayscale(1) contrast(1.08)",l=e.presentation==="animated-typography"?`
 @keyframes sf-neon-type-breathe {
   0%, 100% { transform: translate3d(0, 3px, 0) scale(0.988); opacity: 0.88; }
   45% { transform: translate3d(0, -3px, 0) scale(1); opacity: 1; }
@@ -3015,27 +2886,27 @@ function H(e3, t2) {
 #neon {
   transform-origin: 50% 52%;
   animation: sf-neon-type-breathe 5.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
-  filter: ${c};
+  filter: ${s};
   will-change: transform, opacity;
 }
 @media (prefers-reduced-motion: reduce) {
   #neon { animation: none !important; transform: none !important; opacity: 1 !important; }
 }
-` : "", l = `<style data-threeui-focus>
-html, body { width: 100% !important; height: 100% !important; min-height: 0 !important; margin: 0 !important; padding: 0 !important; overflow: hidden !important; background: ${r} !important; }
+`:"",c=`<style data-threeui-focus>
+html, body { width: 100% !important; height: 100% !important; min-height: 0 !important; margin: 0 !important; padding: 0 !important; overflow: hidden !important; background: ${a} !important; }
 body { position: relative !important; display: flex !important; align-items: center !important; justify-content: center !important; }
 body > * { visibility: hidden !important; }
 body[data-threeui-ready] > [data-threeui-role] { visibility: visible !important; }
 [data-threeui-residual] { display: none !important; }
 [data-threeui-role="background"] { position: fixed !important; inset: 0 !important; width: 100% !important; height: 100% !important; max-width: none !important; max-height: none !important; z-index: 0 !important; opacity: 1 !important; pointer-events: none !important; }
 [data-threeui-role="ui"] { position: relative !important; z-index: 1 !important; width: min(calc(100% - 32px), var(--threeui-target-width, 1040px)) !important; max-width: none !important; max-height: calc(100% - 32px) !important; margin: auto !important; overflow: auto !important; opacity: 1 !important; transform: none !important; filter: none !important; flex: none !important; box-sizing: border-box !important; }
-${s}
-</style>`, i = `<script data-threeui-focus>
+${l}
+</style>`,o=`<script data-threeui-focus>
 (function () {
   var isolated = false;
   function isolate() {
     if (isolated) return;
-    var specs = ${o};
+    var specs = ${i};
     var roots = [];
     specs.forEach(function (spec) {
       var element = document.querySelector(spec.selector);
@@ -3061,60 +2932,4 @@ ${s}
   else scheduleIsolation();
   window.addEventListener('load', isolate, { once: true });
 })();
-<\/script>`;
-  return (e3.presentation === "animated-typography" ? A(e3.source) : e3.presentation === "woven-cloth-label" ? F(e3.source) : e3.source).replace(/<\/head>/i, `${l}</head>`).replace(/<\/body>/i, `${i}</body>`);
-}
-function L({
-  definition: e3,
-  mode: t2 = "dark",
-  hue: o = u.hue,
-  saturation: r = u.saturation,
-  brightness: c = u.brightness,
-  className: s,
-  style: l
-}) {
-  const i = t2 === "light" ? "light" : "dark", m = y(e3, i), x = (0, import_react.useMemo)(() => H(e3, i), [e3, i]), p = d(o, -180, 180), f = d(r, 0, 2), h = d(c, 0.35, 1.65), v = p === 0 && f === 1 && h === 1 ? void 0 : `hue-rotate(${p}deg) saturate(${f}) brightness(${h})`;
-  return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
-    "iframe",
-    {
-      className: s,
-      "data-mode": i,
-      title: e3.title,
-      srcDoc: x,
-      sandbox: "allow-scripts",
-      loading: "eager",
-      style: {
-        display: "block",
-        width: "100%",
-        height: "100%",
-        border: 0,
-        background: m,
-        filter: v,
-        ...l
-      }
-    }
-  );
-}
-function a(e3) {
-  return function(o) {
-    return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(L, { ...o, definition: e3 });
-  };
-}
-var D = a(n5.neon);
-var R = a(n5.luminaWeaversCloth);
-var q = a(n5.julianVanceNebula);
-var J = a(n5.fluid);
-var K = a(n5.nexusUnifiedFlow);
-var X = a(n5.emberStorm);
-var _ = a(n5.engravedCertificate);
-
-export {
-  u,
-  D,
-  R,
-  q,
-  J,
-  K,
-  X,
-  _
-};
+<\/script>`;return(e.presentation==="animated-typography"?j(e.source):e.presentation==="woven-cloth-label"?L(e.source):e.source).replace(/<\/head>/i,`${c}</head>`).replace(/<\/body>/i,`${o}</body>`)}function W({definition:e,mode:t="dark",hue:i=d.hue,saturation:a=d.saturation,brightness:s=d.brightness,className:l,style:c}){let o=t==="light"?"light":"dark",T=S(e,o),C=(0,A.useMemo)(()=>H(e,o),[e,o]),x=p(i,-180,180),g=p(a,0,2),m=p(s,.35,1.65),P=x===0&&g===1&&m===1?void 0:`hue-rotate(${x}deg) saturate(${g}) brightness(${m})`;return(0,f.jsx)("iframe",{className:l,"data-mode":o,title:e.title,srcDoc:C,sandbox:"allow-scripts",loading:"eager",style:{display:"block",width:"100%",height:"100%",border:0,background:T,filter:P,...c}})}function n(e){return function(t){return(0,f.jsx)(W,{...t,definition:e})}}var J=n(r.neon),$=n(r.luminaWeaversCloth),Z=n(r.julianVanceNebula),Q=n(r.fluid),ee=n(r.nexusUnifiedFlow),te=n(r.emberStorm),ie=n(r.engravedCertificate);export{te as EmberStorm,ie as EngravedCertificate,Q as FluidFieldBackground,ee as HalftoneFlow,d as NEUFORM_CRAFT_DEFAULTS,Z as NebulaBackground,J as NeonTypography,$ as WovenCloth};

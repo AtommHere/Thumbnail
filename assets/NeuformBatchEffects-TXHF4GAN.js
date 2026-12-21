@@ -1,17 +1,4 @@
-import {
-  require_jsx_runtime,
-  require_react
-} from "./chunk-N6UGQIPG.js";
-import {
-  __toESM
-} from "./chunk-JSBRDJBE.js";
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/NeuformBatchEffects.js
-var import_jsx_runtime = __toESM(require_jsx_runtime(), 1);
-var import_react = __toESM(require_react(), 1);
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/constellation-field.html.js
-var n = `<!DOCTYPE html>
+import{b as O,c as he,d as ue}from"./chunk-O4OECIKR.js";var C=O(ue(),1),f=O(he(),1);var B=`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8" />
@@ -335,10 +322,7 @@ var n = `<!DOCTYPE html>
         });
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/particle-drift.html.js
-var n2 = `<!doctype html>
+</html>`;var D=`<!doctype html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -622,10 +606,7 @@ var n2 = `<!doctype html>
         });
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/particle-network.html.js
-var n3 = `<!DOCTYPE html>
+</html>`;var H=`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -885,10 +866,7 @@ var n3 = `<!DOCTYPE html>
         init();
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/flux-vortex.html.js
-var n4 = `<!DOCTYPE html>
+</html>`;var N=`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -1317,10 +1295,7 @@ var n4 = `<!DOCTYPE html>
         })();
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/portal-field.html.js
-var e = `<!DOCTYPE html>
+</html>`;var G=`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -1682,10 +1657,7 @@ var e = `<!DOCTYPE html>
         });
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/flow-field.html.js
-var n5 = `<!DOCTYPE html>
+</html>`;var W=`<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -1992,10 +1964,7 @@ const SimplexNoise = (function() {
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"216c03e5eb1b42998a91f716785010f9","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"><\/script>
 </body>
 </html>
-`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/amber-halftone.html.js
-var n6 = `<!DOCTYPE html>
+`;var Y=`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -2325,10 +2294,7 @@ var n6 = `<!DOCTYPE html>
         initHalftoneWebGL();
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/diagnostics-panel.html.js
-var t = `<!DOCTYPE html>
+</html>`;var z=`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -2714,10 +2680,7 @@ var t = `<!DOCTYPE html>
         });
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/signal-particles.html.js
-var t2 = `<!doctype html>
+</html>`;var $=`<!doctype html>
 <html lang="en" data-autofocus-guard-installed="1"><head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -2989,10 +2952,7 @@ var t2 = `<!doctype html>
         });
     <\/script>
 
-</body></html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/skeuomorphic-toggle.html.js
-var e2 = `<!DOCTYPE html>
+</body></html>`;var U=`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -3155,10 +3115,7 @@ var e2 = `<!DOCTYPE html>
         });
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/matrix-field.html.js
-var n7 = `<!DOCTYPE html>
+</html>`;var q=`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -3529,10 +3486,7 @@ var n7 = `<!DOCTYPE html>
         requestAnimationFrame(render);
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/gateway-flow.html.js
-var e3 = `<!DOCTYPE html>
+</html>`;var X=`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -3779,10 +3733,7 @@ var e3 = `<!DOCTYPE html>
         });
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/connectivity-graph.html.js
-var n8 = `<!DOCTYPE html>
+</html>`;var V=`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -4050,10 +4001,7 @@ var n8 = `<!DOCTYPE html>
         });
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/interface-lines.html.js
-var n9 = `<!DOCTYPE html>
+</html>`;var J=`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -4377,10 +4325,7 @@ var n9 = `<!DOCTYPE html>
         drawLines();
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/wireframe-forms.html.js
-var t3 = `<!DOCTYPE html>
+</html>`;var K=`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -4736,10 +4681,7 @@ var t3 = `<!DOCTYPE html>
         };
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/defense-lines.html.js
-var n10 = `<!DOCTYPE html>
+</html>`;var Z=`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -4970,10 +4912,7 @@ var n10 = `<!DOCTYPE html>
         }, 150);
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/override-grid.html.js
-var n11 = `<!DOCTYPE html>
+</html>`;var Q=`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -5230,10 +5169,7 @@ var n11 = `<!DOCTYPE html>
         }
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/topo-field.html.js
-var n12 = `<!DOCTYPE html>
+</html>`;var ee=`<!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
@@ -5530,58 +5466,7 @@ var n12 = `<!DOCTYPE html>
         }
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/NeuformBatchEffects.js
-var p = {
-  mode: "dark",
-  speed: 1,
-  size: 1,
-  gap: 2,
-  length: 1,
-  density: 1,
-  strokeWidth: 1,
-  opacity: 1,
-  hue: 0,
-  saturation: 1,
-  brightness: 1
-};
-var d = "#eef1f6";
-function m(e4, t4, r) {
-  return Math.min(r, Math.max(t4, e4));
-}
-function s(e4, t4, r = 1) {
-  return Math.max(r, Math.round(e4 * t4));
-}
-function he(e4) {
-  return e4 === "cylinders" || e4 === "sphere" ? e4 : "cube";
-}
-function g(e4, t4 = 3) {
-  const r = Number(e4).toFixed(t4);
-  return r.includes(".") ? r : `${r}.0`;
-}
-function fe(e4, t4 = "dark") {
-  return e4 == null ? t4 : e4 === "light" || e4 === 1 || e4 === "1" ? "light" : "dark";
-}
-function P() {
-  if (typeof document > "u" || typeof window > "u") return "dark";
-  const e4 = document.documentElement, t4 = e4.dataset.scheme ?? e4.dataset.theme;
-  return t4 === "light" || t4 === "dark" ? t4 : window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-}
-function we(e4) {
-  const [t4, r] = (0, import_react.useState)(P);
-  return (0, import_react.useEffect)(() => {
-    if (!e4 || typeof document > "u" || typeof window > "u") return;
-    const o = document.documentElement, i = window.matchMedia("(prefers-color-scheme: dark)"), a = () => r(P()), n13 = new MutationObserver(a);
-    return n13.observe(o, { attributes: true, attributeFilter: ["data-scheme", "data-theme"] }), i.addEventListener("change", a), a(), () => {
-      n13.disconnect(), i.removeEventListener("change", a);
-    };
-  }, [e4]), t4;
-}
-function z(e4, t4) {
-  return typeof e4 == "function" ? e4(t4) : e4;
-}
-var O = `
+</html>`;var d={mode:"dark",speed:1,size:1,gap:2,length:1,density:1,strokeWidth:1,opacity:1,hue:0,saturation:1,brightness:1},p="#eef1f6";function h(e,t,a){return Math.min(a,Math.max(t,e))}function c(e,t,a=1){return Math.max(a,Math.round(e*t))}function fe(e){return e==="cylinders"||e==="sphere"?e:"cube"}function u(e,t=3){let a=Number(e).toFixed(t);return a.includes(".")?a:`${a}.0`}function xe(e,t="dark"){return e==null?t:e==="light"||e===1||e==="1"?"light":"dark"}function te(){if(typeof document>"u"||typeof window>"u")return"dark";let e=document.documentElement,t=e.dataset.scheme??e.dataset.theme;return t==="light"||t==="dark"?t:window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}function me(e){let[t,a]=(0,f.useState)(te);return(0,f.useEffect)(()=>{if(!e||typeof document>"u"||typeof window>"u")return;let i=document.documentElement,s=window.matchMedia("(prefers-color-scheme: dark)"),r=()=>a(te()),n=new MutationObserver(r);return n.observe(i,{attributes:!0,attributeFilter:["data-scheme","data-theme"]}),s.addEventListener("change",r),r(),()=>{n.disconnect(),s.removeEventListener("change",r)}},[e]),t}function ie(e,t){return typeof e=="function"?e(t):e}var T=`
 [data-threeui-role="ui"].flex-grow {
   flex: none !important;
   width: min(calc(100% - 32px), var(--threeui-target-width, 360px)) !important;
@@ -5598,161 +5483,7 @@ var O = `
   width: 100% !important;
   height: 100% !important;
 }
-`;
-function C(e4, { mode: t4 }) {
-  let r = e4.replaceAll(
-    "time += 0.015;",
-    "time += 0.015 * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);"
-  );
-  return t4 === "light" && (r = r.replaceAll("ctx.fillStyle = '#020804';", `ctx.fillStyle = '${d}';`).replaceAll("rgba(52,211,153,", "rgba(4,120,87,")), r;
-}
-var l = {
-  constellationField: {
-    title: "Constellation Field",
-    source: n,
-    supportsMode: true,
-    background: (e4) => e4 === "light" ? d : "#070914",
-    targets: [{ selector: "#constellationCanvas", role: "background" }],
-    patch(e4, { size: t4, length: r, density: o, strokeWidth: i, mode: a }) {
-      let n13 = e4.replace("const LINK = 160;", `const LINK = ${Math.round(160 * r)};`).replace(
-        "const MAX_NODES = window.innerWidth < 768 ? 40 : 85;",
-        `const MAX_NODES = window.innerWidth < 768 ? ${s(40, o, 8)} : ${s(85, o, 12)};`
-      ).replace(
-        "radius: Math.random() * 2.4 + 1.8",
-        `radius: (Math.random() * 2.4 + 1.8) * ${t4}`
-      ).replace("ctx.lineWidth = 1;", `ctx.lineWidth = ${Number(Math.max(0.25, i).toFixed(2))};`).replace("node.x += node.vx;", "node.x += node.vx * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);").replace("node.y += node.vy;", "node.y += node.vy * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);");
-      return a === "light" && (n13 = n13.replace("ctx.strokeStyle = '#E6C879';", "ctx.strokeStyle = '#8B6914';").replace("ctx.fillStyle = '#E6C879';", "ctx.fillStyle = '#8B6914';")), n13;
-    }
-  },
-  particleDrift: {
-    title: "Particle Drift",
-    source: n2,
-    supportsMode: true,
-    background: (e4) => e4 === "light" ? d : "#030509",
-    targets: [{ selector: "#particle-canvas", role: "background" }],
-    patch(e4, { size: t4, length: r, density: o, mode: i }) {
-      const a = Math.round(120 * r), n13 = i === "light" ? 0.22 : 0.15;
-      let u = e4.replace("Array.from({ length: 90 })", `Array.from({ length: ${s(90, o, 12)} })`).replace("Array.from({ length: 25 })", `Array.from({ length: ${s(25, o, 4)} })`).replace("length: Math.random() * 100 + 50,", `length: (Math.random() * 100 + 50) * ${r},`).replace("n.y += n.vy; // Slow drift", "n.y += n.vy * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1); // Slow drift").replace("b.y -= b.speed;", "b.y -= b.speed * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);").replace("if(d < 120) {", `if(d < ${a}) {`).replace("0.15 * (1 - d/120)", `${n13} * (1 - d/${a})`).replace("ctx.lineWidth = 1.5;", `ctx.lineWidth = ${Number((1.5 * t4).toFixed(2))};`);
-      return i === "light" && (u = u.replaceAll("rgba(96, 165, 250,", "rgba(37, 99, 235,").replaceAll("rgba(156, 163, 175,", "rgba(36, 48, 68,").replace("ctx.fillStyle = dist < 180 ? '#60A5FA' : 'rgba(36, 48, 68, 0.4)';", "ctx.fillStyle = dist < 180 ? '#2563EB' : 'rgba(36, 48, 68, 0.55)';")), u;
-    }
-  },
-  particleNetwork: {
-    title: "Particle Network",
-    source: n3,
-    supportsMode: true,
-    background: (e4) => e4 === "light" ? d : "#05070d",
-    targets: [{ selector: "#particle-canvas", role: "background" }],
-    patch(e4, { size: t4, length: r, density: o, mode: i }) {
-      let a = e4.replace("const particleCount = 200;", `const particleCount = ${s(200, o, 40)};`).replace("this.length = Math.random() * 2 + 0.5;", `this.length = (Math.random() * 2 + 0.5) * ${r};`).replace("this.z -= this.speed;", "this.z -= this.speed * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);").replace("const fov = 300;", `const fov = ${Math.round(300 / Math.max(0.4, t4))};`);
-      return i === "light" && (a = a.replace("ctx.fillStyle = 'rgba(0, 0, 0, 0.45)';", "ctx.fillStyle = 'rgba(238, 241, 246, 0.55)';").replace(
-        "const hue = Math.random() > 0.5 ? '200, 220, 255' : '106, 157, 237';",
-        "const hue = Math.random() > 0.5 ? '36, 48, 68' : '37, 99, 235';"
-      )), a;
-    }
-  },
-  fluxVortex: {
-    title: "Flux Vortex",
-    source: n4,
-    background: "#050505",
-    targets: [{ selector: "#webgl-canvas", role: "background" }],
-    patch(e4, { size: t4, density: r }) {
-      return e4.replace("const vortexCount = 9500;", `const vortexCount = ${s(9500, r, 1200)};`).replace("const particlesCount = 300;", `const particlesCount = ${s(300, r, 40)};`).replace("size: 0.006, // Smaller dots requested", `size: ${Number((6e-3 * t4).toFixed(4))}, // Smaller dots requested`).replace("size: 0.008,", `size: ${Number((8e-3 * t4).toFixed(4))},`);
-    }
-  },
-  portalField: {
-    title: "Portal Field",
-    source: e,
-    background: "#05060a",
-    targets: [{ selector: "#webgl-container", role: "background" }],
-    patch(e4, { size: t4, length: r }) {
-      return e4.replace(
-        "float d1 = sdArc(st, center, 0.6, 0.02, 0.15);",
-        `float d1 = sdArc(st, center, ${g(0.6 * r, 3)}, ${g(0.02 * t4, 4)}, 0.15);`
-      ).replace(
-        "float d2 = sdArc(st, center, 0.65, 0.06, 0.2);",
-        `float d2 = sdArc(st, center, ${g(0.65 * r, 3)}, ${g(0.06 * t4, 4)}, 0.2);`
-      );
-    }
-  },
-  flowField: {
-    title: "Flow Field",
-    source: n5,
-    background: "#0a0a0a",
-    targets: [{ selector: "#canvas", role: "background" }],
-    patch(e4, { size: t4, length: r, density: o }) {
-      return e4.replace(/<script defer src="https:\/\/static\.cloudflareinsights\.com\/beacon\.min\.js[^>]*><\/script>/, "").replace("const PARTICLE_COUNT = 2500;", `const PARTICLE_COUNT = ${s(2500, o, 300)};`).replace("let NOISE_SCALE = 0.0025;", `let NOISE_SCALE = ${Number((25e-4 / r).toFixed(6))};`).replace("time += 0.0008;", "time += 0.0008 * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||0);").replace(
-        "let vx = Math.cos(angle) * p.speed * SPEED;",
-        "let vx = Math.cos(angle) * p.speed * SPEED * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||0);"
-      ).replace(
-        "let vy = Math.sin(angle) * p.speed * SPEED;",
-        "let vy = Math.sin(angle) * p.speed * SPEED * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||0);"
-      ).replace("ctx.lineWidth = p.size;", `ctx.lineWidth = p.size * ${Number(t4.toFixed(3))};`);
-    }
-  },
-  amberHalftone: {
-    title: "Amber Halftone",
-    source: n6,
-    supportsMode: true,
-    background: (e4) => e4 === "light" ? d : "#0A0A0A",
-    targets: [{ selector: "#webgl-halftone", role: "background" }],
-    patch(e4, { size: t4, length: r, density: o, mode: i }) {
-      const a = Number((0.085 / Math.max(0.25, o)).toFixed(4)), n13 = Math.max(12, Math.ceil(2.8 / a)), u = Number((9 * t4).toFixed(2)), f = Number((6 * r).toFixed(2));
-      let h = e4.replace("const gridSize = 20;", `const gridSize = ${n13};`).replace("positions.push(x * 0.15, y * 0.15, 0);", `positions.push(x * ${a}, y * ${a}, 0);`).replace(
-        "float animatedScale = scale * (sin(dist * 6.0 - time * 2.5) * 0.5 + 0.5);",
-        `float animatedScale = scale * (sin(dist * ${g(f, 2)} - time * 2.5) * 0.5 + 0.5);`
-      ).replace("gl_PointSize = animatedScale * 5.0;", `gl_PointSize = animatedScale * ${g(u, 2)};`).replace(
-        "material.uniforms.time.value = clock.getElapsedTime();",
-        "material.uniforms.time.value = clock.getElapsedTime() * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);"
-      );
-      return i === "light" && (h = h.replace("renderer.setClearColor(0x0A0A0A, 1);", "renderer.setClearColor(0xeef1f6, 1);").replace("color1: { value: new THREE.Color(0xFBBF24) },", "color1: { value: new THREE.Color(0xB45309) },").replace("color2: { value: new THREE.Color(0xFFFFFF) }", "color2: { value: new THREE.Color(0x1a1f2a) }")), h;
-    }
-  },
-  diagnosticsLayers: {
-    title: "Layered Planes",
-    source: t,
-    supportsMode: true,
-    background: (e4) => e4 === "light" ? d : "#020804",
-    targets: [{ selector: "#main-container article:nth-of-type(1) .flex-grow", role: "ui", width: "360px" }],
-    focusCss: O,
-    patch: C
-  },
-  diagnosticsNodes: {
-    title: "Node Cubes",
-    source: t,
-    supportsMode: true,
-    background: (e4) => e4 === "light" ? d : "#020804",
-    targets: [{ selector: "#main-container article:nth-of-type(2) .flex-grow", role: "ui", width: "360px" }],
-    focusCss: O,
-    patch: C
-  },
-  diagnosticsFlow: {
-    title: "Flowing Mesh",
-    source: t,
-    supportsMode: true,
-    background: (e4) => e4 === "light" ? d : "#020804",
-    targets: [{ selector: "#main-container article:nth-of-type(3) .flex-grow", role: "ui", width: "360px" }],
-    focusCss: O,
-    patch: C
-  },
-  signalParticles: {
-    title: "Signal Particles",
-    source: t2,
-    supportsMode: true,
-    background: (e4) => e4 === "light" ? d : "#0a0a0a",
-    targets: [{ selector: "#particle-canvas", role: "background" }],
-    patch(e4, { size: t4, length: r, mode: o }) {
-      let i = e4.replace("const spacing = 16;", `const spacing = ${Math.max(6, Math.round(16 / Math.max(0.35, r)))};`).replace("const dotRadius = 1.5;", `const dotRadius = ${Number((1.5 * t4).toFixed(2))};`).replace("time += 0.02;", "time += 0.02 * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);");
-      return o === "light" && (i = i.replace("ctx.fillStyle = '#3b82f6'; // Blue highlight", "ctx.fillStyle = '#1d4ed8'; // Blue highlight").replace("ctx.fillStyle = '#8b5cf6'; // Purple highlight", "ctx.fillStyle = '#5b21b6'; // Purple highlight").replace("ctx.fillStyle = `rgba(148, 163, 184, ${alpha})`;", "ctx.fillStyle = `rgba(36, 48, 68, ${alpha})`;")), i;
-    }
-  },
-  skeuomorphicToggle: {
-    title: "Skeuomorphic Toggle",
-    source: e2,
-    supportsMode: true,
-    defaultMode: "auto",
-    background: (e4) => e4 === "light" ? "#f8fafc" : "#0b1220",
-    targets: [{ selector: "#skeuomorphic-toggle", role: "ui", width: "192px" }],
-    focusCss: `
+`;function M(e,{mode:t}){let a=e.replaceAll("time += 0.015;","time += 0.015 * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);");return t==="light"&&(a=a.replaceAll("ctx.fillStyle = '#020804';",`ctx.fillStyle = '${p}';`).replaceAll("rgba(52,211,153,","rgba(4,120,87,")),a}var o={constellationField:{title:"Constellation Field",source:B,supportsMode:!0,background:e=>e==="light"?p:"#070914",targets:[{selector:"#constellationCanvas",role:"background"}],patch(e,{size:t,length:a,density:i,strokeWidth:s,mode:r}){let n=e.replace("const LINK = 160;",`const LINK = ${Math.round(160*a)};`).replace("const MAX_NODES = window.innerWidth < 768 ? 40 : 85;",`const MAX_NODES = window.innerWidth < 768 ? ${c(40,i,8)} : ${c(85,i,12)};`).replace("radius: Math.random() * 2.4 + 1.8",`radius: (Math.random() * 2.4 + 1.8) * ${t}`).replace("ctx.lineWidth = 1;",`ctx.lineWidth = ${Number(Math.max(.25,s).toFixed(2))};`).replace("node.x += node.vx;","node.x += node.vx * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);").replace("node.y += node.vy;","node.y += node.vy * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);");return r==="light"&&(n=n.replace("ctx.strokeStyle = '#E6C879';","ctx.strokeStyle = '#8B6914';").replace("ctx.fillStyle = '#E6C879';","ctx.fillStyle = '#8B6914';")),n}},particleDrift:{title:"Particle Drift",source:D,supportsMode:!0,background:e=>e==="light"?p:"#030509",targets:[{selector:"#particle-canvas",role:"background"}],patch(e,{size:t,length:a,density:i,mode:s}){let r=Math.round(120*a),n=s==="light"?.22:.15,g=e.replace("Array.from({ length: 90 })",`Array.from({ length: ${c(90,i,12)} })`).replace("Array.from({ length: 25 })",`Array.from({ length: ${c(25,i,4)} })`).replace("length: Math.random() * 100 + 50,",`length: (Math.random() * 100 + 50) * ${a},`).replace("n.y += n.vy; // Slow drift","n.y += n.vy * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1); // Slow drift").replace("b.y -= b.speed;","b.y -= b.speed * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);").replace("if(d < 120) {",`if(d < ${r}) {`).replace("0.15 * (1 - d/120)",`${n} * (1 - d/${r})`).replace("ctx.lineWidth = 1.5;",`ctx.lineWidth = ${Number((1.5*t).toFixed(2))};`);return s==="light"&&(g=g.replaceAll("rgba(96, 165, 250,","rgba(37, 99, 235,").replaceAll("rgba(156, 163, 175,","rgba(36, 48, 68,").replace("ctx.fillStyle = dist < 180 ? '#60A5FA' : 'rgba(36, 48, 68, 0.4)';","ctx.fillStyle = dist < 180 ? '#2563EB' : 'rgba(36, 48, 68, 0.55)';")),g}},particleNetwork:{title:"Particle Network",source:H,supportsMode:!0,background:e=>e==="light"?p:"#05070d",targets:[{selector:"#particle-canvas",role:"background"}],patch(e,{size:t,length:a,density:i,mode:s}){let r=e.replace("const particleCount = 200;",`const particleCount = ${c(200,i,40)};`).replace("this.length = Math.random() * 2 + 0.5;",`this.length = (Math.random() * 2 + 0.5) * ${a};`).replace("this.z -= this.speed;","this.z -= this.speed * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);").replace("const fov = 300;",`const fov = ${Math.round(300/Math.max(.4,t))};`);return s==="light"&&(r=r.replace("ctx.fillStyle = 'rgba(0, 0, 0, 0.45)';","ctx.fillStyle = 'rgba(238, 241, 246, 0.55)';").replace("const hue = Math.random() > 0.5 ? '200, 220, 255' : '106, 157, 237';","const hue = Math.random() > 0.5 ? '36, 48, 68' : '37, 99, 235';")),r}},fluxVortex:{title:"Flux Vortex",source:N,background:"#050505",targets:[{selector:"#webgl-canvas",role:"background"}],patch(e,{size:t,density:a}){return e.replace("const vortexCount = 9500;",`const vortexCount = ${c(9500,a,1200)};`).replace("const particlesCount = 300;",`const particlesCount = ${c(300,a,40)};`).replace("size: 0.006, // Smaller dots requested",`size: ${Number((.006*t).toFixed(4))}, // Smaller dots requested`).replace("size: 0.008,",`size: ${Number((.008*t).toFixed(4))},`)}},portalField:{title:"Portal Field",source:G,background:"#05060a",targets:[{selector:"#webgl-container",role:"background"}],patch(e,{size:t,length:a}){return e.replace("float d1 = sdArc(st, center, 0.6, 0.02, 0.15);",`float d1 = sdArc(st, center, ${u(.6*a,3)}, ${u(.02*t,4)}, 0.15);`).replace("float d2 = sdArc(st, center, 0.65, 0.06, 0.2);",`float d2 = sdArc(st, center, ${u(.65*a,3)}, ${u(.06*t,4)}, 0.2);`)}},flowField:{title:"Flow Field",source:W,background:"#0a0a0a",targets:[{selector:"#canvas",role:"background"}],patch(e,{size:t,length:a,density:i}){return e.replace(/<script defer src="https:\/\/static\.cloudflareinsights\.com\/beacon\.min\.js[^>]*><\/script>/,"").replace("const PARTICLE_COUNT = 2500;",`const PARTICLE_COUNT = ${c(2500,i,300)};`).replace("let NOISE_SCALE = 0.0025;",`let NOISE_SCALE = ${Number((.0025/a).toFixed(6))};`).replace("time += 0.0008;","time += 0.0008 * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||0);").replace("let vx = Math.cos(angle) * p.speed * SPEED;","let vx = Math.cos(angle) * p.speed * SPEED * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||0);").replace("let vy = Math.sin(angle) * p.speed * SPEED;","let vy = Math.sin(angle) * p.speed * SPEED * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||0);").replace("ctx.lineWidth = p.size;",`ctx.lineWidth = p.size * ${Number(t.toFixed(3))};`)}},amberHalftone:{title:"Amber Halftone",source:Y,supportsMode:!0,background:e=>e==="light"?p:"#0A0A0A",targets:[{selector:"#webgl-halftone",role:"background"}],patch(e,{size:t,length:a,density:i,mode:s}){let r=Number((.085/Math.max(.25,i)).toFixed(4)),n=Math.max(12,Math.ceil(2.8/r)),g=Number((9*t).toFixed(2)),m=Number((6*a).toFixed(2)),x=e.replace("const gridSize = 20;",`const gridSize = ${n};`).replace("positions.push(x * 0.15, y * 0.15, 0);",`positions.push(x * ${r}, y * ${r}, 0);`).replace("float animatedScale = scale * (sin(dist * 6.0 - time * 2.5) * 0.5 + 0.5);",`float animatedScale = scale * (sin(dist * ${u(m,2)} - time * 2.5) * 0.5 + 0.5);`).replace("gl_PointSize = animatedScale * 5.0;",`gl_PointSize = animatedScale * ${u(g,2)};`).replace("material.uniforms.time.value = clock.getElapsedTime();","material.uniforms.time.value = clock.getElapsedTime() * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);");return s==="light"&&(x=x.replace("renderer.setClearColor(0x0A0A0A, 1);","renderer.setClearColor(0xeef1f6, 1);").replace("color1: { value: new THREE.Color(0xFBBF24) },","color1: { value: new THREE.Color(0xB45309) },").replace("color2: { value: new THREE.Color(0xFFFFFF) }","color2: { value: new THREE.Color(0x1a1f2a) }")),x}},diagnosticsLayers:{title:"Layered Planes",source:z,supportsMode:!0,background:e=>e==="light"?p:"#020804",targets:[{selector:"#main-container article:nth-of-type(1) .flex-grow",role:"ui",width:"360px"}],focusCss:T,patch:M},diagnosticsNodes:{title:"Node Cubes",source:z,supportsMode:!0,background:e=>e==="light"?p:"#020804",targets:[{selector:"#main-container article:nth-of-type(2) .flex-grow",role:"ui",width:"360px"}],focusCss:T,patch:M},diagnosticsFlow:{title:"Flowing Mesh",source:z,supportsMode:!0,background:e=>e==="light"?p:"#020804",targets:[{selector:"#main-container article:nth-of-type(3) .flex-grow",role:"ui",width:"360px"}],focusCss:T,patch:M},signalParticles:{title:"Signal Particles",source:$,supportsMode:!0,background:e=>e==="light"?p:"#0a0a0a",targets:[{selector:"#particle-canvas",role:"background"}],patch(e,{size:t,length:a,mode:i}){let s=e.replace("const spacing = 16;",`const spacing = ${Math.max(6,Math.round(16/Math.max(.35,a)))};`).replace("const dotRadius = 1.5;",`const dotRadius = ${Number((1.5*t).toFixed(2))};`).replace("time += 0.02;","time += 0.02 * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);");return i==="light"&&(s=s.replace("ctx.fillStyle = '#3b82f6'; // Blue highlight","ctx.fillStyle = '#1d4ed8'; // Blue highlight").replace("ctx.fillStyle = '#8b5cf6'; // Purple highlight","ctx.fillStyle = '#5b21b6'; // Purple highlight").replace("ctx.fillStyle = `rgba(148, 163, 184, ${alpha})`;","ctx.fillStyle = `rgba(36, 48, 68, ${alpha})`;")),s}},skeuomorphicToggle:{title:"Skeuomorphic Toggle",source:U,supportsMode:!0,defaultMode:"auto",background:e=>e==="light"?"#f8fafc":"#0b1220",targets:[{selector:"#skeuomorphic-toggle",role:"ui",width:"192px"}],focusCss:`
 #skeuomorphic-toggle {
   width: 12rem !important;
   height: 4rem !important;
@@ -5760,95 +5491,7 @@ var l = {
   overflow: visible !important;
   max-height: none !important;
 }
-`,
-    patch(e4, { mode: t4 }) {
-      return t4 !== "dark" ? e4 : e4.replace(
-        "var ON_BG = 'repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(0,0,0,0.02) 2px, rgba(0,0,0,0.02) 4px), linear-gradient(180deg, #dbeafe 0%, #93c5fd 100%)';",
-        "var ON_BG = 'repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(255,255,255,0.035) 2px, rgba(255,255,255,0.035) 4px), linear-gradient(180deg, #1e3a8a 0%, #172554 100%)';"
-      ).replace(
-        "var OFF_BG = 'repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(0,0,0,0.03) 2px, rgba(0,0,0,0.03) 4px), linear-gradient(180deg, #e2e8f0 0%, #cbd5e1 100%)';",
-        "var OFF_BG = 'repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(255,255,255,0.025) 2px, rgba(255,255,255,0.025) 4px), linear-gradient(180deg, #1e293b 0%, #0f172a 100%)';"
-      ).replace(
-        "var ON_SHADOW = 'inset 0 4px 8px rgba(0,0,0,0.1), inset 0 -2px 4px rgba(255,255,255,0.7), 0 0 0 6px rgba(239, 246, 255, 0.8), 0 0 25px 5px rgba(96, 165, 250, 0.4)';",
-        "var ON_SHADOW = 'inset 0 5px 10px rgba(0,0,0,0.52), inset 0 -2px 4px rgba(147,197,253,0.24), 0 0 0 6px rgba(15,23,42,0.96), 0 0 26px 5px rgba(59,130,246,0.42)';"
-      ).replace(
-        "var OFF_SHADOW = 'inset 0 4px 8px rgba(0,0,0,0.12), inset 0 -2px 4px rgba(255,255,255,0.55), 0 0 0 6px rgba(241, 245, 249, 0.9), 0 0 18px 2px rgba(148, 163, 184, 0.25)';",
-        "var OFF_SHADOW = 'inset 0 5px 10px rgba(0,0,0,0.56), inset 0 -2px 4px rgba(148,163,184,0.12), 0 0 0 6px rgba(15,23,42,0.96), 0 0 18px 2px rgba(30,64,175,0.2)';"
-      ).replace("var ON_BORDER = '#60a5fa';", "var ON_BORDER = '#3b82f6';").replace("var OFF_BORDER = '#94a3b8';", "var OFF_BORDER = '#334155';").replace(
-        "background: linear-gradient(180deg, #ffffff 0%, #f4f8ff 100%);",
-        "background: linear-gradient(180deg, #e2e8f0 0%, #94a3b8 100%);"
-      ).replace("border: 1px solid #e0edfa;", "border: 1px solid #64748b;");
-    }
-  },
-  matrixField: {
-    title: "Matrix Field",
-    source: n7,
-    background: "#000000",
-    targets: [{ selector: "#glcanvas", role: "background" }],
-    patch(e4, { size: t4, length: r }) {
-      return e4.replace(
-        "float intensity = 0.006;",
-        `float intensity = ${g(6e-3 * t4 * r, 5)};`
-      );
-    }
-  },
-  gatewayFlow: {
-    title: "Gateway Flow",
-    source: e3,
-    supportsMode: true,
-    background: (e4) => e4 === "light" ? d : "#000000",
-    targets: [{ selector: "#flow-canvas", role: "background" }],
-    patch(e4, { size: t4, density: r, mode: o }) {
-      let i = e4.replace("const numPaths = 80;", `const numPaths = ${s(80, r, 12)};`).replace("p.t += p.speed;", "p.t += p.speed * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);").replace("ctx.lineWidth = 1.2;", `ctx.lineWidth = ${Number((1.2 * t4).toFixed(2))};`);
-      return o === "light" && (i = i.replace("ctx.strokeStyle = 'rgba(255, 255, 255, 0.35)';", "ctx.strokeStyle = 'rgba(26, 31, 42, 0.4)';").replace("ctx.fillStyle = `rgba(255, 255, 255, 0.7)`;", "ctx.fillStyle = `rgba(26, 31, 42, 0.75)`;")), i;
-    }
-  },
-  connectivityGraph: {
-    title: "Connectivity Graph",
-    source: n8,
-    supportsMode: true,
-    defaultMode: "light",
-    background: (e4) => e4 === "light" ? "#c4d9ef" : "#0a1220",
-    targets: [{ selector: "#networkCanvas", role: "background" }],
-    patch(e4, { size: t4, length: r, density: o, mode: i }) {
-      let a = e4.replace(
-        "const particleCount = window.innerWidth < 768 ? 150 : 400;",
-        `const particleCount = window.innerWidth < 768 ? ${s(150, o, 30)} : ${s(400, o, 60)};`
-      ).replace("this.maxLength = 20 + Math.random() * 180;", `this.maxLength = (20 + Math.random() * 180) * ${r};`).replace("this.distance += this.speed;", "this.distance += this.speed * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);").replace("ctx.lineWidth = 0.5 + (distRatio * 2);", `ctx.lineWidth = (0.5 + (distRatio * 2)) * ${t4};`);
-      return i === "dark" && (a = a.replace("const lightness = 15 + (distRatio * 35);", "const lightness = 58 + (distRatio * 28);").replace(
-        "const tailColor = `hsla(${hue}, 90%, ${Math.max(5, lightness - 15)}%, ${this.alpha * 0.05})`;",
-        "const tailColor = `hsla(${hue}, 90%, ${Math.max(40, lightness - 15)}%, ${this.alpha * 0.08})`;"
-      )), a;
-    }
-  },
-  interfaceLines: {
-    title: "Interface Lines",
-    source: n9,
-    supportsMode: true,
-    background: (e4) => e4 === "light" ? d : "#050505",
-    targets: [{ selector: "#bg-canvas", role: "background" }],
-    patch(e4, { size: t4, length: r, density: o, mode: i }) {
-      const a = Math.round(120 * r);
-      let n13 = e4.replace(
-        "const numParticles = window.innerWidth < 640 ? 30 : 70;",
-        `const numParticles = window.innerWidth < 640 ? ${s(30, o, 8)} : ${s(70, o, 12)};`
-      ).replace("p.x += p.vx;", "p.x += p.vx * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);").replace("p.y += p.vy;", "p.y += p.vy * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);").replace("if (dist < 120)", `if (dist < ${a})`).replace("ctx.lineWidth = 1;", `ctx.lineWidth = ${Number((1 * t4).toFixed(2))};`);
-      return i === "light" ? n13 = n13.replace(
-        "ctx.strokeStyle = `rgba(255, 255, 255, ${0.28 + (1 - dist / 120) * 0.42})`;",
-        `ctx.strokeStyle = \`rgba(26, 31, 42, \${0.28 + (1 - dist / ${a}) * 0.42})\`;`
-      ).replace("ctx.fillStyle = 'rgba(255, 255, 255, 0.85)';", "ctx.fillStyle = 'rgba(26, 31, 42, 0.85)';") : n13 = n13.replace(
-        "ctx.strokeStyle = `rgba(255, 255, 255, ${0.28 + (1 - dist / 120) * 0.42})`;",
-        `ctx.strokeStyle = \`rgba(255, 255, 255, \${0.28 + (1 - dist / ${a}) * 0.42})\`;`
-      ), n13;
-    }
-  },
-  wireframeForms: {
-    title: "Wireframe Forms",
-    source: t3,
-    supportsMode: true,
-    background: (e4) => e4 === "light" ? d : "#050505",
-    targets: [{ selector: "main", role: "ui", width: "1040px" }],
-    focusCss: `
+`,patch(e,{mode:t}){return t!=="dark"?e:e.replace("var ON_BG = 'repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(0,0,0,0.02) 2px, rgba(0,0,0,0.02) 4px), linear-gradient(180deg, #dbeafe 0%, #93c5fd 100%)';","var ON_BG = 'repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(255,255,255,0.035) 2px, rgba(255,255,255,0.035) 4px), linear-gradient(180deg, #1e3a8a 0%, #172554 100%)';").replace("var OFF_BG = 'repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(0,0,0,0.03) 2px, rgba(0,0,0,0.03) 4px), linear-gradient(180deg, #e2e8f0 0%, #cbd5e1 100%)';","var OFF_BG = 'repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(255,255,255,0.025) 2px, rgba(255,255,255,0.025) 4px), linear-gradient(180deg, #1e293b 0%, #0f172a 100%)';").replace("var ON_SHADOW = 'inset 0 4px 8px rgba(0,0,0,0.1), inset 0 -2px 4px rgba(255,255,255,0.7), 0 0 0 6px rgba(239, 246, 255, 0.8), 0 0 25px 5px rgba(96, 165, 250, 0.4)';","var ON_SHADOW = 'inset 0 5px 10px rgba(0,0,0,0.52), inset 0 -2px 4px rgba(147,197,253,0.24), 0 0 0 6px rgba(15,23,42,0.96), 0 0 26px 5px rgba(59,130,246,0.42)';").replace("var OFF_SHADOW = 'inset 0 4px 8px rgba(0,0,0,0.12), inset 0 -2px 4px rgba(255,255,255,0.55), 0 0 0 6px rgba(241, 245, 249, 0.9), 0 0 18px 2px rgba(148, 163, 184, 0.25)';","var OFF_SHADOW = 'inset 0 5px 10px rgba(0,0,0,0.56), inset 0 -2px 4px rgba(148,163,184,0.12), 0 0 0 6px rgba(15,23,42,0.96), 0 0 18px 2px rgba(30,64,175,0.2)';").replace("var ON_BORDER = '#60a5fa';","var ON_BORDER = '#3b82f6';").replace("var OFF_BORDER = '#94a3b8';","var OFF_BORDER = '#334155';").replace("background: linear-gradient(180deg, #ffffff 0%, #f4f8ff 100%);","background: linear-gradient(180deg, #e2e8f0 0%, #94a3b8 100%);").replace("border: 1px solid #e0edfa;","border: 1px solid #64748b;")}},matrixField:{title:"Matrix Field",source:q,background:"#000000",targets:[{selector:"#glcanvas",role:"background"}],patch(e,{size:t,length:a}){return e.replace("float intensity = 0.006;",`float intensity = ${u(.006*t*a,5)};`)}},gatewayFlow:{title:"Gateway Flow",source:X,supportsMode:!0,background:e=>e==="light"?p:"#000000",targets:[{selector:"#flow-canvas",role:"background"}],patch(e,{size:t,density:a,mode:i}){let s=e.replace("const numPaths = 80;",`const numPaths = ${c(80,a,12)};`).replace("p.t += p.speed;","p.t += p.speed * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);").replace("ctx.lineWidth = 1.2;",`ctx.lineWidth = ${Number((1.2*t).toFixed(2))};`);return i==="light"&&(s=s.replace("ctx.strokeStyle = 'rgba(255, 255, 255, 0.35)';","ctx.strokeStyle = 'rgba(26, 31, 42, 0.4)';").replace("ctx.fillStyle = `rgba(255, 255, 255, 0.7)`;","ctx.fillStyle = `rgba(26, 31, 42, 0.75)`;")),s}},connectivityGraph:{title:"Connectivity Graph",source:V,supportsMode:!0,defaultMode:"light",background:e=>e==="light"?"#c4d9ef":"#0a1220",targets:[{selector:"#networkCanvas",role:"background"}],patch(e,{size:t,length:a,density:i,mode:s}){let r=e.replace("const particleCount = window.innerWidth < 768 ? 150 : 400;",`const particleCount = window.innerWidth < 768 ? ${c(150,i,30)} : ${c(400,i,60)};`).replace("this.maxLength = 20 + Math.random() * 180;",`this.maxLength = (20 + Math.random() * 180) * ${a};`).replace("this.distance += this.speed;","this.distance += this.speed * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);").replace("ctx.lineWidth = 0.5 + (distRatio * 2);",`ctx.lineWidth = (0.5 + (distRatio * 2)) * ${t};`);return s==="dark"&&(r=r.replace("const lightness = 15 + (distRatio * 35);","const lightness = 58 + (distRatio * 28);").replace("const tailColor = `hsla(${hue}, 90%, ${Math.max(5, lightness - 15)}%, ${this.alpha * 0.05})`;","const tailColor = `hsla(${hue}, 90%, ${Math.max(40, lightness - 15)}%, ${this.alpha * 0.08})`;")),r}},interfaceLines:{title:"Interface Lines",source:J,supportsMode:!0,background:e=>e==="light"?p:"#050505",targets:[{selector:"#bg-canvas",role:"background"}],patch(e,{size:t,length:a,density:i,mode:s}){let r=Math.round(120*a),n=e.replace("const numParticles = window.innerWidth < 640 ? 30 : 70;",`const numParticles = window.innerWidth < 640 ? ${c(30,i,8)} : ${c(70,i,12)};`).replace("p.x += p.vx;","p.x += p.vx * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);").replace("p.y += p.vy;","p.y += p.vy * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);").replace("if (dist < 120)",`if (dist < ${r})`).replace("ctx.lineWidth = 1;",`ctx.lineWidth = ${Number((1*t).toFixed(2))};`);return s==="light"?n=n.replace("ctx.strokeStyle = `rgba(255, 255, 255, ${0.28 + (1 - dist / 120) * 0.42})`;",`ctx.strokeStyle = \`rgba(26, 31, 42, \${0.28 + (1 - dist / ${r}) * 0.42})\`;`).replace("ctx.fillStyle = 'rgba(255, 255, 255, 0.85)';","ctx.fillStyle = 'rgba(26, 31, 42, 0.85)';"):n=n.replace("ctx.strokeStyle = `rgba(255, 255, 255, ${0.28 + (1 - dist / 120) * 0.42})`;",`ctx.strokeStyle = \`rgba(255, 255, 255, \${0.28 + (1 - dist / ${r}) * 0.42})\`;`),n}},wireframeForms:{title:"Wireframe Forms",source:K,supportsMode:!0,background:e=>e==="light"?p:"#050505",targets:[{selector:"main",role:"ui",width:"1040px"}],focusCss:`
 main {
   display: flex !important;
   flex-direction: row !important;
@@ -5890,113 +5533,25 @@ main > .group > [data-wireframe-visual] > :not(canvas) { display: none !importan
   opacity: 1 !important;
   mix-blend-mode: normal !important;
 }
-`,
-    patch(e4, { variant: t4, size: r, length: o, mode: i }) {
-      const a = he(t4), n13 = {
-        cube: "<!-- Section 01: Hypercube -->",
-        cylinders: "<!-- Section 02: Logic Cylinders -->",
-        sphere: "<!-- Section 03: Esoteric Sphere -->"
-      }[a];
-      let u = e4.replace(
-        `${n13}
-        <div class="group`,
-        `${n13}
-        <div data-wireframe-selected="${a}" class="group`
-      ).replace("this.angleY += 0.005;", "this.angleY += 0.005 * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);").replace("this.angleX += 0.002;", "this.angleX += 0.002 * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);").replace("const s = 80;", `const s = ${Math.round(80 * o)};`).replace("const r = 70;", `const r = ${Math.round(70 * o)};`).replace("const s = 50; ", `const s = ${Math.round(50 * o)}; `).replace("this.ctx.lineWidth = 0.8;", `this.ctx.lineWidth = ${Number((0.8 * r).toFixed(2))};`);
-      return i === "light" && (u = u.replace(
-        "this.ctx.strokeStyle = `rgba(255, 255, 255, ${alpha * 0.4})`;",
-        "this.ctx.strokeStyle = `rgba(26, 31, 42, ${alpha * 0.45})`;"
-      ).replace(
-        "this.ctx.fillStyle = `rgba(255, 255, 255, ${alpha})`;",
-        "this.ctx.fillStyle = `rgba(26, 31, 42, ${alpha})`;"
-      )), u;
-    }
-  },
-  defenseLines: {
-    title: "Defense Lines",
-    source: n10,
-    supportsMode: true,
-    background: (e4) => e4 === "light" ? "#f4ecec" : "#120303",
-    targets: [{ selector: "#bg-canvas", role: "background" }],
-    patch(e4, { size: t4, length: r, density: o, mode: i }) {
-      let a = e4.replace(
-        "const particleCount = window.innerWidth < 768 ? 40 : 100;",
-        `const particleCount = window.innerWidth < 768 ? ${s(40, o, 8)} : ${s(100, o, 16)};`
-      ).replace("baseLength: Math.random() * 80 + 20,", `baseLength: (Math.random() * 80 + 20) * ${r},`).replace(
-        "p.y -= p.speedY * 1.5 * (1 + centerProximity * 0.5);",
-        "p.y -= p.speedY * 1.5 * (1 + centerProximity * 0.5) * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);"
-      ).replace("ctx.lineWidth = 0.5;", `ctx.lineWidth = ${Number((0.5 * t4).toFixed(2))};`);
-      return i === "light" && (a = a.replaceAll("rgba(220, 38, 38, 0)", "rgba(153, 27, 27, 0)").replace("grad.addColorStop(0.5, `rgba(255, ${38 + brightness}, ${38 + brightness}, ${currentOpacity})`);", "grad.addColorStop(0.5, `rgba(185, ${20 + brightness * 0.55}, ${20 + brightness * 0.55}, ${currentOpacity})`);")), a;
-    }
-  },
-  overrideGrid: {
-    title: "Override Grid",
-    source: n11,
-    supportsMode: true,
-    background: (e4) => e4 === "light" ? d : "#050505",
-    targets: [{ selector: "#grid-canvas", role: "background" }],
-    patch(e4, { size: t4, gap: r, mode: o }) {
-      const i = Math.max(8, Math.round(t4)), a = Math.max(0, Math.round(r));
-      let n13 = e4.replace("const blockSize = 48;", `const blockSize = ${i};`).replace("const blockGap = 2;", `const blockGap = ${a};`).replace("time += 0.04;", "time += 0.04 * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);");
-      return o === "light" && (n13 = n13.replace(
-        "ctx.fillStyle = `rgba(249, 115, 22, ${alpha})`;",
-        "ctx.fillStyle = `rgba(194, 65, 12, ${alpha * 1.35})`;"
-      )), n13;
-    }
-  },
-  topoField: {
-    title: "Topo Field",
-    source: n12,
-    supportsMode: true,
-    background: (e4) => e4 === "light" ? d : "#000000",
-    targets: [{ selector: "#topo-canvas", role: "background" }],
-    patch(e4, { length: t4, density: r, mode: o }) {
-      let i = e4.replace("float noiseScale = 1.4;", `float noiseScale = ${g(1.4 * t4, 3)};`).replace("float numBands = 10.0;", `float numBands = ${g(10 * r, 2)};`);
-      return o === "light" && (i = i.replace("gridLines = clamp(gridLines, 0.0, 1.0) * 0.12;", "gridLines = clamp(gridLines, 0.0, 1.0) * 0.55;").replace(
-        "float topoLines = smoothstep(0.02, 0.00, triangleWave) * 0.45;",
-        "float topoLines = smoothstep(0.03, 0.00, triangleWave) * 0.95;"
-      ).replace(
-        `vec3 color = vec3(0.0);
+`,patch(e,{variant:t,size:a,length:i,mode:s}){let r=fe(t),n={cube:"<!-- Section 01: Hypercube -->",cylinders:"<!-- Section 02: Logic Cylinders -->",sphere:"<!-- Section 03: Esoteric Sphere -->"}[r],g=e.replace(`${n}
+        <div class="group`,`${n}
+        <div data-wireframe-selected="${r}" class="group`).replace("this.angleY += 0.005;","this.angleY += 0.005 * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);").replace("this.angleX += 0.002;","this.angleX += 0.002 * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);").replace("const s = 80;",`const s = ${Math.round(80*i)};`).replace("const r = 70;",`const r = ${Math.round(70*i)};`).replace("const s = 50; ",`const s = ${Math.round(50*i)}; `).replace("this.ctx.lineWidth = 0.8;",`this.ctx.lineWidth = ${Number((.8*a).toFixed(2))};`);return s==="light"&&(g=g.replace("this.ctx.strokeStyle = `rgba(255, 255, 255, ${alpha * 0.4})`;","this.ctx.strokeStyle = `rgba(26, 31, 42, ${alpha * 0.45})`;").replace("this.ctx.fillStyle = `rgba(255, 255, 255, ${alpha})`;","this.ctx.fillStyle = `rgba(26, 31, 42, ${alpha})`;")),g}},defenseLines:{title:"Defense Lines",source:Z,supportsMode:!0,background:e=>e==="light"?"#f4ecec":"#120303",targets:[{selector:"#bg-canvas",role:"background"}],patch(e,{size:t,length:a,density:i,mode:s}){let r=e.replace("const particleCount = window.innerWidth < 768 ? 40 : 100;",`const particleCount = window.innerWidth < 768 ? ${c(40,i,8)} : ${c(100,i,16)};`).replace("baseLength: Math.random() * 80 + 20,",`baseLength: (Math.random() * 80 + 20) * ${a},`).replace("p.y -= p.speedY * 1.5 * (1 + centerProximity * 0.5);","p.y -= p.speedY * 1.5 * (1 + centerProximity * 0.5) * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);").replace("ctx.lineWidth = 0.5;",`ctx.lineWidth = ${Number((.5*t).toFixed(2))};`);return s==="light"&&(r=r.replaceAll("rgba(220, 38, 38, 0)","rgba(153, 27, 27, 0)").replace("grad.addColorStop(0.5, `rgba(255, ${38 + brightness}, ${38 + brightness}, ${currentOpacity})`);","grad.addColorStop(0.5, `rgba(185, ${20 + brightness * 0.55}, ${20 + brightness * 0.55}, ${currentOpacity})`);")),r}},overrideGrid:{title:"Override Grid",source:Q,supportsMode:!0,background:e=>e==="light"?p:"#050505",targets:[{selector:"#grid-canvas",role:"background"}],patch(e,{size:t,gap:a,mode:i}){let s=Math.max(8,Math.round(t)),r=Math.max(0,Math.round(a)),n=e.replace("const blockSize = 48;",`const blockSize = ${s};`).replace("const blockGap = 2;",`const blockGap = ${r};`).replace("time += 0.04;","time += 0.04 * ((window.__SF_CONTROLS&&window.__SF_CONTROLS.speed)||1);");return i==="light"&&(n=n.replace("ctx.fillStyle = `rgba(249, 115, 22, ${alpha})`;","ctx.fillStyle = `rgba(194, 65, 12, ${alpha * 1.35})`;")),n}},topoField:{title:"Topo Field",source:ee,supportsMode:!0,background:e=>e==="light"?p:"#000000",targets:[{selector:"#topo-canvas",role:"background"}],patch(e,{length:t,density:a,mode:i}){let s=e.replace("float noiseScale = 1.4;",`float noiseScale = ${u(1.4*t,3)};`).replace("float numBands = 10.0;",`float numBands = ${u(10*a,2)};`);return i==="light"&&(s=s.replace("gridLines = clamp(gridLines, 0.0, 1.0) * 0.12;","gridLines = clamp(gridLines, 0.0, 1.0) * 0.55;").replace("float topoLines = smoothstep(0.02, 0.00, triangleWave) * 0.45;","float topoLines = smoothstep(0.03, 0.00, triangleWave) * 0.95;").replace(`vec3 color = vec3(0.0);
                     color += vec3(1.0) * gridLines;
-                    color += vec3(1.0) * topoLines;`,
-        `vec3 paper = vec3(0.933, 0.945, 0.965);
+                    color += vec3(1.0) * topoLines;`,`vec3 paper = vec3(0.933, 0.945, 0.965);
                     vec3 ink = vec3(0.12, 0.14, 0.18);
                     float lines = clamp(gridLines + topoLines, 0.0, 1.0);
-                    vec3 color = mix(paper, ink, lines);`
-      )), i;
-    }
-  }
-};
-function xe(e4, t4) {
-  const r = t4.mode, o = z(e4.background, r), i = JSON.stringify(e4.targets).replace(/</g, "\\u003c"), a = JSON.stringify({
-    mode: r,
-    speed: t4.speed,
-    size: t4.size,
-    gap: t4.gap,
-    length: t4.length,
-    density: t4.density,
-    strokeWidth: t4.strokeWidth,
-    opacity: t4.opacity
-  }).replace(/</g, "\\u003c"), n13 = e4.patch ? e4.patch(e4.source, {
-    variant: t4.variant,
-    size: t4.size,
-    gap: t4.gap,
-    length: t4.length,
-    density: t4.density,
-    strokeWidth: t4.strokeWidth,
-    mode: r
-  }) : e4.source, u = `<style data-threeui-focus>
-html, body { width: 100% !important; height: 100% !important; min-height: 0 !important; margin: 0 !important; padding: 0 !important; overflow: hidden !important; background: ${o} !important; }
+                    vec3 color = mix(paper, ink, lines);`)),s}}};function be(e,t){let a=t.mode,i=ie(e.background,a),s=JSON.stringify(e.targets).replace(/</g,"\\u003c"),r=JSON.stringify({mode:a,speed:t.speed,size:t.size,gap:t.gap,length:t.length,density:t.density,strokeWidth:t.strokeWidth,opacity:t.opacity}).replace(/</g,"\\u003c"),n=e.patch?e.patch(e.source,{variant:t.variant,size:t.size,gap:t.gap,length:t.length,density:t.density,strokeWidth:t.strokeWidth,mode:a}):e.source,g=`<style data-threeui-focus>
+html, body { width: 100% !important; height: 100% !important; min-height: 0 !important; margin: 0 !important; padding: 0 !important; overflow: hidden !important; background: ${i} !important; }
 body { position: relative !important; display: flex !important; align-items: center !important; justify-content: center !important; }
 body > * { visibility: hidden !important; }
 body[data-threeui-ready] > [data-threeui-role] { visibility: visible !important; }
 [data-threeui-residual] { display: none !important; }
 [data-threeui-role="background"] { position: fixed !important; inset: 0 !important; width: 100% !important; height: 100% !important; max-width: none !important; max-height: none !important; z-index: 0 !important; opacity: 1 !important; pointer-events: none !important; }
 [data-threeui-role="ui"] { position: relative !important; z-index: 1 !important; width: min(calc(100% - 32px), var(--threeui-target-width, 1040px)) !important; max-width: none !important; max-height: calc(100% - 32px) !important; margin: auto !important; overflow: auto !important; opacity: 1 !important; transform: none !important; filter: none !important; flex: none !important; box-sizing: border-box !important; }
-${e4.focusCss ?? ""}
-</style>`, f = `<script data-threeui-controls>
+${e.focusCss??""}
+</style>`,m=`<script data-threeui-controls>
 (function () {
-  var controls = ${a};
+  var controls = ${r};
   window.__SF_CONTROLS = controls;
   var origin = performance.now();
   var virtual = 0;
@@ -6038,12 +5593,12 @@ ${e4.focusCss ?? ""}
   });
   window.__SF_APPLY_CONTROLS = applyVisual;
 })();
-<\/script>`, h = `<script data-threeui-focus>
+<\/script>`,x=`<script data-threeui-focus>
 (function () {
   var isolated = false;
   function isolate() {
     if (isolated) return;
-    var specs = ${i};
+    var specs = ${s};
     var roots = [];
     specs.forEach(function (spec) {
       var element = document.querySelector(spec.selector);
@@ -6070,138 +5625,4 @@ ${e4.focusCss ?? ""}
   else scheduleIsolation();
   window.addEventListener('load', isolate, { once: true });
 })();
-<\/script>`;
-  return n13.replace(/<head([^>]*)>/i, `<head$1>${f}${u}`).replace(/<\/body>/i, `${h}</body>`);
-}
-function G({
-  definition: e4,
-  variant: t4 = "cube",
-  mode: r,
-  speed: o = p.speed,
-  size: i = p.size,
-  gap: a = p.gap,
-  length: n13 = p.length,
-  density: u = p.density,
-  strokeWidth: f = p.strokeWidth,
-  opacity: h = p.opacity,
-  hue: B = p.hue,
-  saturation: I = p.saturation,
-  brightness: H = p.brightness,
-  className: V,
-  style: q
-}) {
-  const N = (0, import_react.useRef)(null), v = r ?? e4.defaultMode ?? p.mode, Y = we(v === "auto"), w = v === "auto" ? Y : fe(v, p.mode), U = z(e4.background, w), k = m(o, 0, 3), x = m(i, 0.05, 200), S = m(a, 0, 64), b = m(n13, 0.35, 2.5), y = m(u, 0.25, 2.5), _ = m(f, 0.25, 8), L = m(h, 0.05, 1), M = m(B, -180, 180), T = m(I, 0, 2), R = m(H, 0.35, 1.65), A = (0, import_react.useMemo)(
-    () => xe(e4, {
-      variant: t4,
-      mode: w,
-      speed: p.speed,
-      size: x,
-      gap: S,
-      length: b,
-      density: y,
-      strokeWidth: _,
-      opacity: p.opacity
-    }),
-    [e4, w, y, S, b, x, _, t4]
-  );
-  (0, import_react.useEffect)(() => {
-    const E = N.current?.contentWindow;
-    E && E.postMessage(
-      {
-        type: "threeui-controls",
-        controls: {
-          mode: w,
-          speed: k,
-          size: x,
-          gap: S,
-          length: b,
-          density: y,
-          strokeWidth: _,
-          opacity: L
-        }
-      },
-      "*"
-    );
-  }, [w, y, S, b, L, x, k, _, A]);
-  const j = M === 0 && T === 1 && R === 1 ? void 0 : `hue-rotate(${M}deg) saturate(${T}) brightness(${R})`;
-  return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
-    "iframe",
-    {
-      ref: N,
-      className: V,
-      title: e4.title,
-      srcDoc: A,
-      sandbox: "allow-scripts",
-      loading: "eager",
-      style: {
-        display: "block",
-        width: "100%",
-        height: "100%",
-        border: 0,
-        background: U,
-        filter: j,
-        ...q
-      }
-    }
-  );
-}
-function c(e4) {
-  return function(r) {
-    return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(G, { ...r, definition: e4 });
-  };
-}
-var Ge = c(l.constellationField);
-var Be = c(l.particleDrift);
-var Ie = c(l.particleNetwork);
-var He = c(l.fluxVortex);
-var Ve = c(l.portalField);
-var qe = c(l.flowField);
-var Ye = c(l.amberHalftone);
-var W = {
-  layers: l.diagnosticsLayers,
-  nodes: l.diagnosticsNodes,
-  flow: l.diagnosticsFlow
-};
-var Se = {
-  variant: "layers"
-};
-function Ue({
-  variant: e4 = Se.variant,
-  ...t4
-}) {
-  const r = W[e4] ?? W.layers;
-  return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(G, { ...t4, definition: r });
-}
-var je = c(l.signalParticles);
-var Je = c(l.skeuomorphicToggle);
-var Xe = c(l.matrixField);
-var Ke = c(l.gatewayFlow);
-var Qe = c(l.connectivityGraph);
-var Ze = c(l.interfaceLines);
-var et = c(l.wireframeForms);
-var tt = c(l.defenseLines);
-var rt = c(l.overrideGrid);
-var ot = c(l.topoField);
-
-export {
-  p,
-  Ge,
-  Be,
-  Ie,
-  He,
-  Ve,
-  qe,
-  Ye,
-  Se,
-  Ue,
-  je,
-  Je,
-  Xe,
-  Ke,
-  Qe,
-  Ze,
-  et,
-  tt,
-  rt,
-  ot
-};
+<\/script>`;return n.replace(/<head([^>]*)>/i,`<head$1>${m}${g}`).replace(/<\/body>/i,`${x}</body>`)}function re({definition:e,variant:t="cube",mode:a,speed:i=d.speed,size:s=d.size,gap:r=d.gap,length:n=d.length,density:g=d.density,strokeWidth:m=d.strokeWidth,opacity:x=d.opacity,hue:se=d.hue,saturation:ne=d.saturation,brightness:oe=d.brightness,className:le,style:ce}){let _=(0,f.useRef)(null),E=a??e.defaultMode??d.mode,de=me(E==="auto"),b=E==="auto"?de:xe(E,d.mode),pe=ie(e.background,b),A=h(i,0,3),v=h(s,.05,200),w=h(r,0,64),y=h(n,.35,2.5),k=h(g,.25,2.5),S=h(m,.25,8),j=h(x,.05,1),F=h(se,-180,180),L=h(ne,0,2),P=h(oe,.35,1.65),R=(0,f.useMemo)(()=>be(e,{variant:t,mode:b,speed:d.speed,size:v,gap:w,length:y,density:k,strokeWidth:S,opacity:d.opacity}),[e,b,k,w,y,v,S,t]);(0,f.useEffect)(()=>{let I=_.current?.contentWindow;I&&I.postMessage({type:"threeui-controls",controls:{mode:b,speed:A,size:v,gap:w,length:y,density:k,strokeWidth:S,opacity:j}},"*")},[b,k,w,y,j,v,A,S,R]);let ge=F===0&&L===1&&P===1?void 0:`hue-rotate(${F}deg) saturate(${L}) brightness(${P})`;return(0,C.jsx)("iframe",{ref:_,className:le,title:e.title,srcDoc:R,sandbox:"allow-scripts",loading:"eager",style:{display:"block",width:"100%",height:"100%",border:0,background:pe,filter:ge,...ce}})}function l(e){return function(t){return(0,C.jsx)(re,{...t,definition:e})}}var at=l(o.constellationField),it=l(o.particleDrift),rt=l(o.particleNetwork),st=l(o.fluxVortex),nt=l(o.portalField),ot=l(o.flowField),lt=l(o.amberHalftone),ae={layers:o.diagnosticsLayers,nodes:o.diagnosticsNodes,flow:o.diagnosticsFlow},ve={variant:"layers"};function ct({variant:e=ve.variant,...t}){let a=ae[e]??ae.layers;return(0,C.jsx)(re,{...t,definition:a})}var dt=l(o.signalParticles),pt=l(o.skeuomorphicToggle),gt=l(o.matrixField),ht=l(o.gatewayFlow),ut=l(o.connectivityGraph),ft=l(o.interfaceLines),xt=l(o.wireframeForms),mt=l(o.defenseLines),bt=l(o.overrideGrid),vt=l(o.topoField);export{lt as AmberHalftone,ut as ConnectivityGraph,at as ConstellationField,ve as DIAGNOSTICS_PANEL_DEFAULTS,mt as DefenseLines,ct as DiagnosticsPanel,ot as FlowField,st as FluxVortex,ht as GatewayFlow,ft as InterfaceLines,gt as MatrixField,d as NEUFORM_BATCH_DEFAULTS,bt as OverrideGrid,it as ParticleDrift,rt as ParticleNetwork,nt as PortalField,dt as SignalParticles,pt as SkeuomorphicToggle,vt as TopoField,xt as WireframeForms};

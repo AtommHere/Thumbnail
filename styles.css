@@ -17,7 +17,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 .plane{pointer-events:none}
 .gallery-status{position:absolute;inset:0;display:grid;place-items:center;margin:0;padding:24px;text-align:center;color:var(--muted);pointer-events:none}
 .gallery-status[hidden]{display:none}
-.project-tile{position:absolute;left:50%;top:50%;transform-origin:0 0;overflow:hidden;padding:0;border-radius:var(--tile-radius,14px);background:#202a40;text-align:left;pointer-events:auto;isolation:isolate;backface-visibility:hidden;will-change:transform;cursor:pointer}
+.project-tile{position:absolute;left:50%;top:50%;transform-origin:0 0;overflow:hidden;padding:0;border-radius:var(--tile-radius,14px);background:#202a40;text-align:left;pointer-events:auto;isolation:isolate;backface-visibility:hidden;cursor:pointer}
 .project-tile img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;pointer-events:none;transform:scale(1.045)}
 .project-tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 38%,rgba(3,7,17,.12) 62%,rgba(3,7,17,.66));pointer-events:none}
 .project-tile:focus-visible{outline-offset:-4px;z-index:2}

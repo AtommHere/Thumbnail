@@ -1,17 +1,4 @@
-import {
-  require_jsx_runtime,
-  require_react
-} from "./chunk-N6UGQIPG.js";
-import {
-  __toESM
-} from "./chunk-JSBRDJBE.js";
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/NeuformIsolatedEffects.js
-var import_jsx_runtime = __toESM(require_jsx_runtime(), 1);
-var import_react = __toESM(require_react(), 1);
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/aetheris-labs.html.js
-var n = `<!DOCTYPE html>
+import{b as B,c as fe,d as he}from"./chunk-O4OECIKR.js";var b=B(he(),1),p=B(fe(),1);var H=`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8">
@@ -345,10 +332,7 @@ var n = `<!DOCTYPE html>
     })();
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/audio-wordmark.html.js
-var n2 = `<!DOCTYPE html>
+</html>`;var I=`<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -737,10 +721,7 @@ var n2 = `<!DOCTYPE html>
 <\/script>
 </body>
 </html>
-`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/dot-border-button.html.js
-var n3 = `<!DOCTYPE html>
+`;var D=`<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -1135,10 +1116,7 @@ var n3 = `<!DOCTYPE html>
   
 </body>
 </html>
-`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/creator-studio-intro.html.js
-var e = `<!DOCTYPE html>
+`;var q=`<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -2308,10 +2286,7 @@ var e = `<!DOCTYPE html>
 <\/script>
 </body>
 </html>
-`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/epilude-footer.html.js
-var n4 = `<!DOCTYPE html>
+`;var O=`<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -2755,10 +2730,7 @@ var n4 = `<!DOCTYPE html>
 <\/script>
 </body>
 </html>
-`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/digital-expanse.html.js
-var e2 = `<!DOCTYPE html>
+`;var W=`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -3060,10 +3032,7 @@ var e2 = `<!DOCTYPE html>
         });
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/floating-dots-cta.html.js
-var n5 = `<!DOCTYPE html>
+</html>`;var G=`<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -3405,10 +3374,7 @@ var n5 = `<!DOCTYPE html>
   
 </body>
 </html>
-`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/gallery-heading.html.js
-var n6 = `<!DOCTYPE html>
+`;var j=`<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -3928,10 +3894,7 @@ window.__time = function(){ return tNow; };
 <\/script>
 </body>
 </html>
-`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/generate-button.html.js
-var n7 = `<!DOCTYPE html>
+`;var N=`<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -4456,10 +4419,7 @@ var n7 = `<!DOCTYPE html>
   
 </body>
 </html>
-`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/glassmorphism-cta.html.js
-var e3 = `<!DOCTYPE html>
+`;var U=`<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -4610,10 +4570,7 @@ var e3 = `<!DOCTYPE html>
   
 </body>
 </html>
-`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/gradient-beam-cta.html.js
-var e4 = `<!DOCTYPE html>
+`;var Y=`<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -4763,10 +4720,7 @@ var e4 = `<!DOCTYPE html>
   
 </body>
 </html>
-`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/gradient-cta.html.js
-var e5 = `<!DOCTYPE html>
+`;var V=`<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -4892,10 +4846,7 @@ var e5 = `<!DOCTYPE html>
   
 </body>
 </html>
-`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/gradient-pill-button.html.js
-var e6 = `<!DOCTYPE html>
+`;var X=`<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -5034,10 +4985,7 @@ var e6 = `<!DOCTYPE html>
   
 </body>
 </html>
-`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/ignition-terminal.html.js
-var n8 = `<!DOCTYPE html>
+`;var $=`<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -5355,10 +5303,7 @@ var n8 = `<!DOCTYPE html>
     })();
   <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/launch-button.html.js
-var e7 = `<!DOCTYPE html>
+</html>`;var Z=`<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -5484,10 +5429,7 @@ var e7 = `<!DOCTYPE html>
   
 </body>
 </html>
-`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/imaginie-starfield.html.js
-var n9 = `<!DOCTYPE html>
+`;var K=`<!DOCTYPE html>
 <html lang="en"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -5883,10 +5825,7 @@ var n9 = `<!DOCTYPE html>
   } else {
     setupVideos();
   }
-})();<\/script></body></html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/nexus-tactile.html.js
-var n10 = `<!DOCTYPE html>
+})();<\/script></body></html>`;var J=`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -6247,10 +6186,7 @@ var n10 = `<!DOCTYPE html>
         })();
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/nexus-topology.html.js
-var t = `<!DOCTYPE html>
+</html>`;var Q=`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -6557,10 +6493,7 @@ var t = `<!DOCTYPE html>
         animate();
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/sliding-text-cta.html.js
-var e8 = `<!DOCTYPE html>
+</html>`;var ee=`<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -6692,10 +6625,7 @@ var e8 = `<!DOCTYPE html>
   
 </body>
 </html>
-`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/spinning-border-button.html.js
-var e9 = `<!DOCTYPE html>
+`;var te=`<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -6830,10 +6760,7 @@ var e9 = `<!DOCTYPE html>
   
 </body>
 </html>
-`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/thinking-button.html.js
-var n11 = `<!doctype html>
+`;var ae=`<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -7133,10 +7060,7 @@ var n11 = `<!doctype html>
 <\/script>
 </body>
 </html>
-`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/performance-gauges.html.js
-var e10 = `<!DOCTYPE html>
+`;var x=`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -7938,10 +7862,7 @@ var e10 = `<!DOCTYPE html>
     <\/script>
 </body>
 </html>
-`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/platform-core.html.js
-var n12 = `<!DOCTYPE html>
+`;var re=`<!DOCTYPE html>
 <html lang="en" class="antialiased selection:bg-cyan-500/30 selection:text-cyan-50">
 <head>
     <meta charset="UTF-8">
@@ -8304,10 +8225,7 @@ var n12 = `<!DOCTYPE html>
 
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/strata-cloud.html.js
-var t2 = `<!DOCTYPE html>
+</html>`;var ie=`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8">
@@ -8777,10 +8695,7 @@ var t2 = `<!DOCTYPE html>
         requestAnimationFrame(frame);
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/valence-core.html.js
-var n13 = `<!DOCTYPE html>
+</html>`;var oe=`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -9151,10 +9066,7 @@ var n13 = `<!DOCTYPE html>
         })();
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/vanguard-dimensional.html.js
-var n14 = `<!doctype html>
+</html>`;var ne=`<!doctype html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -9539,10 +9451,7 @@ var n14 = `<!doctype html>
     <\/script>
 
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/vertex-9.html.js
-var n15 = `<!doctype html>
+</html>`;var se=`<!doctype html>
 <html lang="en"><head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9785,10 +9694,7 @@ var n15 = `<!doctype html>
         });
     <\/script>
 
-</body></html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/sources/void-protocol.html.js
-var e11 = `<!doctype html>
+</body></html>`;var le=`<!doctype html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -10145,10 +10051,7 @@ var e11 = `<!doctype html>
         }
     <\/script>
 </body>
-</html>`;
-
-// node_modules/@designcodeio/threeui/lib-dist/shaders/neuform-isolated/NeuformIsolatedEffects.js
-var ge = `<svg viewBox="0 0 512 512" aria-hidden="true">
+</html>`;var ue=`<svg viewBox="0 0 512 512" aria-hidden="true">
   <defs>
     <mask id="threeui-intro-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
       <rect width="512" height="512" fill="#000"/>
@@ -10160,176 +10063,18 @@ var ge = `<svg viewBox="0 0 512 512" aria-hidden="true">
     </mask>
   </defs>
   <rect width="512" height="512" fill="#f5f5f7" mask="url(#threeui-intro-cut)"/>
-</svg>`;
-var he = `<svg width="1600" height="300" viewBox="0 0 1600 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+</svg>`,me=`<svg width="1600" height="300" viewBox="0 0 1600 300" fill="none" xmlns="http://www.w3.org/2000/svg">
   <text x="800" y="235" text-anchor="middle" fill="#F4F4F0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="240" font-weight="900" letter-spacing="-8">SHADERS</text>
-</svg>`;
-var k = {
-  mode: "dark",
-  hue: 0,
-  saturation: 1,
-  brightness: 1
-};
-var T = {
-  /* matte — museum colours under one soft rise of noise, a light sans on
-     wide tracking, and a ring that is sprung rather than eased */
-  "rising-diagonal": {
-    title: "Twelve Works in Slow Orbit",
-    headline: ["TWELVE WORKS", "IN SLOW ORBIT"],
-    headlineWidths: [1846, 2e3],
-    axis: 25.5,
-    phase: 93,
-    direction: 1,
-    field: "matte",
-    palette: [
-      "#e9e5dd",
-      "#20232a",
-      "#c25a43",
-      "#2f5b4e",
-      "#d6cfc2",
-      "#3a4763",
-      "#dda45c",
-      "#14161a",
-      "#a7b3a4",
-      "#f3f1ec",
-      "#5a6670",
-      "#8c4b3f"
-    ],
-    /* headline ink: [muted line, emphasis line, offset plate] */
-    ink: { dark: ["#8d949c", "#ffffff", "#20232a"], light: ["#6b7280", "#111827", "#e9e5dd"] },
-    type: { font: "sans", weight: "400", headlineSize: 1.15, tracking: 0.1 },
-    motion: { spring: true, ease: 0.42 }
-  },
-  /* glitch — broadcast colours torn into flat blocks, rows out of register,
-     and a bold sans that breaks up with them */
-  "falling-diagonal": {
-    title: "Signal Lost, Image Holding",
-    headline: ["SIGNAL LOST", "IMAGE HOLDING"],
-    headlineWidths: [1622, 1917],
-    axis: -25.5,
-    phase: 87,
-    direction: -1,
-    field: "glitch",
-    palette: [
-      "#0b0b12",
-      "#ff2f6d",
-      "#00e6ff",
-      "#13f28a",
-      "#f2f2f8",
-      "#7a1bff",
-      "#101018",
-      "#ff7a1a",
-      "#141a2e",
-      "#e01f52",
-      "#1a1a26",
-      "#0ac2d8"
-    ],
-    /* headline ink: [muted line, emphasis line, offset plate] */
-    ink: { dark: ["#ff2f6d", "#f2f2f8", "#0b0b12"], light: ["#c81049", "#111827", "#f2f2f8"] },
-    type: { font: "sans", weight: "700", headlineSize: 1.2, tracking: 0 },
-    motion: { spring: false, ease: 0.12 }
-  },
-  /* riso — print colours dithered to three tones over a lit corner, set in
-     an old-style serif with a hard offset plate behind it */
-  "horizontal-sweep": {
-    title: "Prints from the Flat Files",
-    headline: ["PRINTS FROM", "THE FLAT FILES"],
-    headlineWidths: [1506, 1917],
-    axis: 0,
-    phase: 90,
-    direction: 1,
-    field: "riso",
-    palette: [
-      "#e0b64a",
-      "#b1512a",
-      "#6d7638",
-      "#ecdfc2",
-      "#2f6b66",
-      "#8a3a2b",
-      "#d69b3e",
-      "#3c4630",
-      "#c06e3a",
-      "#e6d3a8",
-      "#546d76",
-      "#7a4726"
-    ],
-    /* headline ink: [muted line, emphasis line, offset plate] */
-    ink: { dark: ["#e0b64a", "#f4e9d2", "#6d2a16"], light: ["#8a3a2b", "#2b2018", "#e0b64a"] },
-    type: { font: "oldstyle", weight: "700", headlineSize: 1.2, tracking: 0.03 },
-    motion: { spring: false, ease: 0.9 }
-  },
-  /* halftone — one ink on one stock, shaded only by dot size, under a high
-     contrast didone */
-  "vertical-loop": {
-    title: "One Wall, Twelve Plates",
-    headline: ["ONE WALL", "TWELVE PLATES"],
-    headlineWidths: [1132, 1840],
-    axis: 90,
-    phase: 0,
-    direction: -1,
-    field: "halftone",
-    palette: [
-      "#12110f",
-      "#f2efe8",
-      "#1c1b18",
-      "#e4e0d7",
-      "#2b2a26",
-      "#d6d1c6",
-      "#0a0a09",
-      "#faf8f3",
-      "#1f1e1a",
-      "#eae6dd",
-      "#161513",
-      "#c0402c"
-    ],
-    /* headline ink: [muted line, emphasis line, offset plate] */
-    ink: { dark: ["#c0402c", "#f2efe8", "#12110f"], light: ["#c0402c", "#12110f", "#e4e0d7"] },
-    type: { font: "didone", weight: "400", headlineSize: 1.25, tracking: 0.06 },
-    motion: { spring: false, ease: 0.55 }
-  }
-};
-var B = {
-  serif: '"Times New Roman",Times,"Liberation Serif","Nimbus Roman",serif',
-  didone: 'Didot,"Bodoni 72","Bodoni MT","Playfair Display",Georgia,serif',
-  oldstyle: '"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif',
-  sans: '"Helvetica Neue",Helvetica,"Inter",Arial,system-ui,sans-serif'
-};
-var me = ["400", "700"];
-var R = {
-  variant: "rising-diagonal"
-};
-function be(e12, r) {
-  const t3 = r === "light" ? "#f4f7fb" : "#111318", n16 = r === "light" ? ["#60a5fa", "#3b82f6", "#2563eb"] : ["#2563eb", "#1d4ed8", "#1e40af"];
-  return e12.replace("<title>Uploading \u2014 glowing border microinteraction</title>", "<title>Thinking \u2014 glowing border microinteraction</title>").replace("<style>", `<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300&display=swap" rel="stylesheet">
-<style>`).replaceAll("#1d1d1d", t3).replace("var word = 'Uploading'", "var word = 'Thinking'").replace(
-    `var FONT = '300 100px -apple-system, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Inter, system-ui, "Segoe UI", Roboto, sans-serif';`,
-    `var FONT = '300 100px Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';`
-  ).replace(
-    `      if(glyphs[i].ch === 'g') doubleStoreyG(c);
-      else{`,
-    "      {"
-  ).replace("grd.addColorStop(0, '#2e3242');", `grd.addColorStop(0, '${n16[0]}');`).replace("grd.addColorStop(0.55, '#2b2f3c');", `grd.addColorStop(0.55, '${n16[1]}');`).replace("grd.addColorStop(1, '#272c36');", `grd.addColorStop(1, '${n16[2]}');`).replaceAll("rgb(83,92,135)", "rgb(219,234,254)").replaceAll("rgb(97,106,150)", "rgb(239,246,255)").replace("rgb(133,141,189)", "rgb(255,255,255)").replace(
-    "  var CX = 1024 - 22, CY = 1024 + 11.5;   /* button centre in the source recording */",
-    `  var SCL = 0.49;                          /* hero button -> normal button */
-  var CX = (1024 - 22)/SCL, CY = (1024 + 11.5)/SCL;`
-  ).replace("    k = S*dpr/REF;", "    k = S*dpr/REF*SCL;").replace("  var PW = 976, PH = 345, PR = 100;", "  var PW = 1010, PH = 345, PR = 100;").replace(
-    "  var TXT_W = 778, TXT_CAP = 120, TXT_BASE = 1093;",
-    `  var TXT_W = 450, TXT_CAP = 79, TXT_BASE = CY + 38;
+</svg>`,k={mode:"dark",hue:0,saturation:1,brightness:1},E={"rising-diagonal":{title:"Twelve Works in Slow Orbit",headline:["TWELVE WORKS","IN SLOW ORBIT"],headlineWidths:[1846,2e3],axis:25.5,phase:93,direction:1,field:"matte",palette:["#e9e5dd","#20232a","#c25a43","#2f5b4e","#d6cfc2","#3a4763","#dda45c","#14161a","#a7b3a4","#f3f1ec","#5a6670","#8c4b3f"],ink:{dark:["#8d949c","#ffffff","#20232a"],light:["#6b7280","#111827","#e9e5dd"]},type:{font:"sans",weight:"400",headlineSize:1.15,tracking:.1},motion:{spring:!0,ease:.42}},"falling-diagonal":{title:"Signal Lost, Image Holding",headline:["SIGNAL LOST","IMAGE HOLDING"],headlineWidths:[1622,1917],axis:-25.5,phase:87,direction:-1,field:"glitch",palette:["#0b0b12","#ff2f6d","#00e6ff","#13f28a","#f2f2f8","#7a1bff","#101018","#ff7a1a","#141a2e","#e01f52","#1a1a26","#0ac2d8"],ink:{dark:["#ff2f6d","#f2f2f8","#0b0b12"],light:["#c81049","#111827","#f2f2f8"]},type:{font:"sans",weight:"700",headlineSize:1.2,tracking:0},motion:{spring:!1,ease:.12}},"horizontal-sweep":{title:"Prints from the Flat Files",headline:["PRINTS FROM","THE FLAT FILES"],headlineWidths:[1506,1917],axis:0,phase:90,direction:1,field:"riso",palette:["#e0b64a","#b1512a","#6d7638","#ecdfc2","#2f6b66","#8a3a2b","#d69b3e","#3c4630","#c06e3a","#e6d3a8","#546d76","#7a4726"],ink:{dark:["#e0b64a","#f4e9d2","#6d2a16"],light:["#8a3a2b","#2b2018","#e0b64a"]},type:{font:"oldstyle",weight:"700",headlineSize:1.2,tracking:.03},motion:{spring:!1,ease:.9}},"vertical-loop":{title:"One Wall, Twelve Plates",headline:["ONE WALL","TWELVE PLATES"],headlineWidths:[1132,1840],axis:90,phase:0,direction:-1,field:"halftone",palette:["#12110f","#f2efe8","#1c1b18","#e4e0d7","#2b2a26","#d6d1c6","#0a0a09","#faf8f3","#1f1e1a","#eae6dd","#161513","#c0402c"],ink:{dark:["#c0402c","#f2efe8","#12110f"],light:["#c0402c","#12110f","#e4e0d7"]},type:{font:"didone",weight:"400",headlineSize:1.25,tracking:.06},motion:{spring:!1,ease:.55}}},A={serif:'"Times New Roman",Times,"Liberation Serif","Nimbus Roman",serif',didone:'Didot,"Bodoni 72","Bodoni MT","Playfair Display",Georgia,serif',oldstyle:'"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif',sans:'"Helvetica Neue",Helvetica,"Inter",Arial,system-ui,sans-serif'},ve=["400","700"],_={variant:"rising-diagonal"};function xe(e,t){let a=t==="light"?"#f4f7fb":"#111318",o=t==="light"?["#60a5fa","#3b82f6","#2563eb"]:["#2563eb","#1d4ed8","#1e40af"];return e.replace("<title>Uploading \u2014 glowing border microinteraction</title>","<title>Thinking \u2014 glowing border microinteraction</title>").replace("<style>",`<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300&display=swap" rel="stylesheet">
+<style>`).replaceAll("#1d1d1d",a).replace("var word = 'Uploading'","var word = 'Thinking'").replace(`var FONT = '300 100px -apple-system, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Inter, system-ui, "Segoe UI", Roboto, sans-serif';`,`var FONT = '300 100px Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';`).replace(`      if(glyphs[i].ch === 'g') doubleStoreyG(c);
+      else{`,"      {").replace("grd.addColorStop(0, '#2e3242');",`grd.addColorStop(0, '${o[0]}');`).replace("grd.addColorStop(0.55, '#2b2f3c');",`grd.addColorStop(0.55, '${o[1]}');`).replace("grd.addColorStop(1, '#272c36');",`grd.addColorStop(1, '${o[2]}');`).replaceAll("rgb(83,92,135)","rgb(219,234,254)").replaceAll("rgb(97,106,150)","rgb(239,246,255)").replace("rgb(133,141,189)","rgb(255,255,255)").replace("  var CX = 1024 - 22, CY = 1024 + 11.5;   /* button centre in the source recording */",`  var SCL = 0.49;                          /* hero button -> normal button */
+  var CX = (1024 - 22)/SCL, CY = (1024 + 11.5)/SCL;`).replace("    k = S*dpr/REF;","    k = S*dpr/REF*SCL;").replace("  var PW = 976, PH = 345, PR = 100;","  var PW = 1010, PH = 345, PR = 100;").replace("  var TXT_W = 778, TXT_CAP = 120, TXT_BASE = 1093;",`  var TXT_W = 450, TXT_CAP = 79, TXT_BASE = CY + 38;
   var BR_R = 13, BR_SP = 40, BR_GAP = 78;   /* braille dot radius, cell pitch, gap to label */
   var BR_W = BR_SP + 2*BR_R, BR_SHIFT = (BR_W + BR_GAP)/2;
   /* the terminal 'dots' spinner, as raised-dot masks: bit 0..2 = left column top->bottom, 3..5 = right */
   var BRAILLE = [0x0B,0x19,0x39,0x38,0x3C,0x34,0x26,0x27,0x07,0x0F];
-  var BR_STEPS = 30;                        /* three full spinner cycles per lap, so the loop still joins */`
-  ).replace(
-    "  var glyphs = [], fontPx = 169, tracking = 0, textX = 0;",
-    "  var glyphs = [], fontPx = 169, tracking = 0, textX = 0, brailleX = 0;"
-  ).replace(
-    "    textX = (CX + 4)*k - TXT_W*k/2 + lead;",
-    `    textX = (CX + 4)*k - TXT_W*k/2 + lead + BR_SHIFT*k;
-    brailleX = (CX + 4)*k - (BR_W + BR_GAP + TXT_W)*k/2 + BR_R*k;`
-  ).replace(
-    "  function label(c, ph){",
-    `  /* the spinner is drawn as dots rather than braille glyphs, so it never depends
+  var BR_STEPS = 30;                        /* three full spinner cycles per lap, so the loop still joins */`).replace("  var glyphs = [], fontPx = 169, tracking = 0, textX = 0;","  var glyphs = [], fontPx = 169, tracking = 0, textX = 0, brailleX = 0;").replace("    textX = (CX + 4)*k - TXT_W*k/2 + lead;",`    textX = (CX + 4)*k - TXT_W*k/2 + lead + BR_SHIFT*k;
+    brailleX = (CX + 4)*k - (BR_W + BR_GAP + TXT_W)*k/2 + BR_R*k;`).replace("  function label(c, ph){",`  /* the spinner is drawn as dots rather than braille glyphs, so it never depends
      on a system face carrying the U+28xx block */
   function braille(c, ph){
     var mask = BRAILLE[Math.floor(ph*BR_STEPS) % BRAILLE.length];
@@ -10343,24 +10088,10 @@ function be(e12, r) {
     }
   }
 
-  function label(c, ph){`
-  ).replace(`    plate(ctx);
-    label(ctx, ph);`, `    plate(ctx);
+  function label(c, ph){`).replace(`    plate(ctx);
+    label(ctx, ph);`,`    plate(ctx);
     braille(ctx, ph);
-    label(ctx, ph);`);
-}
-function ve(e12, r) {
-  return r !== "dark" ? e12 : e12.replace("from-black/10 via-black/20 to-black/10", "from-white/[0.16] via-white/[0.07] to-white/[0.16]").replace("text-black/60", "text-white/70").replace("text-slate-600", "text-slate-200").replace('stroke="#666"', 'stroke="#e5e7eb"').replace("hover:bg-slate-50", "hover:bg-white/10");
-}
-function xe(e12, r) {
-  return r !== "light" ? e12 : e12.replaceAll("#fffa", "#111a").replaceAll("#fffd", "#111d").replaceAll("#fff4", "#1114").replaceAll("#fff3", "#1113").replaceAll("#fff2", "#1112");
-}
-var ke = /function buildLabels\(\)\{[\s\S]*?\n\}\n\nfunction resize/;
-var Se = /function buildHead\(\)\{[\s\S]*?\n\}\n\nfunction buildLabels/;
-var we = /function lin\(x,x0,y0,x1,y1,stops\)\{[\s\S]*?\n\];\n\nfunction roundRectPath/;
-var ye = /    \/\* film grain \*\/\n[\s\S]*?\n    x\.restore\(\);\n    front\.push\(c\);/;
-var Ee = /var t0 = performance\.now\(\), tNow = 0, playing = true;[\s\S]*?window\.__play = function\(\)\{ t0 = performance\.now\(\) - tNow\*1000; playing = true; \};/;
-var Ae = `function buildHead(){
+    label(ctx, ph);`)}function be(e,t){return t!=="dark"?e:e.replace("from-black/10 via-black/20 to-black/10","from-white/[0.16] via-white/[0.07] to-white/[0.16]").replace("text-black/60","text-white/70").replace("text-slate-600","text-slate-200").replace('stroke="#666"','stroke="#e5e7eb"').replace("hover:bg-slate-50","hover:bg-white/10")}function we(e,t){return t!=="light"?e:e.replaceAll("#fffa","#111a").replaceAll("#fffd","#111d").replaceAll("#fff4","#1114").replaceAll("#fff3","#1113").replaceAll("#fff2","#1112")}var ye=/function buildLabels\(\)\{[\s\S]*?\n\}\n\nfunction resize/,ke=/function buildHead\(\)\{[\s\S]*?\n\}\n\nfunction buildLabels/,Se=/function lin\(x,x0,y0,x1,y1,stops\)\{[\s\S]*?\n\];\n\nfunction roundRectPath/,Te=/    \/\* film grain \*\/\n[\s\S]*?\n    x\.restore\(\);\n    front\.push\(c\);/,Ce=/var t0 = performance\.now\(\), tNow = 0, playing = true;[\s\S]*?window\.__play = function\(\)\{ t0 = performance\.now\(\) - tNow\*1000; playing = true; \};/,Ee=`function buildHead(){
   headLayer = mkc(Math.max(1,W), Math.max(1,H));
   var x = headLayer.getContext('2d');
   if (x.letterSpacing !== undefined) x.letterSpacing = (HEAD_TRACK*HEAD_CAP*HEAD_SIZE*K).toFixed(2)+'px';
@@ -10414,8 +10145,7 @@ function headGlitch(x){
   x.restore();
 }
 
-function buildLabels`;
-var Te = `function fill(x,style){ x.fillStyle = style; x.fillRect(0,0,TS,TS); }
+function buildLabels`,Ae=`function fill(x,style){ x.fillStyle = style; x.fillRect(0,0,TS,TS); }
 
 function rgbOf(hex){
   var v = parseInt(hex.slice(1),16);
@@ -10595,8 +10325,7 @@ var ART = (function(){
   return list;
 })();
 
-function roundRectPath`;
-var Be = `var tNow = 0, playing = true, hovering = false, rate = 0, vel = 0, settled = false, last = performance.now();
+function roundRectPath`,_e=`var tNow = 0, playing = true, hovering = false, rate = 0, vel = 0, settled = false, last = performance.now();
 
 function setHover(state){
   if (hovering === state) return;
@@ -10660,346 +10389,30 @@ window.__seek = function(t){
   playing = false;
   render(tNow);
 };
-window.__play = function(){ last = performance.now(); playing = true; settled = false; };`;
-function M(e12, r, t3) {
-  const n16 = r === "light" ? "#f4f7fb" : "#000000", l = r === "light" ? t3.ink.light : t3.ink.dark, i = B[t3.type.font];
-  return e12.replace("<title>New Grainient Collection Added \u2014 motion</title>", `<title>${t3.title} \u2014 motion</title>`).replace("html,body{margin:0;height:100%;background:#000;overflow:hidden}", `html,body{margin:0;height:100%;background:${n16};overflow:hidden}`).replace("axis: 25.5,", `axis: ${t3.axis},`).replace("phase: 93", `phase: ${t3.phase}`).replace(
-    "  tile: 346,            /* tile side in ring units (R = a)               */",
-    `  tile: 346,            /* tile width in ring units (R = a)              */
-  aspect: 0.75,         /* tile height / width \u2014 a 4:3 landscape crop    */`
-  ).replace(
-    "  roundRectPath(ctx, TS, TS, TS*RING.radius);",
-    "  roundRectPath(ctx, TS, TS*RING.aspect, TS*RING.aspect*RING.radius);"
-  ).replace(
-    `var CAP = 142;          /* headline cap height */
-var SMALL = 22;         /* small-label cap height */`,
-    `var HEAD_CAP = 142;     /* authored headline cap height */
+window.__play = function(){ last = performance.now(); playing = true; settled = false; };`;function de(e,t,a){let o=t==="light"?"#f4f7fb":"#000000",s=t==="light"?a.ink.light:a.ink.dark,n=A[a.type.font];return e.replace("<title>New Grainient Collection Added \u2014 motion</title>",`<title>${a.title} \u2014 motion</title>`).replace("html,body{margin:0;height:100%;background:#000;overflow:hidden}",`html,body{margin:0;height:100%;background:${o};overflow:hidden}`).replace("axis: 25.5,",`axis: ${a.axis},`).replace("phase: 93",`phase: ${a.phase}`).replace("  tile: 346,            /* tile side in ring units (R = a)               */",`  tile: 346,            /* tile width in ring units (R = a)              */
+  aspect: 0.75,         /* tile height / width \u2014 a 4:3 landscape crop    */`).replace("  roundRectPath(ctx, TS, TS, TS*RING.radius);","  roundRectPath(ctx, TS, TS*RING.aspect, TS*RING.aspect*RING.radius);").replace(`var CAP = 142;          /* headline cap height */
+var SMALL = 22;         /* small-label cap height */`,`var HEAD_CAP = 142;     /* authored headline cap height */
 var HEAD_MID = 1093;    /* authored vertical centre of the two-line block */
-var HEAD_SIZE = ${t3.type.headlineSize};   /* headline size multiplier */
-var HEAD_WEIGHT = '${t3.type.weight}'; /* headline weight */
-var HEAD_TRACK = ${t3.type.tracking};   /* headline tracking, in cap heights */
-var HEAD_STYLE = '${t3.field}';
-var HEAD_SHADOW = '${l[2]}';  /* riso: the plate under the ink */
+var HEAD_SIZE = ${a.type.headlineSize};   /* headline size multiplier */
+var HEAD_WEIGHT = '${a.type.weight}'; /* headline weight */
+var HEAD_TRACK = ${a.type.tracking};   /* headline tracking, in cap heights */
+var HEAD_STYLE = '${a.field}';
+var HEAD_SHADOW = '${s[2]}';  /* riso: the plate under the ink */
 var HEAD_GHOST = ['#ff2f6d','#00e6ff'];  /* glitch: the two channel ghosts */
-var PLATES = ${JSON.stringify(t3.palette)};
-var FIELD = '${t3.field}';       /* which painter shades the plates */
-var EASE = ${t3.motion.ease};        /* seconds for the orbit to reach hover speed */
-var SPRING = ${t3.motion.spring ? 1 : 0}, SPRING_K = 26, SPRING_D = 5.7;`
-  ).replace(
-    `var SANS = '"Helvetica Neue",Helvetica,"Inter",Arial,system-ui,sans-serif';`,
-    `var SANS = '${i}';`
-  ).replace("{ s:'NEW GRAINIENT',    top:930,  w:1370, fill:'#d0d0d0' }", `{ s:'${t3.headline[0]}', top:930,  w:${t3.headlineWidths[0]}, fill:'${l[0]}' }`).replace("{ s:'COLLECTION ADDED', top:1114, w:1775, fill:'#ffffff' }", `{ s:'${t3.headline[1]}', top:1114, w:${t3.headlineWidths[1]}, fill:'${l[1]}' }`).replace(' * Tile artwork \u2014 eleven grainy gradient "wallpapers"', " * Tile artwork \u2014 twelve flat plates under a procedural noise field").replace(we, Te).replace(ye, `    /* each field painter lays its own grain, at the weight its style wants */
-    front.push(c);`).replace("y.fillStyle = 'rgba(6,8,18,0.75)';", "y.fillStyle = 'rgba(10,12,24,0.45)';").replace(Se, Ae).replace(
-    ke,
-    `function buildLabels(){
+var PLATES = ${JSON.stringify(a.palette)};
+var FIELD = '${a.field}';       /* which painter shades the plates */
+var EASE = ${a.motion.ease};        /* seconds for the orbit to reach hover speed */
+var SPRING = ${a.motion.spring?1:0}, SPRING_K = 26, SPRING_D = 5.7;`).replace(`var SANS = '"Helvetica Neue",Helvetica,"Inter",Arial,system-ui,sans-serif';`,`var SANS = '${n}';`).replace("{ s:'NEW GRAINIENT',    top:930,  w:1370, fill:'#d0d0d0' }",`{ s:'${a.headline[0]}', top:930,  w:${a.headlineWidths[0]}, fill:'${s[0]}' }`).replace("{ s:'COLLECTION ADDED', top:1114, w:1775, fill:'#ffffff' }",`{ s:'${a.headline[1]}', top:1114, w:${a.headlineWidths[1]}, fill:'${s[1]}' }`).replace(' * Tile artwork \u2014 eleven grainy gradient "wallpapers"'," * Tile artwork \u2014 twelve flat plates under a procedural noise field").replace(Se,Ae).replace(Te,`    /* each field painter lays its own grain, at the weight its style wants */
+    front.push(c);`).replace("y.fillStyle = 'rgba(6,8,18,0.75)';","y.fillStyle = 'rgba(10,12,24,0.45)';").replace(ke,Ee).replace(ye,`function buildLabels(){
   /* the launch poster's corner marks and flanking notes are dropped; the
      layer stays so the compositing order below is untouched */
   labelLayer = mkc(1,1);
 }
 
-function resize`
-  ).replace("var spin = (t/DUR)*Math.PI*2;", `var spin = (t/DUR)*Math.PI*2*${t3.direction};`).replace(`ctx.fillStyle = '#000';
-  ctx.fillRect(0,0,W,H);`, `ctx.fillStyle = '${n16}';
-  ctx.fillRect(0,0,W,H);`).replace(Ee, Be);
-}
-function Re(e12, r) {
-  const t3 = r === "light" ? "[[8, 10, 15], [40, 48, 62], [85, 96, 116]]" : "[[255, 255, 255], [226, 232, 240], [191, 205, 225]]";
-  return e12.replace("<title>Epilude \u2014 Footer</title>", "<title>Shaders Particle Wordmark</title>").replace("aspect-ratio: 8.541554959785524;", "aspect-ratio: 5.333333333333333;").replace(/var WORDMARK =[\s\S]*?"<\/svg>";/, `var WORDMARK = ${JSON.stringify(he)};`).replace("var PALETTE = [[255, 255, 255], [226, 232, 240], [191, 205, 225]];", `var PALETTE = ${t3};`).replace("a: 0.04 + 0.95 * band * Math.pow(flake, 1.8)", "a: 0.14 + 0.86 * band * Math.pow(flake, 1.8)");
-}
-function Le(e12, r) {
-  const t3 = r === "light" ? "#f4f7fb" : "#000", n16 = r === "light" ? "#172033" : "#E8EEE9", l = r === "light" ? "#536076" : "#c9d4cc", i = r === "light" ? "#315efb" : "#7080ff";
-  return e12.replace("<title>Supreme Radio \u2014 Graphic Identity</title>", "<title>ThreeUI \u2014 Audio Wordmark</title>").replaceAll("supreme radio", "ThreeUI").replaceAll("#EA3927", i).replaceAll("#E8EEE9", n16).replaceAll("#E3EDE5", n16).replaceAll("#c9d4cc", l).replaceAll("#000", t3).replace("var DUR = 20;", "var DUR = 4.7;");
-}
-var o = {
-  expanse: {
-    title: "Expanse Field shader background",
-    source: e2,
-    background: "#07080b",
-    targets: [{ selector: "#glcanvas", role: "background" }]
-  },
-  starfield: {
-    title: "Imaginie star portal",
-    source: n9,
-    background: "#0d0a12",
-    theme: {
-      nativeMode: "dark",
-      lightBackground: "#f4f7fb",
-      darkBackground: "#0d0a12",
-      invertBackground: true
-    },
-    targets: [
-      { selector: "#ambient-starfield", role: "background" },
-      { selector: "#portal-stars", role: "background" },
-      { selector: ".holo-btn", role: "button" }
-    ]
-  },
-  performanceGaugesTachometer: {
-    title: "Tachometer diagnostic gauge",
-    source: e10,
-    background: "#000000",
-    targets: [{ selector: "#gauge-tachometer", role: "visual", fit: "contain-square" }]
-  },
-  performanceGaugesSpeedometer: {
-    title: "Speedometer diagnostic gauge",
-    source: e10,
-    background: "#000000",
-    targets: [{ selector: "#gauge-speedometer", role: "visual", fit: "contain-square" }]
-  },
-  performanceGaugesBoost: {
-    title: "Turbo boost diagnostic gauge",
-    source: e10,
-    background: "#000000",
-    targets: [{ selector: "#gauge-boost", role: "visual", fit: "contain-square" }]
-  },
-  performanceGaugesPower: {
-    title: "EV power diagnostic gauge",
-    source: e10,
-    background: "#000000",
-    targets: [{ selector: "#gauge-power", role: "visual", fit: "contain-square" }]
-  },
-  logicCore: {
-    title: "Logic Core isometric field",
-    source: n12,
-    background: "#050505",
-    targets: [{ selector: "#three-canvas-container", role: "background" }]
-  },
-  ignition: {
-    title: "Ignition Button shader button",
-    source: n8,
-    background: "#f0ede7",
-    theme: {
-      nativeMode: "light",
-      lightBackground: "#f0ede7",
-      darkBackground: "#121316",
-      invertBackground: true
-    },
-    targets: [
-      { selector: "#bg-gl", role: "background" },
-      { selector: "#btn", role: "button" }
-    ]
-  },
-  induction: {
-    title: "Induction Button kinetic button",
-    source: n13,
-    background: "#050505",
-    theme: {
-      nativeMode: "dark",
-      lightBackground: "#f4f7fb",
-      darkBackground: "#050505",
-      invertBackground: true
-    },
-    targets: [
-      { selector: "#bg-canvas", role: "background" },
-      { selector: "#btn", role: "button" }
-    ]
-  },
-  aetherisLabs: {
-    title: "Aetheris Labs plasma button",
-    source: n,
-    background: "#020614",
-    theme: {
-      nativeMode: "dark",
-      lightBackground: "#f4f7fb",
-      darkBackground: "#020614",
-      invertBackground: true
-    },
-    targets: [
-      { selector: "#bg-gl", role: "background" },
-      { selector: "#btn", role: "button" }
-    ]
-  },
-  tactile: {
-    title: "Nexus tactile fluidics button",
-    source: n10,
-    background: "#03090d",
-    theme: {
-      nativeMode: "dark",
-      lightBackground: "#f4f7fb",
-      darkBackground: "#03090d",
-      invertBackground: true
-    },
-    targets: [
-      { selector: "#bg-canvas", role: "background" },
-      { selector: "#btn", role: "button" }
-    ]
-  },
-  thinking: {
-    title: "Thinking Button canvas animation",
-    source: n11,
-    background: "#111318",
-    theme: {
-      lightBackground: "#f4f7fb",
-      darkBackground: "#111318"
-    },
-    transformSource: be,
-    targets: [{ selector: "#stage", role: "button" }]
-  },
-  slidingTextCta: {
-    title: "Sliding Text CTA button",
-    source: e8,
-    background: "#111318",
-    theme: { lightBackground: "#f4f7fb", darkBackground: "#111318" },
-    targets: [{ selector: ".component-wrapper button", role: "button", preserveTransform: true }]
-  },
-  floatingDotsCta: {
-    title: "Floating Dots CTA button",
-    source: n5,
-    background: "#111318",
-    theme: { lightBackground: "#f4f7fb", darkBackground: "#111318" },
-    targets: [{ selector: ".component-wrapper button", role: "button", preserveTransform: true }]
-  },
-  launchButton: {
-    title: "Gradient Launch button",
-    source: e7,
-    background: "#111318",
-    theme: { lightBackground: "#f4f7fb", darkBackground: "#111318" },
-    targets: [{ selector: ".component-wrapper button", role: "button", preserveTransform: true }]
-  },
-  dotBorderButton: {
-    title: "Dot Border button",
-    source: n3,
-    background: "#111318",
-    theme: { lightBackground: "#f4f7fb", darkBackground: "#111318" },
-    transformSource: xe,
-    targets: [{ selector: ".component-wrapper .btn-wrapper", role: "button", preserveTransform: true }]
-  },
-  gradientCta: {
-    title: "Gradient CTA button",
-    source: e5,
-    background: "#111318",
-    theme: { lightBackground: "#f4f7fb", darkBackground: "#111318" },
-    targets: [{ selector: ".component-wrapper button", role: "button", preserveTransform: true }]
-  },
-  spinningBorderButton: {
-    title: "Spinning Border button",
-    source: e9,
-    background: "#111318",
-    theme: { lightBackground: "#f4f7fb", darkBackground: "#111318" },
-    targets: [{ selector: ".component-wrapper button", role: "button", preserveTransform: true }]
-  },
-  glassmorphismCta: {
-    title: "Glassmorphism CTA button",
-    source: e3,
-    background: "#111318",
-    theme: { lightBackground: "#f4f7fb", darkBackground: "#111318" },
-    targets: [{ selector: ".component-wrapper a", role: "button", preserveTransform: true }]
-  },
-  generateButton: {
-    title: "Generate button",
-    source: n7,
-    background: "#111318",
-    theme: { lightBackground: "#f4f7fb", darkBackground: "#111318" },
-    targets: [{ selector: ".component-wrapper .btn-wrapper", role: "button", preserveTransform: true }]
-  },
-  gradientPillButton: {
-    title: "Gradient Pill button",
-    source: e6,
-    background: "#111318",
-    theme: { lightBackground: "#f4f7fb", darkBackground: "#111318" },
-    transformSource: ve,
-    targets: [{ selector: ".component-wrapper button", role: "button", preserveTransform: true }]
-  },
-  gradientBeamCta: {
-    title: "Gradient Beam CTA button",
-    source: e4,
-    background: "#111318",
-    theme: { lightBackground: "#f4f7fb", darkBackground: "#111318" },
-    targets: [{ selector: ".component-wrapper button", role: "button", preserveTransform: true }]
-  },
-  threeUIIntro: {
-    title: "ThreeUI chromatic wordmark intro",
-    source: e,
-    background: "#000000",
-    theme: {
-      nativeMode: "dark",
-      lightBackground: "#f4f7fb",
-      darkBackground: "#000000",
-      invertBackground: true
-    },
-    targets: [{ selector: "#stage", role: "background" }],
-    hiddenTargets: [".sr"],
-    introWordmark: {
-      sceneSelector: "#comp .scene:first-child",
-      text: "ThreeUI",
-      fontSize: 130,
-      endTime: 1.7,
-      holdTime: 1.1,
-      logoSvg: ge
-    }
-  },
-  particleWordmark: {
-    title: "Shaders particle wordmark",
-    source: n4,
-    background: "#0c0c0d",
-    theme: {
-      lightBackground: "#f4f7fb",
-      darkBackground: "#0c0c0d"
-    },
-    transformSource: Re,
-    targets: [{ selector: "#storm", role: "visual", fit: "wide-wordmark" }]
-  },
-  audioWordmark: {
-    title: "ThreeUI audio wordmark",
-    source: n2,
-    background: "#000000",
-    theme: {
-      lightBackground: "#f4f7fb",
-      darkBackground: "#000000"
-    },
-    transformSource: Le,
-    targets: [{ selector: "#stage", role: "visual", fit: "portrait-stage", preserveTransform: true }]
-  },
-  galleryHeading: {
-    title: "Gallery Heading canvas animation",
-    source: n6,
-    background: "#000000",
-    theme: {
-      lightBackground: "#f4f7fb",
-      darkBackground: "#000000"
-    },
-    transformSource: (e12, r) => M(e12, r, T[R.variant]),
-    targets: [{ selector: "#stage", role: "background" }]
-  },
-  dimensional: {
-    title: "Vanguard dimensional architecture",
-    source: n14,
-    background: "#050608",
-    targets: [{ selector: "#webgl-canvas", role: "background" }]
-  },
-  cloud: {
-    title: "Strata cloud migration field",
-    source: t2,
-    background: "#071010",
-    targets: [{ selector: "#c", role: "background" }]
-  },
-  vertex9: {
-    title: "Vertex 9 global data field",
-    source: n15,
-    background: "#050505",
-    targets: [{ selector: "#webgl-canvas", role: "background" }]
-  },
-  topology: {
-    title: "Nexus topology field",
-    source: t,
-    background: "#070707",
-    targets: [{ selector: "#animationCanvas", role: "background" }]
-  },
-  voidField: {
-    title: "Void Field shader background",
-    source: e11,
-    background: "#030305",
-    targets: [{ selector: "#webgl-canvas", role: "background" }]
-  }
-};
-function S(e12, r, t3) {
-  return Math.min(t3, Math.max(r, e12));
-}
-function P(e12, r) {
-  return e12.theme?.[`${r}Background`] ?? e12.background;
-}
-function Ie(e12, r) {
-  const t3 = P(e12, r), n16 = e12.theme?.invertBackground === true && e12.theme.nativeMode !== r, l = e12.transformSource?.(e12.source, r) ?? e12.source, i = JSON.stringify(e12.targets).replace(/</g, "\\u003c"), g = JSON.stringify(e12.hiddenTargets ?? []).replace(/</g, "\\u003c"), m = JSON.stringify(e12.introWordmark ?? null).replace(/</g, "\\u003c"), c = JSON.stringify(r), d = n16 ? "filter: invert(1) hue-rotate(180deg) saturate(.92) brightness(1.02) !important;" : "", h = e12.introWordmark ? `${e12.introWordmark.sceneSelector} .tx { font-size: ${e12.introWordmark.fontSize}px !important; }` : "", y = `<style data-threeui-focus>
-html, body { width: 100% !important; height: 100% !important; min-height: 0 !important; margin: 0 !important; padding: 0 !important; overflow: hidden !important; background: ${t3} !important; color-scheme: ${r} !important; }
+function resize`).replace("var spin = (t/DUR)*Math.PI*2;",`var spin = (t/DUR)*Math.PI*2*${a.direction};`).replace(`ctx.fillStyle = '#000';
+  ctx.fillRect(0,0,W,H);`,`ctx.fillStyle = '${o}';
+  ctx.fillRect(0,0,W,H);`).replace(Ce,_e)}function Me(e,t){let a=t==="light"?"[[8, 10, 15], [40, 48, 62], [85, 96, 116]]":"[[255, 255, 255], [226, 232, 240], [191, 205, 225]]";return e.replace("<title>Epilude \u2014 Footer</title>","<title>Shaders Particle Wordmark</title>").replace("aspect-ratio: 8.541554959785524;","aspect-ratio: 5.333333333333333;").replace(/var WORDMARK =[\s\S]*?"<\/svg>";/,`var WORDMARK = ${JSON.stringify(me)};`).replace("var PALETTE = [[255, 255, 255], [226, 232, 240], [191, 205, 225]];",`var PALETTE = ${a};`).replace("a: 0.04 + 0.95 * band * Math.pow(flake, 1.8)","a: 0.14 + 0.86 * band * Math.pow(flake, 1.8)")}function Re(e,t){let a=t==="light"?"#f4f7fb":"#000",o=t==="light"?"#172033":"#E8EEE9",s=t==="light"?"#536076":"#c9d4cc",n=t==="light"?"#315efb":"#7080ff";return e.replace("<title>Supreme Radio \u2014 Graphic Identity</title>","<title>ThreeUI \u2014 Audio Wordmark</title>").replaceAll("supreme radio","ThreeUI").replaceAll("#EA3927",n).replaceAll("#E8EEE9",o).replaceAll("#E3EDE5",o).replaceAll("#c9d4cc",s).replaceAll("#000",a).replace("var DUR = 20;","var DUR = 4.7;")}var r={expanse:{title:"Expanse Field shader background",source:W,background:"#07080b",targets:[{selector:"#glcanvas",role:"background"}]},starfield:{title:"Imaginie star portal",source:K,background:"#0d0a12",theme:{nativeMode:"dark",lightBackground:"#f4f7fb",darkBackground:"#0d0a12",invertBackground:!0},targets:[{selector:"#ambient-starfield",role:"background"},{selector:"#portal-stars",role:"background"},{selector:".holo-btn",role:"button"}]},performanceGaugesTachometer:{title:"Tachometer diagnostic gauge",source:x,background:"#000000",targets:[{selector:"#gauge-tachometer",role:"visual",fit:"contain-square"}]},performanceGaugesSpeedometer:{title:"Speedometer diagnostic gauge",source:x,background:"#000000",targets:[{selector:"#gauge-speedometer",role:"visual",fit:"contain-square"}]},performanceGaugesBoost:{title:"Turbo boost diagnostic gauge",source:x,background:"#000000",targets:[{selector:"#gauge-boost",role:"visual",fit:"contain-square"}]},performanceGaugesPower:{title:"EV power diagnostic gauge",source:x,background:"#000000",targets:[{selector:"#gauge-power",role:"visual",fit:"contain-square"}]},logicCore:{title:"Logic Core isometric field",source:re,background:"#050505",targets:[{selector:"#three-canvas-container",role:"background"}]},ignition:{title:"Ignition Button shader button",source:$,background:"#f0ede7",theme:{nativeMode:"light",lightBackground:"#f0ede7",darkBackground:"#121316",invertBackground:!0},targets:[{selector:"#bg-gl",role:"background"},{selector:"#btn",role:"button"}]},induction:{title:"Induction Button kinetic button",source:oe,background:"#050505",theme:{nativeMode:"dark",lightBackground:"#f4f7fb",darkBackground:"#050505",invertBackground:!0},targets:[{selector:"#bg-canvas",role:"background"},{selector:"#btn",role:"button"}]},aetherisLabs:{title:"Aetheris Labs plasma button",source:H,background:"#020614",theme:{nativeMode:"dark",lightBackground:"#f4f7fb",darkBackground:"#020614",invertBackground:!0},targets:[{selector:"#bg-gl",role:"background"},{selector:"#btn",role:"button"}]},tactile:{title:"Nexus tactile fluidics button",source:J,background:"#03090d",theme:{nativeMode:"dark",lightBackground:"#f4f7fb",darkBackground:"#03090d",invertBackground:!0},targets:[{selector:"#bg-canvas",role:"background"},{selector:"#btn",role:"button"}]},thinking:{title:"Thinking Button canvas animation",source:ae,background:"#111318",theme:{lightBackground:"#f4f7fb",darkBackground:"#111318"},transformSource:xe,targets:[{selector:"#stage",role:"button"}]},slidingTextCta:{title:"Sliding Text CTA button",source:ee,background:"#111318",theme:{lightBackground:"#f4f7fb",darkBackground:"#111318"},targets:[{selector:".component-wrapper button",role:"button",preserveTransform:!0}]},floatingDotsCta:{title:"Floating Dots CTA button",source:G,background:"#111318",theme:{lightBackground:"#f4f7fb",darkBackground:"#111318"},targets:[{selector:".component-wrapper button",role:"button",preserveTransform:!0}]},launchButton:{title:"Gradient Launch button",source:Z,background:"#111318",theme:{lightBackground:"#f4f7fb",darkBackground:"#111318"},targets:[{selector:".component-wrapper button",role:"button",preserveTransform:!0}]},dotBorderButton:{title:"Dot Border button",source:D,background:"#111318",theme:{lightBackground:"#f4f7fb",darkBackground:"#111318"},transformSource:we,targets:[{selector:".component-wrapper .btn-wrapper",role:"button",preserveTransform:!0}]},gradientCta:{title:"Gradient CTA button",source:V,background:"#111318",theme:{lightBackground:"#f4f7fb",darkBackground:"#111318"},targets:[{selector:".component-wrapper button",role:"button",preserveTransform:!0}]},spinningBorderButton:{title:"Spinning Border button",source:te,background:"#111318",theme:{lightBackground:"#f4f7fb",darkBackground:"#111318"},targets:[{selector:".component-wrapper button",role:"button",preserveTransform:!0}]},glassmorphismCta:{title:"Glassmorphism CTA button",source:U,background:"#111318",theme:{lightBackground:"#f4f7fb",darkBackground:"#111318"},targets:[{selector:".component-wrapper a",role:"button",preserveTransform:!0}]},generateButton:{title:"Generate button",source:N,background:"#111318",theme:{lightBackground:"#f4f7fb",darkBackground:"#111318"},targets:[{selector:".component-wrapper .btn-wrapper",role:"button",preserveTransform:!0}]},gradientPillButton:{title:"Gradient Pill button",source:X,background:"#111318",theme:{lightBackground:"#f4f7fb",darkBackground:"#111318"},transformSource:be,targets:[{selector:".component-wrapper button",role:"button",preserveTransform:!0}]},gradientBeamCta:{title:"Gradient Beam CTA button",source:Y,background:"#111318",theme:{lightBackground:"#f4f7fb",darkBackground:"#111318"},targets:[{selector:".component-wrapper button",role:"button",preserveTransform:!0}]},threeUIIntro:{title:"ThreeUI chromatic wordmark intro",source:q,background:"#000000",theme:{nativeMode:"dark",lightBackground:"#f4f7fb",darkBackground:"#000000",invertBackground:!0},targets:[{selector:"#stage",role:"background"}],hiddenTargets:[".sr"],introWordmark:{sceneSelector:"#comp .scene:first-child",text:"ThreeUI",fontSize:130,endTime:1.7,holdTime:1.1,logoSvg:ue}},particleWordmark:{title:"Shaders particle wordmark",source:O,background:"#0c0c0d",theme:{lightBackground:"#f4f7fb",darkBackground:"#0c0c0d"},transformSource:Me,targets:[{selector:"#storm",role:"visual",fit:"wide-wordmark"}]},audioWordmark:{title:"ThreeUI audio wordmark",source:I,background:"#000000",theme:{lightBackground:"#f4f7fb",darkBackground:"#000000"},transformSource:Re,targets:[{selector:"#stage",role:"visual",fit:"portrait-stage",preserveTransform:!0}]},galleryHeading:{title:"Gallery Heading canvas animation",source:j,background:"#000000",theme:{lightBackground:"#f4f7fb",darkBackground:"#000000"},transformSource:(e,t)=>de(e,t,E[_.variant]),targets:[{selector:"#stage",role:"background"}]},dimensional:{title:"Vanguard dimensional architecture",source:ne,background:"#050608",targets:[{selector:"#webgl-canvas",role:"background"}]},cloud:{title:"Strata cloud migration field",source:ie,background:"#071010",targets:[{selector:"#c",role:"background"}]},vertex9:{title:"Vertex 9 global data field",source:se,background:"#050505",targets:[{selector:"#webgl-canvas",role:"background"}]},topology:{title:"Nexus topology field",source:Q,background:"#070707",targets:[{selector:"#animationCanvas",role:"background"}]},voidField:{title:"Void Field shader background",source:le,background:"#030305",targets:[{selector:"#webgl-canvas",role:"background"}]}};function S(e,t,a){return Math.min(a,Math.max(t,e))}function pe(e,t){return e.theme?.[`${t}Background`]??e.background}function Le(e,t){let a=pe(e,t),o=e.theme?.invertBackground===!0&&e.theme.nativeMode!==t,s=e.transformSource?.(e.source,t)??e.source,n=JSON.stringify(e.targets).replace(/</g,"\\u003c"),u=JSON.stringify(e.hiddenTargets??[]).replace(/</g,"\\u003c"),v=JSON.stringify(e.introWordmark??null).replace(/</g,"\\u003c"),c=JSON.stringify(t),d=o?"filter: invert(1) hue-rotate(180deg) saturate(.92) brightness(1.02) !important;":"",m=e.introWordmark?`${e.introWordmark.sceneSelector} .tx { font-size: ${e.introWordmark.fontSize}px !important; }`:"",T=`<style data-threeui-focus>
+html, body { width: 100% !important; height: 100% !important; min-height: 0 !important; margin: 0 !important; padding: 0 !important; overflow: hidden !important; background: ${a} !important; color-scheme: ${t} !important; }
 body { position: relative !important; display: flex !important; align-items: center !important; justify-content: center !important; }
 body > * { visibility: hidden !important; }
 body[data-threeui-ready] > [data-threeui-role] { visibility: visible !important; }
@@ -11014,16 +10427,16 @@ body[data-threeui-ready] > [data-threeui-role] { visibility: visible !important;
 [data-threeui-role="visual"][data-threeui-fit="contain-square"] { flex: none !important; width: min(calc(100vw - 32px), calc(100vh - 32px)) !important; max-width: none !important; height: min(calc(100vw - 32px), calc(100vh - 32px)) !important; max-height: none !important; aspect-ratio: 1 / 1 !important; padding: 0 !important; overflow: hidden !important; }
 [data-threeui-role="visual"][data-threeui-fit="wide-wordmark"] { width: min(calc(100vw - 48px), 1180px) !important; max-width: calc(100vw - 48px) !important; height: auto !important; max-height: none !important; aspect-ratio: 16 / 3 !important; padding: 0 !important; overflow: hidden !important; }
 [data-threeui-role="visual"][data-threeui-fit="portrait-stage"] { position: absolute !important; top: 50% !important; right: auto !important; bottom: auto !important; left: 50% !important; width: 1080px !important; max-width: none !important; height: 1350px !important; max-height: none !important; padding: 0 !important; overflow: hidden !important; transform-origin: center !important; }
-${h}
-</style>`, b = `<script data-threeui-focus>
+${m}
+</style>`,w=`<script data-threeui-focus>
 (function () {
   document.documentElement.dataset.sfMode = ${c};
   var isolated = false;
   function isolate() {
     if (isolated) return;
-    var specs = ${i};
-    var hiddenSelectors = ${g};
-    var introWordmark = ${m};
+    var specs = ${n};
+    var hiddenSelectors = ${u};
+    var introWordmark = ${v};
     var roots = [];
     hiddenSelectors.forEach(function (selector) {
       document.querySelectorAll(selector).forEach(function (element) {
@@ -11088,165 +10501,4 @@ ${h}
   else scheduleIsolation();
   window.addEventListener('load', isolate, { once: true });
 })();
-<\/script>`;
-  return l.replace(/<\/head>/i, `${y}</head>`).replace(/<\/body>/i, `${b}</body>`);
-}
-function L({
-  definition: e12,
-  mode: r = k.mode,
-  hue: t3 = k.hue,
-  saturation: n16 = k.saturation,
-  brightness: l = k.brightness,
-  runtime: i,
-  trackPointerHover: g,
-  className: m,
-  style: c
-}) {
-  const d = (0, import_react.useRef)(null), h = r === "light" ? "light" : "dark", y = P(e12, h), b = (0, import_react.useMemo)(() => Ie(e12, h), [e12, h]), I = S(t3, -180, 180), _ = S(n16, 0, 2), D = S(l, 0.35, 1.65), W = I === 0 && _ === 1 && D === 1 ? void 0 : `hue-rotate(${I}deg) saturate(${_}) brightness(${D})`;
-  (0, import_react.useEffect)(() => {
-    const s = d.current;
-    if (!g || !s) return;
-    let u = false;
-    const f = () => {
-      u && (u = false, s.contentWindow?.postMessage({ threeuiRuntime: { hover: 0 } }, "*"));
-    }, C = (p) => {
-      p.source === s.contentWindow && p.data?.threeuiPointerOver && (u = true);
-    }, G = (p) => {
-      if (!u) return;
-      const v = s.getBoundingClientRect();
-      (p.clientX < v.left || p.clientX > v.right || p.clientY < v.top || p.clientY > v.bottom) && f();
-    };
-    return window.addEventListener("message", C), window.addEventListener("pointermove", G, true), s.addEventListener("pointerleave", f), document.addEventListener("mouseleave", f), window.addEventListener("blur", f), () => {
-      window.removeEventListener("message", C), window.removeEventListener("pointermove", G, true), s.removeEventListener("pointerleave", f), document.removeEventListener("mouseleave", f), window.removeEventListener("blur", f);
-    };
-  }, [g]);
-  const E = i ? JSON.stringify(i) : null;
-  return (0, import_react.useEffect)(() => {
-    const s = d.current;
-    if (!s || !E) return;
-    const u = () => s.contentWindow?.postMessage({ threeuiRuntime: JSON.parse(E) }, "*");
-    return u(), s.addEventListener("load", u), () => s.removeEventListener("load", u);
-  }, [E, b]), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
-    "iframe",
-    {
-      ref: d,
-      className: m,
-      "data-mode": h,
-      title: e12.title,
-      srcDoc: b,
-      sandbox: "allow-scripts",
-      loading: "eager",
-      style: {
-        display: "block",
-        width: "100%",
-        height: "100%",
-        border: 0,
-        background: y,
-        filter: W,
-        ...c
-      }
-    }
-  );
-}
-function a(e12) {
-  return function(t3) {
-    return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(L, { ...t3, definition: e12 });
-  };
-}
-var ct = a(o.expanse);
-var dt = a(o.starfield);
-var N = {
-  tachometer: o.performanceGaugesTachometer,
-  speedometer: o.performanceGaugesSpeedometer,
-  boost: o.performanceGaugesBoost,
-  power: o.performanceGaugesPower
-};
-var _e = {
-  variant: "tachometer"
-};
-function ut({ variant: e12 = _e.variant, ...r }) {
-  const t3 = N[e12] ?? N.tachometer;
-  return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(L, { ...r, definition: t3 });
-}
-var ft = a(o.logicCore);
-var pt = a(o.ignition);
-var gt = a(o.induction);
-var ht = a(o.aetherisLabs);
-var mt = a(o.tactile);
-var bt = a(o.thinking);
-var vt = a(o.slidingTextCta);
-var xt = a(o.floatingDotsCta);
-var kt = a(o.launchButton);
-var St = a(o.dotBorderButton);
-var wt = a(o.gradientCta);
-var yt = a(o.spinningBorderButton);
-var Et = a(o.glassmorphismCta);
-var At = a(o.generateButton);
-var Tt = a(o.gradientPillButton);
-var Bt = a(o.gradientBeamCta);
-var Rt = a(o.threeUIIntro);
-var Lt = a(o.particleWordmark);
-var It = a(o.audioWordmark);
-function _t({
-  variant: e12 = R.variant,
-  font: r,
-  weight: t3,
-  headlineSize: n16,
-  ...l
-}) {
-  const i = T[e12] ?? T[R.variant], g = (0, import_react.useMemo)(() => ({
-    ...o.galleryHeading,
-    title: `${i.title} canvas animation`,
-    transformSource: (c, d) => M(c, d, i)
-  }), [i]), m = (0, import_react.useMemo)(() => {
-    const c = i.type, d = t3 && me.includes(t3) ? t3 : c.weight;
-    return {
-      font: (r && B[r]) ?? B[c.font],
-      weight: d,
-      headlineSize: S(n16 ?? c.headlineSize, 0.6, 1.8)
-    };
-  }, [i, r, n16, t3]);
-  return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(L, { ...l, definition: g, runtime: m, trackPointerHover: true });
-}
-var Dt = a(o.dimensional);
-var Ct = a(o.cloud);
-var Gt = a(o.vertex9);
-var Ht = a(o.topology);
-var Nt = a(o.voidField);
-
-export {
-  k,
-  T,
-  B,
-  me,
-  R,
-  ct,
-  dt,
-  _e,
-  ut,
-  ft,
-  pt,
-  gt,
-  ht,
-  mt,
-  bt,
-  vt,
-  xt,
-  kt,
-  St,
-  wt,
-  yt,
-  Et,
-  At,
-  Tt,
-  Bt,
-  Rt,
-  Lt,
-  It,
-  _t,
-  Dt,
-  Ct,
-  Gt,
-  Ht,
-  Nt
-};
+<\/script>`;return s.replace(/<\/head>/i,`${T}</head>`).replace(/<\/body>/i,`${w}</body>`)}function M({definition:e,mode:t=k.mode,hue:a=k.hue,saturation:o=k.saturation,brightness:s=k.brightness,runtime:n,trackPointerHover:u,className:v,style:c}){let d=(0,p.useRef)(null),m=t==="light"?"light":"dark",T=pe(e,m),w=(0,p.useMemo)(()=>Le(e,m),[e,m]),R=S(a,-180,180),L=S(o,0,2),P=S(s,.35,1.65),ge=R===0&&L===1&&P===1?void 0:`hue-rotate(${R}deg) saturate(${L}) brightness(${P})`;(0,p.useEffect)(()=>{let l=d.current;if(!u||!l)return;let g=!1,f=()=>{g&&(g=!1,l.contentWindow?.postMessage({threeuiRuntime:{hover:0}},"*"))},F=h=>{h.source===l.contentWindow&&h.data?.threeuiPointerOver&&(g=!0)},z=h=>{if(!g)return;let y=l.getBoundingClientRect();(h.clientX<y.left||h.clientX>y.right||h.clientY<y.top||h.clientY>y.bottom)&&f()};return window.addEventListener("message",F),window.addEventListener("pointermove",z,!0),l.addEventListener("pointerleave",f),document.addEventListener("mouseleave",f),window.addEventListener("blur",f),()=>{window.removeEventListener("message",F),window.removeEventListener("pointermove",z,!0),l.removeEventListener("pointerleave",f),document.removeEventListener("mouseleave",f),window.removeEventListener("blur",f)}},[u]);let C=n?JSON.stringify(n):null;return(0,p.useEffect)(()=>{let l=d.current;if(!l||!C)return;let g=()=>l.contentWindow?.postMessage({threeuiRuntime:JSON.parse(C)},"*");return g(),l.addEventListener("load",g),()=>l.removeEventListener("load",g)},[C,w]),(0,b.jsx)("iframe",{ref:d,className:v,"data-mode":m,title:e.title,srcDoc:w,sandbox:"allow-scripts",loading:"eager",style:{display:"block",width:"100%",height:"100%",border:0,background:T,filter:ge,...c}})}function i(e){return function(t){return(0,b.jsx)(M,{...t,definition:e})}}var Bt=i(r.expanse),Ht=i(r.starfield),ce={tachometer:r.performanceGaugesTachometer,speedometer:r.performanceGaugesSpeedometer,boost:r.performanceGaugesBoost,power:r.performanceGaugesPower},Pe={variant:"tachometer"};function It({variant:e=Pe.variant,...t}){let a=ce[e]??ce.tachometer;return(0,b.jsx)(M,{...t,definition:a})}var Dt=i(r.logicCore),qt=i(r.ignition),Ot=i(r.induction),Wt=i(r.aetherisLabs),Gt=i(r.tactile),jt=i(r.thinking),Nt=i(r.slidingTextCta),Ut=i(r.floatingDotsCta),Yt=i(r.launchButton),Vt=i(r.dotBorderButton),Xt=i(r.gradientCta),$t=i(r.spinningBorderButton),Zt=i(r.glassmorphismCta),Kt=i(r.generateButton),Jt=i(r.gradientPillButton),Qt=i(r.gradientBeamCta),ea=i(r.threeUIIntro),ta=i(r.particleWordmark),aa=i(r.audioWordmark);function ra({variant:e=_.variant,font:t,weight:a,headlineSize:o,...s}){let n=E[e]??E[_.variant],u=(0,p.useMemo)(()=>({...r.galleryHeading,title:`${n.title} canvas animation`,transformSource:(c,d)=>de(c,d,n)}),[n]),v=(0,p.useMemo)(()=>{let c=n.type,d=a&&ve.includes(a)?a:c.weight;return{font:(t&&A[t])??A[c.font],weight:d,headlineSize:S(o??c.headlineSize,.6,1.8)}},[n,t,o,a]);return(0,b.jsx)(M,{...s,definition:u,runtime:v,trackPointerHover:!0})}var ia=i(r.dimensional),oa=i(r.cloud),na=i(r.vertex9),sa=i(r.topology),la=i(r.voidField);export{aa as AudioWordmark,oa as CloudField,na as DataField,ia as DimensionalField,Vt as DotBorderButton,Bt as ExpanseField,Ut as FloatingDotsCta,_ as GALLERY_HEADING_DEFAULTS,A as GALLERY_HEADING_FONTS,E as GALLERY_HEADING_VARIANTS,ve as GALLERY_HEADING_WEIGHTS,ra as GalleryHeading,Kt as GenerateButton,Zt as GlassmorphismCta,Qt as GradientBeamCta,Xt as GradientCta,Jt as GradientPillButton,qt as IgnitionButton,Ot as InductionButton,Yt as LaunchButton,Dt as LogicCoreField,k as NEUFORM_ISOLATED_DEFAULTS,Pe as PERFORMANCE_GAUGES_DEFAULTS,ta as ParticleWordmark,It as PerformanceGauges,Wt as PlasmaButton,Nt as SlidingTextCta,$t as SpinningBorderButton,Ht as StarPortal,Gt as TactileButton,jt as ThinkingButton,ea as ThreeUIIntro,sa as TopologyField,la as VoidField};
