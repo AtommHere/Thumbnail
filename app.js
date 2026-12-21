@@ -67,8 +67,8 @@ function measure() {
   const gap = Math.max(5, cardWidth * .014);
   stepX = cardWidth + gap;
   stepY = cardHeight + gap;
-  columns = Math.ceil(width / stepX) + 5;
-  rows = Math.ceil(height / stepY) + 5;
+  columns = Math.ceil(width / stepX) + 3;
+  rows = Math.ceil(height / stepY) + 3;
   plane.style.setProperty('--tile-radius', `${cardWidth * .036}px`);
   plane.style.setProperty('--tile-font', `${Math.max(17, cardWidth * .063)}px`);
   plane.style.setProperty('--tile-mono', `${Math.max(8, cardWidth * .022)}px`);
@@ -83,8 +83,8 @@ function measure() {
 
 function paint() {
   if (!projects.length) return;
-  const firstCol = Math.floor((-width / 2 - x) / stepX) - 2;
-  const firstRow = Math.floor((-height / 2 - y) / stepY) - 2;
+  const firstCol = Math.floor((-width / 2 - x) / stepX) - 1;
+  const firstRow = Math.floor((-height / 2 - y) / stepY) - 1;
   for (let row = 0; row < rows; row++) {
     for (let col = 0; col < columns; col++) {
       const column = firstCol + col, line = firstRow + row;
@@ -485,7 +485,7 @@ async function loadProjects() {
 }
 addEventListener('resize', measure);
 loadProjects();
-setInterval(() => { if (!document.hidden) loadProjects(); }, 5000);
+setInterval(() => { if (!document.hidden) loadProjects(); }, 30000);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) loadProjects(); });
 if (hireCta && 'IntersectionObserver' in window) {
   const galleryObserver = new IntersectionObserver(([entry]) => {
