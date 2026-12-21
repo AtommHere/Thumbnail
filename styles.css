@@ -37,7 +37,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 .tool-button svg,.motion-controls svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .accent-button{background:var(--accent);color:#0b1831;font-size:24px;line-height:1}
 .accent-button span{-webkit-text-stroke:1px currentColor}
-.accent-button:hover{background:#d8e8ff}
+.accent-button:hover,.accent-button:focus-visible,.accent-button:active{background:#d8e8ff;color:#fff}
 .search-button{width:auto;min-width:40px;padding:0 10px;font-size:11px;gap:4px;display:flex;justify-content:center}
 .gallery-controls{bottom:0;padding:0 15px 13px;justify-content:space-between;align-items:flex-end}
 .gallery-hint{display:flex;align-items:center;gap:7px;font:400 15px/1.2 Consolas,monospace;letter-spacing:.035em;text-transform:uppercase;color:#fff;text-shadow:0 1px 5px #000}
