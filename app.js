@@ -39,6 +39,12 @@ function projectPoint(px, py) {
   return { x: sx, y: sy };
 }
 
+function rotatePoint(point, center, radians) {
+  const dx = point.x - center.x, dy = point.y - center.y;
+  const cos = Math.cos(radians), sin = Math.sin(radians);
+  return { x: center.x + dx * cos - dy * sin, y: center.y + dx * sin + dy * cos };
+}
+
 function createTile() {
   const button = document.createElement('button');
   button.className = 'project-tile';
@@ -62,9 +68,9 @@ function createTile() {
 function measure() {
   width = viewport.clientWidth;
   height = viewport.clientHeight;
-  cardWidth = clamp(width / 3.12, 245, 560);
+  cardWidth = clamp(width / 3.05, 245, 640);
   cardHeight = cardWidth * 9 / 16;
-  const gap = Math.max(5, cardWidth * .014);
+  const gap = Math.max(4, cardWidth * .012);
   stepX = cardWidth + gap;
   stepY = cardHeight + gap;
   columns = Math.ceil(width / stepX) + 3;
@@ -88,7 +94,9 @@ function paint() {
   for (let row = 0; row < rows; row++) {
     for (let col = 0; col < columns; col++) {
       const column = firstCol + col, line = firstRow + row;
-      const px = column * stepX + x, py = line * stepY + y;
+      const collageScale = width < 700 ? .55 : 1;
+      const rowStagger = (line % 2 ? .11 : -.11) * cardWidth * collageScale;
+      const px = column * stepX + x + rowStagger, py = line * stepY + y;
       const tile = tiles[row * columns + col];
       const visible = Math.abs(px) < width / 2 + stepX && Math.abs(py) < height / 2 + stepY;
       if (tile.visible !== visible) {
@@ -112,7 +120,10 @@ function paint() {
       }
       const left = px - cardWidth / 2, right = px + cardWidth / 2;
       const top = py - cardHeight / 2, bottom = py + cardHeight / 2;
-      const corners = [projectPoint(left, top), projectPoint(right, top), projectPoint(left, bottom), projectPoint(right, bottom)];
+      const center = projectPoint(px, py);
+      const angle = ((((column * 17 + line * 31) % 7) - 3) * .45 * collageScale) * Math.PI / 180;
+      const corners = [projectPoint(left, top), projectPoint(right, top), projectPoint(left, bottom), projectPoint(right, bottom)]
+        .map(point => rotatePoint(point, center, angle));
       tile.button.style.transform = projectRectangle(corners, cardWidth, cardHeight);
       if (lens > 0 || tile.lensActive) {
         const driftX = clamp((cursorX - px) / (stepX * 1.5), -1, 1) * 9 * lens;
