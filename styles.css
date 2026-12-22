@@ -270,12 +270,3 @@ dialog.contact-panel::backdrop{background:rgba(0,0,0,.8);backdrop-filter:blur(12
 .client-card--invite span:last-child{color:#a9a9a9}
 @media(max-width:760px){.client-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 22px}.client-card img{width:clamp(104px,25vw,160px)}}
 @media(max-width:760px){.client-invite-mark{width:clamp(104px,25vw,160px)}}
-
-
-
-/* Keep the process content aligned with the rest of the portfolio. */
-.process-section{width:min(1200px,calc(100% - 32px));margin:clamp(64px,9vw,128px) auto 0;padding:0;background:transparent}
-.section-head{grid-template-columns:1fr;margin-bottom:clamp(24px,3vw,40px)}
-.section-head h2{min-height:0}
-@media(min-width:640px){.process-section{width:min(1200px,calc(100% - 48px))}}
-@media(min-width:1024px){.process-section{width:min(1200px,calc(100% - 80px))}}
