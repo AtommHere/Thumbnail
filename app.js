@@ -266,7 +266,11 @@ function renderClients(clients) {
     card.append(avatar, name, subscribers);
     grid.append(card);
   }
-  const invite = document.createElement('div');
+  const invite = document.createElement('a');
+  invite.href = 'https://discord.com/users/918805964965171220';
+  invite.target = '_blank';
+  invite.rel = 'noopener noreferrer';
+  invite.setAttribute('aria-label', 'Connect with Atomm on Discord');
   invite.className = 'client-card client-card--invite';
   const addMark = document.createElement('span');
   addMark.className = 'client-invite-mark';
