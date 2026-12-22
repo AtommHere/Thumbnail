@@ -275,3 +275,10 @@ dialog.contact-panel::backdrop{background:rgba(0,0,0,.8);backdrop-filter:blur(12
 .impact-section{padding-bottom:32px}
 .process-section{margin-top:0;padding-top:24px;background:#000}
 @media(max-width:767px){.process-section{margin-top:0;padding-top:20px}}
+
+.faq-section{margin:0 auto;padding-block:clamp(48px,7vw,100px)}
+.faq-list{margin-top:28px;border-top:1px solid var(--line)}
+.faq-list details{border-bottom:1px solid var(--line)}
+.faq-list summary{cursor:pointer;padding:20px 0;font-weight:600;font-size:clamp(16px,1.5vw,20px)}
+.faq-list details p{margin:0 0 22px;color:var(--muted);line-height:1.7;max-width:760px}
+.faq-list a{color:var(--accent);text-underline-offset:3px}
