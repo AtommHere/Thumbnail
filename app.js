@@ -342,6 +342,7 @@ const searchPages = [
   { label: 'Reviews', type: 'PAGE', target: '#reviews' },
   { label: 'Behind the Layers', type: 'PAGE', target: '#mdh' },
   { label: 'About Atom', type: 'PAGE', target: '#about' },
+  { label: 'Questions? Answers.', type: 'PAGE', target: '#faq' },
   { label: 'Contact Atom', type: 'WINDOW', action: 'contact' },
 ];
 function chooseSearchItem(index) {
