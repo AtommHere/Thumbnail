@@ -341,3 +341,13 @@ dialog[open]::backdrop{animation:fade-in .25s ease}
 .process-compare__reveal{will-change:clip-path}
 .process-compare__pair{visibility:hidden;transition:opacity .55s ease,visibility .55s}
 .process-compare__pair.is-active{visibility:visible}
+
+/* Skeleton gallery. It stays invisible for the first 700ms, so quick loads never show it. */
+@keyframes skeleton-in{from{opacity:0}}
+@keyframes skeleton-sweep{from{background-position:130% 0}to{background-position:-130% 0}}
+.plane[hidden]{display:none}
+.project-tile img{transition:opacity .4s ease}
+.project-tile.is-loading{background:none;cursor:inherit}
+.project-tile.is-loading img,.project-tile.is-loading .tile-caption,.project-tile.is-loading::after{opacity:0}
+.project-tile.is-loading::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 35%,rgba(181,210,255,.13) 50%,transparent 65%) 130% 0/200% 100% no-repeat #1b2438;animation:skeleton-in .35s ease .7s backwards,skeleton-sweep 1.7s linear .7s infinite}
+@media(prefers-reduced-motion:reduce){.plane .project-tile.is-loading::before{animation:skeleton-in .01s linear .7s backwards!important}}

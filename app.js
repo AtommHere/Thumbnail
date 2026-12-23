@@ -16,6 +16,8 @@ let tiles = [], x = 0, y = 0, goalX = 0, goalY = 0, frame = 0, lastTime = 0;
 let pointer = null, activeProject = 0, effects = true;
 let cursorX = 0, cursorY = 0, lens = 0, lensGoal = 0;
 let galleryVisible = true;
+const loadedImages = new Set();
+const SKELETON_DELAY = 700; // Matches the skeleton delay in styles.css.
 
 // The gallery floats slowly on its own until someone drags, opens a dialog, tabs into it or pauses motion.
 function isDrifting() {
@@ -48,11 +50,13 @@ function projectPoint(px, py) {
 
 function createTile() {
   const button = document.createElement('button');
-  button.className = 'project-tile';
+  button.className = 'project-tile is-loading';
   const image = document.createElement('img');
         image.alt = 'Minecraft thumbnail design by Atomm';
   image.decoding = 'async';
   image.draggable = false;
+  image.addEventListener('load', () => { loadedImages.add(image.src); button.classList.remove('is-loading'); });
+  image.addEventListener('error', () => button.classList.remove('is-loading'));
   const caption = document.createElement('span');
   caption.className = 'tile-caption';
   const category = document.createElement('span');
@@ -89,7 +93,6 @@ function measure() {
 }
 
 function paint() {
-  if (!projects.length) return;
   const firstCol = Math.floor((-width / 2 - x) / stepX) - 1;
   const firstRow = Math.floor((-height / 2 - y) / stepY) - 1;
   for (let row = 0; row < rows; row++) {
@@ -101,17 +104,19 @@ function paint() {
       if (tile.visible !== visible) {
         tile.visible = visible;
         tile.button.style.visibility = visible ? 'visible' : 'hidden';
-        tile.button.tabIndex = visible ? 0 : -1;
-        tile.button.setAttribute('aria-hidden', String(!visible));
+        const usable = visible && projects.length > 0;
+        tile.button.tabIndex = usable ? 0 : -1;
+        tile.button.setAttribute('aria-hidden', String(!usable));
       }
       if (!visible) continue;
-      const index = modulo(column + line * 5, projects.length);
+      const index = projects.length ? modulo(column + line * 5, projects.length) : -1;
       if (tile.index !== index) {
         const project = projects[index];
         tile.index = index;
         tile.button.dataset.project = index;
         tile.button.setAttribute('aria-label', `View ${project.title}`);
         tile.image.src = project.image;
+        tile.button.classList.toggle('is-loading', !tile.image.complete && !loadedImages.has(tile.image.src));
         tile.image.alt = project.title.toLowerCase() === 'untitled thumbnail'
           ? 'Minecraft thumbnail design by Atomm'
           : `${project.title} — Minecraft thumbnail by Atomm`;
@@ -516,11 +521,15 @@ document.addEventListener('keydown', event => {
   if (moves[event.key]) { event.preventDefault(); moveBy(...moves[event.key]); }
   else if (event.key === 'Home') { event.preventDefault(); resetView(); }
 });
+const loadStartedAt = performance.now();
 async function loadProjects() {
   const status = $('#gallery-status');
   try {
     let response;
-    try { response = await fetch('/api/projects', { cache: 'no-store' }); } catch { /* GitHub Pages uses the static data file below. */ }
+    // Only the local server has this route; asking for it on the live site just delays the gallery.
+    if (['localhost', '127.0.0.1'].includes(location.hostname)) {
+      try { response = await fetch('/api/projects', { cache: 'no-store' }); } catch { /* Use the static data file below. */ }
+    }
     if (!response?.ok) response = await fetch('data/projects.json', { cache: 'no-store' });
     if (!response.ok) throw new Error('Project data unavailable');
     const data = await response.json();
@@ -532,12 +541,15 @@ async function loadProjects() {
     const currentId = projects[activeProject]?.id;
     projects = next;
     projectSnapshot = snapshot;
-    tiles.forEach(tile => { tile.index = -1; });
+    tiles.forEach(tile => { tile.index = -1; tile.visible = null; });
     status.hidden = projects.length > 0;
-    status.textContent = projects.length ? '' : 'No projects yet. Add a thumbnail in your Atomm admin panel.';
+    status.classList.toggle('sr-only', projects.length > 0);
+    plane.hidden = !projects.length;
+    status.textContent = projects.length ? '' : 'No thumbnails here yet.';
     if (!columns) measure();
     else paint();
-    plane.classList.add('is-ready');
+    // If the skeleton is already showing, thumbnails fade into it instead of the whole gallery zooming in.
+    if (performance.now() - loadStartedAt < SKELETON_DELAY) plane.classList.add('is-ready');
     wake();
     if (searchDialog.open) renderSearch();
     if (projectDialog.open) {
@@ -548,11 +560,14 @@ async function loadProjects() {
   } catch {
     if (!projects.length) {
       status.hidden = false;
-      status.textContent = 'Could not load your Atomm projects. Check the portfolio folder and refresh.';
+      status.classList.remove('sr-only');
+      plane.hidden = true;
+      status.textContent = 'The thumbnails could not load. Refresh the page to try again.';
     }
   }
 }
 addEventListener('resize', measure);
+measure();
 loadProjects();
 setInterval(() => { if (!document.hidden) loadProjects(); }, 30000);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) { loadProjects(); wake(); } });
