@@ -248,9 +248,11 @@ function renderClients(clients) {
     if (!match) return 0;
     return Number(match[1]) * ({ K: 1e3, M: 1e6, B: 1e9 }[String(match[2] || '').toUpperCase()] || 1);
   };
-  for (const client of [...clients].sort((a, b) => subscriberCount(b) - subscriberCount(a)).slice(0, 7)) {
+  const extraCards = [];
+  for (const [index, client] of [...clients].sort((a, b) => subscriberCount(b) - subscriberCount(a)).entries()) {
     const card = document.createElement('a');
     card.className = 'client-card';
+    if (index >= 7) { card.hidden = true; extraCards.push(card); }
     card.href = 'https://www.youtube.com/channel/' + encodeURIComponent(client.channelId);
     card.target = '_blank';
     card.rel = 'noopener noreferrer';
@@ -282,6 +284,15 @@ function renderClients(clients) {
   inviteSubscribers.textContent = '??? subscribers';
   invite.append(addMark, inviteName, inviteSubscribers);
   grid.append(invite);
+  const more = $('#clients-more');
+  more.hidden = !extraCards.length;
+  more.onclick = () => {
+    const expand = more.getAttribute('aria-expanded') !== 'true';
+    for (const card of extraCards) card.hidden = !expand;
+    more.setAttribute('aria-expanded', String(expand));
+    more.textContent = expand ? 'Show less' : 'Show more';
+    if (!expand) more.scrollIntoView({ block: 'center' });
+  };
 }
 fetch('clients.json').then(response => {
   if (!response.ok) throw new Error('Client data unavailable');

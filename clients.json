@@ -47,5 +47,40 @@
     "subscriberLabel": "131K SUBS",
     "channelId": "UCY6IHxm0lJv-EdyOsGDJ9Tw",
     "thumbnail": "images/clients/syker.webp"
+  },
+  {
+    "key": "livinglegend",
+    "name": "LivingLegend",
+    "subscriberLabel": "102K SUBS",
+    "channelId": "UC-w7DpvqumQrmXMxNujXn0A",
+    "thumbnail": "uploads/client-livinglegend.webp"
+  },
+  {
+    "key": "donvision",
+    "name": "DonVision",
+    "subscriberLabel": "69.5K SUBS",
+    "channelId": "UC2QcnyA3T0aLnD_nHEc5T5Q",
+    "thumbnail": "uploads/client-donvision.webp"
+  },
+  {
+    "key": "itznectar",
+    "name": "ItzNectar",
+    "subscriberLabel": "22.5K SUBS",
+    "channelId": "UCpbDt1C_yk1j6S1Djfq0BsA",
+    "thumbnail": "uploads/client-itznectar.webp"
+  },
+  {
+    "key": "zenpiedragon",
+    "name": "ZenpieDragon",
+    "subscriberLabel": "37.2K SUBS",
+    "channelId": "UCtC2VSLAim2UrIwQlWzqxIw",
+    "thumbnail": "uploads/client-zenpiedragon.webp"
+  },
+  {
+    "key": "navkaran",
+    "name": "Navkaran",
+    "subscriberLabel": "5.8K SUBS",
+    "channelId": "UC4Sv52CiisJ5NFGBWM59RPA",
+    "thumbnail": "uploads/client-navkaran.webp"
   }
 ]
