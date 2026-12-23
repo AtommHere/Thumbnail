@@ -351,3 +351,32 @@ dialog[open]::backdrop{animation:fade-in .25s ease}
 .project-tile.is-loading img,.project-tile.is-loading .tile-caption,.project-tile.is-loading::after{opacity:0}
 .project-tile.is-loading::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 35%,rgba(181,210,255,.13) 50%,transparent 65%) 130% 0/200% 100% no-repeat #1b2438;animation:skeleton-in .35s ease .7s backwards,skeleton-sweep 1.7s linear .7s infinite}
 @media(prefers-reduced-motion:reduce){.plane .project-tile.is-loading::before{animation:skeleton-in .01s linear .7s backwards!important}}
+
+/* Page layout: every section below the gallery shares one width, one side margin, one heading size and one vertical rhythm. */
+:root{--page:1200px;--gutter:clamp(20px,4vw,40px);--section-space:clamp(48px,6vw,88px);--heading:clamp(30px,4vw,52px)}
+.impact-section,.process-section,.site-sections{padding-inline:max(var(--gutter),calc((100% - var(--page))/2))}
+.site-sections{max-width:none}
+.clients-block,.content-section,.layers-section,.site-footer{max-width:none}
+.impact-section{padding-top:var(--section-space)}
+.impact-stat{margin-bottom:var(--section-space)}
+.clients-block h2,.section-head h2,.content-section h2{font-size:var(--heading);line-height:1.15}
+.clients-block h2{margin-bottom:clamp(32px,4vw,52px)}
+.client-card strong{font-size:clamp(12px,3.6vw,18px)}
+@media(min-width:761px){.client-card strong{font-size:clamp(14px,1.7vw,22px)}}
+@media(max-width:900px){.client-grid{column-gap:12px}}
+.section-head{display:block;margin-bottom:clamp(20px,2.5vw,32px)}
+.section-head h2{width:auto;min-height:0}
+/* Never taller than the screen, so the whole comparison can be seen while dragging. */
+.process-compare{min-height:0;width:min(100%,calc((100dvh - 48px)*16/9));min-width:min(100%,560px);margin-inline:auto}
+.content-section,.faq-section{padding-block:var(--section-space)}
+.review-controls{margin:clamp(16px,2vw,24px) 0 16px}
+.review-cards{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.review-card{min-height:200px}
+.site-footer{margin-top:0}
+@media(max-width:700px){
+  .gallery{inset:auto}
+  .motion-controls button{width:36px;min-width:36px;height:36px}
+  .about-section>img{max-width:420px;max-height:none}
+  .footer-main nav{gap:0}
+  .footer-main nav a{padding:7px 0}
+}
