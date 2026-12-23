@@ -15,6 +15,13 @@ let width, height, cardWidth, cardHeight, stepX, stepY, columns, rows;
 let tiles = [], x = 0, y = 0, goalX = 0, goalY = 0, frame = 0, lastTime = 0;
 let pointer = null, activeProject = 0, effects = true;
 let cursorX = 0, cursorY = 0, lens = 0, lensGoal = 0;
+let galleryVisible = true;
+
+// The gallery floats slowly on its own until someone drags, opens a dialog, tabs into it or pauses motion.
+function isDrifting() {
+  return effects && galleryVisible && projects.length > 0 && !pointer && !reducedMotion.matches && !document.hidden
+    && !document.querySelector('dialog[open]') && !plane.querySelector(':focus-visible');
+}
 
 // Map a rectangle onto four projected corners using a planar homography.
 function projectRectangle(points, w, h) {
@@ -128,6 +135,8 @@ function tick(time) {
   frame = 0;
   const dt = clamp(time - lastTime, 0, 40);
   lastTime = time;
+  const drifting = isDrifting();
+  if (drifting) { goalX -= dt * .018; goalY -= dt * .007; }
   const moveBlend = reducedMotion.matches ? 1 : 1 - Math.pow(.82, dt / 16.67);
   const lensBlend = reducedMotion.matches ? 1 : 1 - Math.pow(.88, dt / 16.67);
   x += (goalX - x) * moveBlend;
@@ -137,7 +146,7 @@ function tick(time) {
   if (Math.abs(goalY - y) < .1) y = goalY;
   if (Math.abs(lensGoal - lens) < .001) lens = lensGoal;
   paint();
-  if (x !== goalX || y !== goalY || lens !== lensGoal) frame = requestAnimationFrame(tick);
+  if (drifting || x !== goalX || y !== goalY || lens !== lensGoal) frame = requestAnimationFrame(tick);
 }
 
 function wake() {
@@ -182,6 +191,7 @@ function releasePointer(event, cancelled = false) {
   viewport.classList.remove('is-dragging');
   if (viewport.hasPointerCapture(event.pointerId)) viewport.releasePointerCapture(event.pointerId);
   if (!cancelled && previous.distance < 7 && previous.project !== null) openProject(previous.project);
+  wake();
 }
 viewport.addEventListener('pointerup', event => releasePointer(event));
 viewport.addEventListener('pointercancel', event => releasePointer(event, true));
@@ -196,12 +206,44 @@ $('.gallery').addEventListener('wheel', event => {
 
 const comparison = $('#comparison');
 const comparisonRange = $('#comparison-range');
-let processVersion = 0;
+let processVersion = 0, comparing = false, sweep = 0;
+let comparePosition = 50, compareGoal = 50, compareFrame = 0, compareTime = 0;
+function showComparison(position) {
+  comparePosition = position;
+  comparison.style.setProperty('--compare-position', `${position.toFixed(3)}%`);
+}
+// The handle glides to the pointer instead of jumping to it.
+function followComparison(now) {
+  const blend = reducedMotion.matches ? 1 : 1 - Math.exp(-Math.min(now - compareTime, 50) / 45);
+  compareTime = now;
+  const gap = compareGoal - comparePosition;
+  showComparison(Math.abs(gap) < .02 ? compareGoal : comparePosition + gap * blend);
+  compareFrame = comparePosition === compareGoal ? 0 : requestAnimationFrame(followComparison);
+}
+// Slides the handle across once, to show that it moves. Any input from the visitor takes over.
+function sweepComparison() {
+  const startedAt = performance.now();
+  const step = now => {
+    const progress = clamp((now - startedAt) / 3600, 0, 1);
+    const eased = progress * progress * progress * (progress * (progress * 6 - 15) + 10);
+    showComparison(50 + Math.sin(eased * Math.PI * 2) * 30);
+    comparisonRange.value = comparePosition;
+    sweep = progress < 1 ? requestAnimationFrame(step) : 0;
+  };
+  sweep = requestAnimationFrame(step);
+}
+const takeOver = () => { cancelAnimationFrame(sweep); sweep = 0; };
+comparisonRange.addEventListener('pointerdown', () => { takeOver(); comparing = true; });
+comparisonRange.addEventListener('keydown', takeOver);
+for (const type of ['pointerup', 'pointercancel']) addEventListener(type, () => { comparing = false; });
 comparisonRange.addEventListener('input', () => {
-  comparison.style.setProperty('--compare-position', `${comparisonRange.value}%`);
-  comparisonRange.setAttribute('aria-valuetext', `Showing ${comparisonRange.value}% of the before image`);
+  takeOver();
+  compareGoal = Number(comparisonRange.value);
+  if (!compareFrame) { compareTime = performance.now(); compareFrame = requestAnimationFrame(followComparison); }
+  comparisonRange.setAttribute('aria-valuetext', `Showing ${Math.round(compareGoal)}% of the before image`);
 });
 if (!reducedMotion.matches) setInterval(() => {
+  if (comparing || sweep || !effects) return;
   processVersion = (processVersion + 1) % 2;
   document.querySelectorAll('[data-process-pair]').forEach(pair => {
     const active = Number(pair.dataset.processPair) === processVersion;
@@ -211,7 +253,7 @@ if (!reducedMotion.matches) setInterval(() => {
 }, 3000);
 
 let reviews = [], reviewPage = 0;
-function renderReviews() {
+function renderReviews(direction = 0) {
   const perPage = matchMedia('(min-width: 1024px)').matches ? 3 : matchMedia('(min-width: 701px)').matches ? 2 : 1;
   const pages = Math.max(1, Math.ceil(reviews.length / perPage));
   reviewPage = clamp(reviewPage, 0, pages - 1);
@@ -233,11 +275,14 @@ function renderReviews() {
     const subs = document.createElement('small'); subs.textContent = `${review.subscribers} subscribers`;
     details.append(name, subs); author.append(avatar, details); card.append(quote, copy, author); cards.append(card);
   }
+  if (direction && !reducedMotion.matches) [...cards.children].forEach((card, index) => card.animate(
+    [{ opacity: 0, transform: `translateX(${direction * 44}px)` }, { opacity: 1, transform: 'none' }],
+    { duration: 420, delay: index * 70, easing: 'cubic-bezier(.2,.8,.2,1)', fill: 'backwards' }));
 }
-$('#review-prev').addEventListener('click', () => { reviewPage--; const perPage = matchMedia('(min-width: 1024px)').matches ? 3 : matchMedia('(min-width: 701px)').matches ? 2 : 1; reviewPage = modulo(reviewPage, Math.max(1, Math.ceil(reviews.length / perPage))); renderReviews(); });
-$('#review-next').addEventListener('click', () => { reviewPage++; const perPage = matchMedia('(min-width: 1024px)').matches ? 3 : matchMedia('(min-width: 701px)').matches ? 2 : 1; reviewPage = modulo(reviewPage, Math.max(1, Math.ceil(reviews.length / perPage))); renderReviews(); });
+$('#review-prev').addEventListener('click', () => { reviewPage--; const perPage = matchMedia('(min-width: 1024px)').matches ? 3 : matchMedia('(min-width: 701px)').matches ? 2 : 1; reviewPage = modulo(reviewPage, Math.max(1, Math.ceil(reviews.length / perPage))); renderReviews(-1); });
+$('#review-next').addEventListener('click', () => { reviewPage++; const perPage = matchMedia('(min-width: 1024px)').matches ? 3 : matchMedia('(min-width: 701px)').matches ? 2 : 1; reviewPage = modulo(reviewPage, Math.max(1, Math.ceil(reviews.length / perPage))); renderReviews(1); });
 fetch('reviews.json').then(response => response.json()).then(data => { reviews = data; renderReviews(); }).catch(() => { $('#review-page').textContent = 'Reviews unavailable'; });
-addEventListener('resize', renderReviews);
+addEventListener('resize', () => renderReviews());
 
 function renderClients(clients) {
   const grid = $('#client-grid');
@@ -252,6 +297,7 @@ function renderClients(clients) {
   for (const [index, client] of [...clients].sort((a, b) => subscriberCount(b) - subscriberCount(a)).entries()) {
     const card = document.createElement('a');
     card.className = 'client-card';
+    card.style.setProperty('--i', index % 7);
     if (index >= 7) { card.hidden = true; extraCards.push(card); }
     card.href = 'https://www.youtube.com/channel/' + encodeURIComponent(client.channelId);
     card.target = '_blank';
@@ -274,6 +320,7 @@ function renderClients(clients) {
   invite.rel = 'noopener noreferrer';
   invite.setAttribute('aria-label', 'Connect with Atomm on Discord');
   invite.className = 'client-card client-card--invite';
+  invite.style.setProperty('--i', 7);
   const addMark = document.createElement('span');
   addMark.className = 'client-invite-mark';
   addMark.setAttribute('aria-hidden', 'true');
@@ -446,10 +493,11 @@ $('#next').addEventListener('click', () => moveBy(-stepX, 0));
 $('#motion-toggle').addEventListener('click', event => {
   effects = !effects;
   lensGoal = 0;
+  document.documentElement.classList.toggle('motion-paused', !effects);
   const button = event.currentTarget;
   button.setAttribute('aria-pressed', String(!effects));
-  button.setAttribute('aria-label', effects ? 'Pause pointer effects' : 'Resume pointer effects');
-  button.title = effects ? 'Pause pointer effects' : 'Resume pointer effects';
+  button.setAttribute('aria-label', effects ? 'Pause motion' : 'Resume motion');
+  button.title = effects ? 'Pause motion' : 'Resume motion';
   button.querySelector('path').setAttribute('d', effects ? 'M9 5v14M15 5v14' : 'M8 5l11 7-11 7z');
   wake();
 });
@@ -489,6 +537,8 @@ async function loadProjects() {
     status.textContent = projects.length ? '' : 'No projects yet. Add a thumbnail in your Atomm admin panel.';
     if (!columns) measure();
     else paint();
+    plane.classList.add('is-ready');
+    wake();
     if (searchDialog.open) renderSearch();
     if (projectDialog.open) {
       const index = projects.findIndex(project => project.id === currentId);
@@ -505,10 +555,14 @@ async function loadProjects() {
 addEventListener('resize', measure);
 loadProjects();
 setInterval(() => { if (!document.hidden) loadProjects(); }, 30000);
-document.addEventListener('visibilitychange', () => { if (!document.hidden) loadProjects(); });
+document.addEventListener('visibilitychange', () => { if (!document.hidden) { loadProjects(); wake(); } });
+plane.addEventListener('focusout', wake);
+document.querySelectorAll('dialog').forEach(dialog => dialog.addEventListener('close', wake));
 if (hireCta && 'IntersectionObserver' in window) {
   const galleryObserver = new IntersectionObserver(([entry]) => {
     hireCta.hidden = entry.isIntersecting;
+    galleryVisible = entry.isIntersecting;
+    if (galleryVisible) wake();
   }, { threshold: 0 });
   galleryObserver.observe(viewport);
 }
@@ -523,4 +577,27 @@ if (!reducedMotion.matches) {
   };
   if ('requestIdleCallback' in window) requestIdleCallback(loadDecorativeBackground, { timeout: 2200 });
   else setTimeout(loadDecorativeBackground, 1200);
+}
+
+// Sections animate in the first time they are reached. Without JavaScript or with reduced motion, everything is simply visible.
+if (!reducedMotion.matches && 'IntersectionObserver' in window) {
+  const reveal = (selector, className, threshold = .2) => {
+    const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      observer.unobserve(entry.target);
+      entry.target.classList.add('is-in');
+      // Reviews are rebuilt on resize, which would otherwise replay their entrance.
+      if (entry.target.id === 'review-cards') setTimeout(() => entry.target.classList.remove('reveal-group', 'is-in'), 1500);
+    }), { threshold });
+    document.querySelectorAll(selector).forEach(element => { element.classList.add(className); observer.observe(element); });
+  };
+  reveal('#clients-title, #process-title, .content-section h2, .layers-intro, .layers-promo, .about-section p, .social-chips', 'reveal');
+  reveal('.about-section > img', 'reveal-photo');
+  reveal('#client-grid, #review-cards, .layers-cards, .faq-list', 'reveal-group', .05);
+  const sweepObserver = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) return;
+    sweepObserver.disconnect();
+    if (effects) sweepComparison();
+  }, { threshold: .55 });
+  sweepObserver.observe(comparison);
 }

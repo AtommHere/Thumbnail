@@ -73,7 +73,7 @@
           <button id="next">Continue <span aria-hidden="true">→</span></button>
         </nav>
         <div class="motion-controls">
-          <button id="motion-toggle" aria-label="Pause pointer effects" title="Pause pointer effects" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg></button>
+          <button id="motion-toggle" aria-label="Pause motion" title="Pause motion" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg></button>
           <button id="reset" aria-label="Reset gallery view" title="Reset gallery view"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 2 8M4 4v6h6"/></svg></button>
         </div>
       </footer>
@@ -126,7 +126,7 @@
         </div>
         <div class="process-compare__labels" aria-hidden="true"><span>Before</span><span>After</span></div>
         <div class="process-compare__divider" aria-hidden="true"><span class="process-compare__handle">↔</span></div>
-        <input class="process-compare__input" id="comparison-range" type="range" min="0" max="100" value="50" aria-label="Compare the before and after thumbnail" aria-valuetext="Showing 50% of the before image" />
+        <input class="process-compare__input" id="comparison-range" type="range" min="0" max="100" step="any" value="50" aria-label="Compare the before and after thumbnail" aria-valuetext="Showing 50% of the before image" />
       </div>
     </section>
 
