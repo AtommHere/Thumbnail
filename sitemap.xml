@@ -1,6 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.atomstudios.in/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <image:image><image:loc>https://www.atomstudios.in/uploads/0d2d409b-d3b3-4167-abb3-092a896a67a5.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.atomstudios.in/uploads/f08d2e9f-e4ff-4373-acef-22355bbf3b2e.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.atomstudios.in/uploads/96ae504d-1ea5-4728-9031-dc63ceddfae7.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.atomstudios.in/uploads/99f93589-26f5-435c-8068-c69f273ac23b.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.atomstudios.in/uploads/a4c15c1a-4520-4592-af10-10df28365b53.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.atomstudios.in/uploads/c0d7199a-82c2-43ca-8fc5-7bba1e3defd9.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.atomstudios.in/uploads/45524e7b-37ad-497f-bc25-f7623d61d04e.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.atomstudios.in/uploads/96762378-f8f0-4892-980e-f3ed8b637a78.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.atomstudios.in/uploads/ab58601b-81d7-469a-95b2-ec41aa05f8be.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.atomstudios.in/uploads/2e538a02-7cbd-42ea-9a39-ab006d4fbed1.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.atomstudios.in/uploads/24f0716c-ae05-4b58-8764-0dfb93e6f2fb.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.atomstudios.in/uploads/92030573-08c3-4367-83e1-ac67846a0db0.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.atomstudios.in/uploads/0ec9c44f-669e-4e78-8847-b73b1db90ff0.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.atomstudios.in/uploads/e2c2b802-5257-409b-8d49-c27f629fe000.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.atomstudios.in/uploads/609c4112-5880-4001-8ee2-ca10442b9e35.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.atomstudios.in/uploads/10997198-b961-43c6-9ac1-25abb2055c65.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.atomstudios.in/images/process-after.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.atomstudios.in/images/process-after-v2.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.atomstudios.in/images/atomm-profile.webp</image:loc></image:image>
   </url>
 </urlset>
