@@ -1,4 +1,7 @@
+User-agent: OAI-SearchBot
+Allow: /
+
 User-agent: *
 Allow: /
 
-Sitemap: https://atommhere.github.io/Thumbnail/sitemap.xml
+Sitemap: https://www.atomstudios.in/sitemap.xml
