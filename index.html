@@ -159,14 +159,26 @@
       </section>
       <section id="mdh" class="layers-section" aria-labelledby="layers-title">
         <div class="layers-top">
-          <div class="layers-intro"><p class="layers-label"><span class="layers-label-mark" aria-hidden="true"></span> FOR MINECRAFT THUMBNAIL DESIGNERS</p><h2 id="layers-title" class="layers-heading">Behind the Layers.</h2>
-            <p class="layers-copy">Want to see more of my work? Head over to my X (formerly Twitter) to explore my latest 3D renders, custom thumbnails, and behind-the-scenes projects! Check out the full gallery <a class="layers-gallery-link" href="https://x.com/AtomOffical" target="_blank" rel="noreferrer">here</a></p></div>
-          <div class="layers-promo"><a class="layers-cta" href="https://x.com/AtomOffical" target="_blank" rel="noreferrer"><span class="layers-x-mark"><img src="images/x-logo-custom.webp" alt="X logo" /></span> Explore My Twitter <span aria-hidden="true">↗</span></a><p class="layers-note">Follow me on X for the latest 3D renders, custom thumbnails, and behind-the-scenes work.</p></div>
+          <h2 id="layers-title" class="layers-heading">Behind the Layers.</h2>
+          <p class="layers-copy">Drag to pull a thumbnail apart. Switch a layer off to see what it was doing.</p>
         </div>
-        <div class="layers-cards">
-          <div class="layers-card"><span class="layers-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="14" height="14" rx="2"/><path d="M8 20h10a2 2 0 0 0 2-2V8M6 16l4-4 3 3 3-3"/></svg></span><span class="layers-card-copy"><strong>Original projects</strong><small>Minecraft thumbnail design</small></span><span class="layers-card-arrow" aria-hidden="true">↗</span></div>
-          <div class="layers-card"><span class="layers-ps-icon" aria-hidden="true">Ps</span><span class="layers-card-copy"><strong>PSD files</strong><small>Inside my Photoshop projects</small></span><span class="layers-card-arrow" aria-hidden="true">↗</span></div>
-          <div class="layers-card"><span class="layers-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 9 4.5-9 4.5-9-4.5L12 3ZM3 12l9 4.5 9-4.5M3 16.5l9 4.5 9-4.5"/></svg></span><span class="layers-card-copy"><strong>Creative resources</strong><small>For your next creation</small></span><span class="layers-card-arrow" aria-hidden="true">↗</span></div>
+        <div class="layers-body">
+          <div>
+            <div class="layers-stage" id="layers-stage">
+              <div class="layers-stack" id="layers-stack" aria-hidden="true"></div>
+              <img class="layers-whole" src="images/layers/army.webp" alt="" width="1280" height="720" loading="lazy" decoding="async" />
+              <button class="layers-arrow layers-arrow--back" id="layers-back" type="button" aria-label="Previous thumbnail"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+              <button class="layers-arrow layers-arrow--next" id="layers-next" type="button" aria-label="Next thumbnail"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><svg class="layers-timer" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="28" pathLength="1"/></svg></button>
+            </div>
+            <label class="layers-drag"><span>Together</span><input id="layers-pull" type="range" min="0" max="100" step="any" value="0" aria-label="Pull the thumbnail apart" /><span>Apart</span></label>
+          </div>
+          <div>
+            <div class="layers-list">
+              <p class="layers-list-head"><span>Layers</span><span id="layers-count"></span></p>
+              <ul id="layers-rows"></ul>
+            </div>
+            <a class="layers-more" href="https://x.com/AtomOffical" target="_blank" rel="noreferrer">See more on X <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
       </section>
       <section id="about" class="content-section about-section" aria-labelledby="about-title">

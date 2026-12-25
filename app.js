@@ -516,7 +516,8 @@ document.addEventListener('keydown', event => {
   if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k' && !document.querySelector('dialog[open]')) {
     event.preventDefault(); openSearch(); return;
   }
-  if (document.querySelector('dialog[open]') || event.altKey || event.ctrlKey || event.metaKey) return;
+  // Past the gallery, or on a slider, these keys keep their normal job.
+  if (!galleryVisible || event.target.closest?.('input') || document.querySelector('dialog[open]') || event.altKey || event.ctrlKey || event.metaKey) return;
   const moves = { ArrowLeft: [stepX * .7, 0], ArrowRight: [-stepX * .7, 0], ArrowUp: [0, stepY * .7], ArrowDown: [0, -stepY * .7] };
   if (moves[event.key]) { event.preventDefault(); moveBy(...moves[event.key]); }
   else if (event.key === 'Home') { event.preventDefault(); resetView(); }
@@ -594,6 +595,195 @@ if (!reducedMotion.matches) {
   else setTimeout(loadDecorativeBackground, 1200);
 }
 
+// Behind the Layers: each thumbnail opens into its layers, listed here from back to front.
+// images/layers/<id>.webp is the finished thumbnail and <id>-<layer>.webp is one of its layers. The last layer is drawn in CSS from tint and at.
+const layerSets = [
+  { id: 'army', tint: '214 40 255', at: '50% 27%', alt: 'Finished Minecraft thumbnail: a character in black holds a purple mace between two armies, with a castle in a purple cave behind', layers: [
+    ['cave', 'Cave', 'Vines and webs, far away'], ['castle', 'Castle', 'Frames the character’s head'], ['armies', 'Armies', 'Both rows lead to the middle'],
+    ['character', 'Character', 'Cut out, so it stays sharp'], ['', 'Colour and light', 'Purple glow, dark edges']] },
+  { id: 'lucky', tint: '255 206 84', at: '47% 38%', alt: 'Finished Minecraft thumbnail: an orange character with a pickaxe stands on a lucky block high above the land', layers: [
+    ['world', 'World', 'Tiny, so it feels far below'], ['mist', 'Mist', 'Softens the ground'], ['blocks', 'Lucky blocks', 'Gold, so they stand out'],
+    ['character', 'Character', 'Big and in the middle'], ['', 'Colour and light', 'Warm glow, dark edges']] },
+  { id: 'runner', tint: '255 246 214', at: '24% 12%', alt: 'Finished Minecraft thumbnail: a red character runs away from a huge crowd between stone towers', layers: [
+    ['sky', 'Sky', 'Blue, so the red stands out'], ['towers', 'Towers', 'Add height and depth'], ['crowd', 'Crowd', 'The reason to run'],
+    ['character', 'Character', 'Huge, so you see it first'], ['', 'Colour and light', 'Bright daylight']] },
+];
+{
+  const section = $('#mdh'), stage = $('#layers-stage'), stack = $('#layers-stack'), rows = $('#layers-rows');
+  const pull = $('#layers-pull'), back = $('#layers-back'), next = $('#layers-next'), count = $('#layers-count');
+  const smooth = 'cubic-bezier(.2,.8,.2,1)', depth = layerSets[0].layers.length;
+  const wait = ms => new Promise(resolve => setTimeout(resolve, reducedMotion.matches ? 0 : ms));
+  const pictures = {};
+  let whole = stage.querySelector('.layers-whole');
+  let current = 0, turn = 0, started = false, closing = false, touched = false, auto = true;
+  let open = 0, goal = 0, tiltX = 0, tiltY = 0, aimX = 0, aimY = 0, last = 0, running = false;
+
+  const picture = name => pictures[name] ??= (async () => {
+    const image = new Image(1280, 720);
+    image.src = `images/layers/${name}.webp`;
+    try { await image.decode(); } catch (error) { delete pictures[name]; throw error; }
+    return image;
+  })();
+  const loadLayers = set => Promise.all(set.layers.filter(([file]) => file).map(([file]) => picture(`${set.id}-${file}`)));
+
+  stack.innerHTML = layerSets[0].layers.map(([file], i) => `<div class="layers-pane" style="--z:${i - 2}"><div class="layers-sheet">${file && '<img alt="" decoding="async" />'}</div><span class="layers-tag"></span></div>`).join('');
+  rows.innerHTML = layerSets[0].layers.map(([file], i) => `<li><button class="layers-row" type="button" data-layer="${i}" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="2.8"/><path d="M4 20 20 4"/></svg><span class="layers-mini">${file && '<img alt="" loading="lazy" decoding="async" />'}</span><span><strong></strong><small></small></span></button></li>`).reverse().join('');
+  const rowOf = i => rows.children[depth - 1 - i].firstElementChild;
+
+  // Fills the list, then the layers themselves, for one thumbnail.
+  const fillRows = set => {
+    section.style.setProperty('--tint', set.tint);
+    section.style.setProperty('--at', set.at);
+    count.textContent = `${layerSets.indexOf(set) + 1} / ${layerSets.length}`;
+    set.layers.forEach(([file, name, note], i) => {
+      const row = rowOf(i);
+      row.setAttribute('aria-pressed', 'true');
+      row.querySelector('strong').textContent = name;
+      row.querySelector('small').textContent = note;
+      if (file) row.querySelector('img').src = `images/layers/${set.id}-${file}.webp`;
+    });
+  };
+  const fillStack = set => set.layers.forEach(([file, name], i) => {
+    const pane = stack.children[i];
+    pane.classList.remove('is-off');
+    pane.querySelector('.layers-tag').textContent = name;
+    if (file) pane.querySelector('img').src = `images/layers/${set.id}-${file}.webp`;
+  });
+
+  const draw = () => {
+    const shown = [...stack.children].map(pane => !pane.classList.contains('is-off'));
+    stack.style.setProperty('--o', open.toFixed(4));
+    stack.style.setProperty('--t', Math.max(0, open * 4 - 3).toFixed(3));
+    stack.style.transform = `translateY(${(-4.5 * open).toFixed(3)}%) rotateX(${((tiltX - 15.5) * open).toFixed(3)}deg) rotateY(${((tiltY - 36) * open).toFixed(3)}deg) scale(${(1 - .2 * open).toFixed(4)})`;
+    // Fully together with every layer on, the finished thumbnail itself is shown.
+    whole.style.opacity = shown.every(Boolean) ? Math.max(0, 1 - open / .06) : 0;
+    stage.style.setProperty('--gap', shown[0] ? 0 : Math.max(0, 1 - open * 4));
+    stage.classList.toggle('is-flat', !shown[depth - 1]);
+    if (!touched) pull.value = open * 100;
+    pull.style.setProperty('--p', `${pull.value}%`);
+    pull.setAttribute('aria-valuetext', `${Math.round(pull.value)}% apart`);
+  };
+  const tick = now => {
+    const blend = reducedMotion.matches ? 1 : 1 - Math.exp(-Math.min(50, now - last) / 150);
+    last = now;
+    open += (goal - open) * blend; tiltX += (aimX - tiltX) * blend; tiltY += (aimY - tiltY) * blend;
+    running = Math.abs(goal - open) + (Math.abs(aimX - tiltX) + Math.abs(aimY - tiltY)) / 40 > .0008;
+    if (!running) { open = goal; tiltX = aimX; tiltY = aimY; }
+    draw();
+    if (running) requestAnimationFrame(tick);
+  };
+  const move = () => { if (!running) { running = true; last = performance.now(); requestAnimationFrame(tick); } };
+  // Resolves when the layers are back together, or when something newer has started.
+  const together = id => new Promise(resolve => { const check = () => open < .02 || id !== turn ? resolve() : requestAnimationFrame(check); check(); });
+  // The ring on the next arrow is the timer: when it is full, the thumbnail changes. CSS pauses it.
+  const timer = on => {
+    next.classList.remove('is-timing');
+    if (on && !reducedMotion.matches) { void next.offsetWidth; next.classList.add('is-timing'); }
+  };
+  // Once a visitor uses the slider or the list, it stops changing by itself until they press an arrow.
+  const takeOver = () => { auto = false; timer(false); if (closing) { closing = false; turn++; } };
+  const lift = i => {
+    const active = i >= 0 && open > .3;
+    stack.classList.toggle('is-picking', active);
+    [...stack.children].forEach((pane, n) => pane.classList.toggle('is-lifted', active && n === i));
+  };
+
+  // Shows the finished thumbnail for a moment, then pulls it apart.
+  async function present() {
+    const id = turn;
+    try { await loadLayers(layerSets[current]); } catch { return; }
+    await wait(900);
+    if (id !== turn || touched) return;
+    goal = 1; move(); timer(auto);
+    const following = layerSets[modulo(current + 1, layerSets.length)];
+    Promise.all([picture(following.id), loadLayers(following)]).catch(() => {});
+  }
+  async function change(step, byItself = false) {
+    const id = ++turn;
+    timer(false);
+    if (byItself) {
+      closing = true; goal = 0; move();
+      await together(id);
+      if (id !== turn) return;
+      closing = false;
+    } else auto = true;
+    const target = modulo(current + step, layerSets.length), set = layerSets[target];
+    stage.classList.add('is-busy');
+    const finished = await picture(set.id).catch(() => null);
+    if (id !== turn) return;
+    stage.classList.remove('is-busy');
+    if (!finished) { goal = 1; move(); return; }
+    current = target;
+    const card = finished.cloneNode();
+    card.className = 'layers-whole'; card.alt = set.alt;
+    back.before(card);
+    stage.classList.add('is-leaving');
+    lift();
+    count.setAttribute('aria-live', byItself ? 'off' : 'polite');
+    fillRows(set);
+    if (!reducedMotion.matches) {
+      [...rows.children].forEach((item, i) => item.firstElementChild.animate([{ opacity: 0, transform: `translateX(${step * 18}px)` }, { opacity: 1, transform: 'none' }], { duration: 340, delay: i * 45, easing: smooth, fill: 'backwards' }));
+      await card.animate([{ opacity: 0, transform: `translateX(${step * 14}%) scale(.96)` }, { opacity: 1, transform: 'none' }], { duration: 480, easing: smooth }).finished.catch(() => {});
+      if (id !== turn) return;
+    }
+    stage.querySelectorAll('.layers-whole').forEach(old => { if (old !== card) old.remove(); });
+    whole = card; touched = false; open = goal = 0;
+    fillStack(set); draw();
+    stage.classList.remove('is-leaving');
+    present();
+  }
+
+  back.addEventListener('click', () => change(-1));
+  next.addEventListener('click', () => change(1));
+  next.addEventListener('animationend', event => { if (event.animationName === 'layers-timer') change(1, true); });
+  pull.addEventListener('input', () => { takeOver(); touched = true; goal = pull.value / 100; move(); });
+  rows.addEventListener('click', event => {
+    const row = event.target.closest('.layers-row');
+    if (!row) return;
+    takeOver();
+    const show = row.getAttribute('aria-pressed') !== 'true';
+    row.setAttribute('aria-pressed', String(show));
+    stack.children[row.dataset.layer].classList.toggle('is-off', !show);
+    if (!show) lift();
+    draw();
+  });
+  const liftRow = event => { const row = event.target.closest('.layers-row'); if (row?.getAttribute('aria-pressed') === 'true') lift(Number(row.dataset.layer)); };
+  rows.addEventListener('pointerover', event => { if (event.pointerType === 'mouse') liftRow(event); });
+  rows.addEventListener('focusin', event => { if (event.target.matches(':focus-visible')) liftRow(event); });
+  for (const type of ['pointerleave', 'focusout']) rows.addEventListener(type, () => lift());
+  stage.addEventListener('pointermove', event => {
+    if (event.pointerType !== 'mouse' || !effects || reducedMotion.matches) return;
+    const box = stage.getBoundingClientRect();
+    aimY = ((event.clientX - box.left) / box.width - .5) * 14; aimX = (.5 - (event.clientY - box.top) / box.height) * 9;
+    move();
+  });
+  stage.addEventListener('pointerleave', () => { aimX = aimY = 0; move(); });
+  // On touch screens a sideways swipe over the picture changes it too.
+  let swipe = null;
+  stage.addEventListener('pointerdown', event => { swipe = event.pointerType === 'touch' ? event : null; });
+  stage.addEventListener('pointerup', event => {
+    if (!swipe) return;
+    const dx = event.clientX - swipe.clientX, dy = event.clientY - swipe.clientY;
+    swipe = null;
+    if (Math.abs(dx) > 44 && Math.abs(dx) > Math.abs(dy) * 1.5) change(dx < 0 ? 1 : -1);
+  });
+
+  whole.alt = layerSets[0].alt;
+  fillRows(layerSets[0]);
+  draw();
+  const near = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) return;
+    near.disconnect();
+    fillStack(layerSets[current]);
+    loadLayers(layerSets[current]).catch(() => {});
+  }, { rootMargin: '700px' });
+  near.observe(stage);
+  new IntersectionObserver(([entry]) => {
+    section.classList.toggle('is-live', entry.isIntersecting);
+    if (entry.isIntersecting && !started) { started = true; present(); }
+  }, { threshold: .55 }).observe(stage);
+}
+
 // Sections animate in the first time they are reached. Without JavaScript or with reduced motion, everything is simply visible.
 if (!reducedMotion.matches && 'IntersectionObserver' in window) {
   const reveal = (selector, className, threshold = .2) => {
@@ -606,9 +796,9 @@ if (!reducedMotion.matches && 'IntersectionObserver' in window) {
     }), { threshold });
     document.querySelectorAll(selector).forEach(element => { element.classList.add(className); observer.observe(element); });
   };
-  reveal('#clients-title, #process-title, .content-section h2, .layers-intro, .layers-promo, .about-section p, .social-chips', 'reveal');
+  reveal('#clients-title, #process-title, .content-section h2, .layers-top, .about-section p, .social-chips', 'reveal');
   reveal('.about-section > img', 'reveal-photo');
-  reveal('#client-grid, #review-cards, .layers-cards, .faq-list', 'reveal-group', .05);
+  reveal('#client-grid, #review-cards, #layers-rows, .faq-list', 'reveal-group', .05);
   const sweepObserver = new IntersectionObserver(([entry]) => {
     if (!entry.isIntersecting) return;
     sweepObserver.disconnect();
