@@ -7,22 +7,24 @@ const plane = $('#plane');
 const searchDialog = $('#search-dialog');
 const projectDialog = $('#project-dialog');
 const contactDialog = $('#contact-dialog');
+const dialogs = [searchDialog, projectDialog, contactDialog];
 const hireCta = $('#hire-cta');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const modulo = (n, m) => ((n % m) + m) % m;
 const clamp = (n, low, high) => Math.max(low, Math.min(high, n));
-let width, height, cardWidth, cardHeight, stepX, stepY, columns, rows;
+let width, height, cardWidth, cardHeight, detail, stepX, stepY, columns, rows;
 let tiles = [], x = 0, y = 0, goalX = 0, goalY = 0, frame = 0, lastTime = 0;
 let pointer = null, activeProject = 0, effects = true;
-let cursorX = 0, cursorY = 0, lens = 0, lensGoal = 0;
+let cursorX = 0, cursorY = 0, lens = 0, lensGoal = 0, rest = 0;
 let galleryVisible = true;
 const loadedImages = new Set();
 const SKELETON_DELAY = 700; // Matches the skeleton delay in styles.css.
 
 // The gallery floats slowly on its own until someone drags, opens a dialog, tabs into it or pauses motion.
 function isDrifting() {
+  const focused = document.activeElement;
   return effects && galleryVisible && projects.length > 0 && !pointer && !reducedMotion.matches && !document.hidden
-    && !document.querySelector('dialog[open]') && !plane.querySelector(':focus-visible');
+    && !dialogs.some(dialog => dialog.open) && !(focused?.parentNode === plane && focused.matches(':focus-visible'));
 }
 
 // Map a rectangle onto four projected corners using a planar homography.
@@ -50,13 +52,15 @@ function projectPoint(px, py) {
 
 function createTile() {
   const button = document.createElement('button');
-  button.className = 'project-tile is-loading';
+  button.className = 'project-tile';
   const image = document.createElement('img');
-        image.alt = 'Minecraft thumbnail design by Atomm';
+  const tile = { button, image, index: -1, visible: null, ready: false, shiftX: 0, shiftY: 0 };
+  image.alt = 'Minecraft thumbnail design by Atomm';
   image.decoding = 'async';
   image.draggable = false;
-  image.addEventListener('load', () => { loadedImages.add(image.src); button.classList.remove('is-loading'); });
-  image.addEventListener('error', () => button.classList.remove('is-loading'));
+  const ready = () => { tile.ready = true; button.classList.remove('is-loading'); };
+  image.addEventListener('load', () => { loadedImages.add(image.src); ready(); });
+  image.addEventListener('error', ready);
   const caption = document.createElement('span');
   caption.className = 'tile-caption';
   const category = document.createElement('span');
@@ -67,27 +71,31 @@ function createTile() {
     if (event.detail === 0) openProject(Number(button.dataset.project));
   });
   plane.append(button);
-  return { button, image, category, index: -1, visible: null, lensActive: false };
+  tile.category = category;
+  return tile;
 }
 
 function measure() {
+  if (width === viewport.clientWidth && height === viewport.clientHeight) return;
   width = viewport.clientWidth;
   height = viewport.clientHeight;
   cardWidth = clamp(width / 3.12, 245, 560);
   cardHeight = cardWidth * 9 / 16;
+  // Tiles are laid out larger than they look. Their pictures stay sharp where the view bends towards you, and the browser does not draw them again at every new size.
+  detail = devicePixelRatio < 2 ? 1.5 : 1.25;
   const gap = Math.max(5, cardWidth * .014);
   stepX = cardWidth + gap;
   stepY = cardHeight + gap;
   columns = Math.ceil(width / stepX) + 3;
   rows = Math.ceil(height / stepY) + 3;
-  plane.style.setProperty('--tile-radius', `${cardWidth * .036}px`);
-  plane.style.setProperty('--tile-font', `${Math.max(17, cardWidth * .063)}px`);
-  plane.style.setProperty('--tile-mono', `${Math.max(8, cardWidth * .022)}px`);
-  plane.replaceChildren();
-  tiles = Array.from({ length: columns * rows }, createTile);
+  plane.style.setProperty('--tile-radius', `${cardWidth * .036 * detail}px`);
+  plane.style.setProperty('--tile-font', `${Math.max(17, cardWidth * .063) * detail}px`);
+  plane.style.setProperty('--tile-mono', `${Math.max(8, cardWidth * .022) * detail}px`);
+  while (tiles.length > columns * rows) tiles.pop().button.remove();
+  while (tiles.length < columns * rows) tiles.push(createTile());
   for (const tile of tiles) {
-    tile.button.style.width = `${cardWidth}px`;
-    tile.button.style.height = `${cardHeight}px`;
+    tile.button.style.width = `${cardWidth * detail}px`;
+    tile.button.style.height = `${cardHeight * detail}px`;
   }
   paint();
 }
@@ -95,15 +103,22 @@ function measure() {
 function paint() {
   const firstCol = Math.floor((-width / 2 - x) / stepX) - 1;
   const firstRow = Math.floor((-height / 2 - y) / stepY) - 1;
+  const lead = 48 + Math.min(240, Math.abs(goalX - x) + Math.abs(goalY - y));
   for (let row = 0; row < rows; row++) {
     for (let col = 0; col < columns; col++) {
       const column = firstCol + col, line = firstRow + row;
       const px = column * stepX + x, py = line * stepY + y;
       const tile = tiles[row * columns + col];
-      const visible = Math.abs(px) < width / 2 + stepX && Math.abs(py) < height / 2 + stepY;
+      const left = px - cardWidth / 2, right = px + cardWidth / 2;
+      const top = py - cardHeight / 2, bottom = py + cardHeight / 2;
+      const corners = [projectPoint(left, top), projectPoint(right, top), projectPoint(left, bottom), projectPoint(right, bottom)];
+      const edgeX = width / 2 + lead + (tile.visible ? 40 : 0), edgeY = height / 2 + lead + (tile.visible ? 40 : 0);
+      const visible = Math.min(corners[0].x, corners[2].x) < edgeX && Math.max(corners[1].x, corners[3].x) > -edgeX
+        && Math.min(corners[0].y, corners[1].y) < edgeY && Math.max(corners[2].y, corners[3].y) > -edgeY;
       if (tile.visible !== visible) {
         tile.visible = visible;
         tile.button.style.visibility = visible ? 'visible' : 'hidden';
+        tile.button.classList.toggle('is-loading', visible && !tile.ready);
         const usable = visible && projects.length > 0;
         tile.button.tabIndex = usable ? 0 : -1;
         tile.button.setAttribute('aria-hidden', String(!usable));
@@ -116,21 +131,20 @@ function paint() {
         tile.button.dataset.project = index;
         tile.button.setAttribute('aria-label', `View ${project.title}`);
         tile.image.src = project.image;
-        tile.button.classList.toggle('is-loading', !tile.image.complete && !loadedImages.has(tile.image.src));
+        tile.ready = tile.image.complete || loadedImages.has(tile.image.src);
+        tile.button.classList.toggle('is-loading', !tile.ready);
         tile.image.alt = project.title.toLowerCase() === 'untitled thumbnail'
           ? 'Minecraft thumbnail design by Atomm'
           : `${project.title} — Minecraft thumbnail by Atomm`;
         tile.category.textContent = `MINECRAFT\n${project.kind.toUpperCase()}`;
       }
-      const left = px - cardWidth / 2, right = px + cardWidth / 2;
-      const top = py - cardHeight / 2, bottom = py + cardHeight / 2;
-      const corners = [projectPoint(left, top), projectPoint(right, top), projectPoint(left, bottom), projectPoint(right, bottom)];
-      tile.button.style.transform = projectRectangle(corners, cardWidth, cardHeight);
-      if (lens > 0 || tile.lensActive) {
-        const driftX = clamp((cursorX - px) / (stepX * 1.5), -1, 1) * 9 * lens;
-        const driftY = clamp((cursorY - py) / (stepX * 1.5), -1, 1) * 9 * lens;
-        tile.image.style.transform = `translate3d(${driftX}px,${driftY}px,0) scale(1.045)`;
-        tile.lensActive = lens > 0;
+      tile.button.style.transform = projectRectangle(corners, cardWidth * detail, cardHeight * detail);
+      // Pictures lean towards the cursor. Flat, and in quarter pixels: as 3D layers of their own, every tile needed an extra drawing pass.
+      const shiftX = Math.round(clamp((cursorX - px) / (stepX * 1.5), -1, 1) * 36 * lens) / 4;
+      const shiftY = Math.round(clamp((cursorY - py) / (stepX * 1.5), -1, 1) * 36 * lens) / 4;
+      if (tile.shiftX !== shiftX || tile.shiftY !== shiftY) {
+        tile.shiftX = shiftX; tile.shiftY = shiftY;
+        tile.image.style.transform = `translate(${shiftX * detail}px,${shiftY * detail}px) scale(1.045)`;
       }
     }
   }
@@ -151,14 +165,15 @@ function tick(time) {
   if (Math.abs(goalY - y) < .1) y = goalY;
   if (Math.abs(lensGoal - lens) < .001) lens = lensGoal;
   paint();
-  if (drifting || x !== goalX || y !== goalY || lens !== lensGoal) frame = requestAnimationFrame(tick);
+  // Drifting alone is so slow that 50 to 70 steps a second look the same as every refresh of a fast screen. Dragging and the mouse get them all.
+  if (drifting && lens === lensGoal && Math.abs(goalX - x) + Math.abs(goalY - y) < 4) rest = setTimeout(() => { rest = 0; frame = requestAnimationFrame(tick); }, 12);
+  else if (drifting || x !== goalX || y !== goalY || lens !== lensGoal) frame = requestAnimationFrame(tick);
 }
 
 function wake() {
-  if (!frame) {
-    lastTime = performance.now();
-    frame = requestAnimationFrame(tick);
-  }
+  if (frame) return;
+  if (rest) { clearTimeout(rest); rest = 0; } else lastTime = performance.now();
+  frame = requestAnimationFrame(tick);
 }
 function moveBy(dx, dy) { goalX += dx; goalY += dy; wake(); }
 function resetView() {
@@ -232,23 +247,29 @@ function sweepComparison() {
     const progress = clamp((now - startedAt) / 3600, 0, 1);
     const eased = progress * progress * progress * (progress * (progress * 6 - 15) + 10);
     showComparison(50 + Math.sin(eased * Math.PI * 2) * 30);
-    comparisonRange.value = comparePosition;
     sweep = progress < 1 ? requestAnimationFrame(step) : 0;
   };
   sweep = requestAnimationFrame(step);
 }
-const takeOver = () => { cancelAnimationFrame(sweep); sweep = 0; };
+const takeOver = () => {
+  if (!sweep) return;
+  cancelAnimationFrame(sweep); sweep = 0;
+  comparisonRange.value = compareGoal = comparePosition;
+};
 comparisonRange.addEventListener('pointerdown', () => { takeOver(); comparing = true; });
 comparisonRange.addEventListener('keydown', takeOver);
 for (const type of ['pointerup', 'pointercancel']) addEventListener(type, () => { comparing = false; });
 comparisonRange.addEventListener('input', () => {
+  const value = Number(comparisonRange.value);
   takeOver();
-  compareGoal = Number(comparisonRange.value);
+  comparisonRange.value = compareGoal = value;
   if (!compareFrame) { compareTime = performance.now(); compareFrame = requestAnimationFrame(followComparison); }
   comparisonRange.setAttribute('aria-valuetext', `Showing ${Math.round(compareGoal)}% of the before image`);
 });
+let comparisonVisible = !('IntersectionObserver' in window);
+if (!comparisonVisible) new IntersectionObserver(([entry]) => { comparisonVisible = entry.isIntersecting; }).observe(comparison);
 if (!reducedMotion.matches) setInterval(() => {
-  if (comparing || sweep || !effects) return;
+  if (comparing || sweep || !effects || !comparisonVisible) return;
   processVersion = (processVersion + 1) % 2;
   document.querySelectorAll('[data-process-pair]').forEach(pair => {
     const active = Number(pair.dataset.processPair) === processVersion;
@@ -257,9 +278,10 @@ if (!reducedMotion.matches) setInterval(() => {
   });
 }, 3000);
 
-let reviews = [], reviewPage = 0;
+let reviews = [], reviewPage = 0, reviewsPerPage = 0;
+const fittingReviews = () => matchMedia('(min-width: 1024px)').matches ? 3 : matchMedia('(min-width: 701px)').matches ? 2 : 1;
 function renderReviews(direction = 0) {
-  const perPage = matchMedia('(min-width: 1024px)').matches ? 3 : matchMedia('(min-width: 701px)').matches ? 2 : 1;
+  const perPage = reviewsPerPage = fittingReviews();
   const pages = Math.max(1, Math.ceil(reviews.length / perPage));
   reviewPage = clamp(reviewPage, 0, pages - 1);
   $('#review-page').textContent = `${reviewPage + 1} of ${pages}`;
@@ -284,10 +306,11 @@ function renderReviews(direction = 0) {
     [{ opacity: 0, transform: `translateX(${direction * 44}px)` }, { opacity: 1, transform: 'none' }],
     { duration: 420, delay: index * 70, easing: 'cubic-bezier(.2,.8,.2,1)', fill: 'backwards' }));
 }
-$('#review-prev').addEventListener('click', () => { reviewPage--; const perPage = matchMedia('(min-width: 1024px)').matches ? 3 : matchMedia('(min-width: 701px)').matches ? 2 : 1; reviewPage = modulo(reviewPage, Math.max(1, Math.ceil(reviews.length / perPage))); renderReviews(-1); });
-$('#review-next').addEventListener('click', () => { reviewPage++; const perPage = matchMedia('(min-width: 1024px)').matches ? 3 : matchMedia('(min-width: 701px)').matches ? 2 : 1; reviewPage = modulo(reviewPage, Math.max(1, Math.ceil(reviews.length / perPage))); renderReviews(1); });
+const turnReviews = step => { reviewPage = modulo(reviewPage + step, Math.max(1, Math.ceil(reviews.length / fittingReviews()))); renderReviews(step); };
+$('#review-prev').addEventListener('click', () => turnReviews(-1));
+$('#review-next').addEventListener('click', () => turnReviews(1));
 fetch('reviews.json').then(response => response.json()).then(data => { reviews = data; renderReviews(); }).catch(() => { $('#review-page').textContent = 'Reviews unavailable'; });
-addEventListener('resize', () => renderReviews());
+addEventListener('resize', () => { if (fittingReviews() !== reviewsPerPage) renderReviews(); });
 
 function renderClients(clients) {
   const grid = $('#client-grid');
@@ -578,25 +601,66 @@ if (hireCta && 'IntersectionObserver' in window) {
   const galleryObserver = new IntersectionObserver(([entry]) => {
     hireCta.hidden = entry.isIntersecting;
     galleryVisible = entry.isIntersecting;
+    viewport.parentElement.classList.toggle('is-away', !galleryVisible);
     if (galleryVisible) wake();
   }, { threshold: 0 });
   galleryObserver.observe(viewport);
 }
-if (!reducedMotion.matches) {
-  const loadDecorativeBackground = () => {
-    const stylesheet = document.createElement('link');
-    stylesheet.rel = 'stylesheet';
-    stylesheet.href = './assets/background.css';
-    stylesheet.onload = () => import('./assets/background.js').catch(() => {});
-    stylesheet.onerror = () => import('./assets/background.js').catch(() => {});
-    document.head.append(stylesheet);
-  };
-  if ('requestIdleCallback' in window) requestIdleCallback(loadDecorativeBackground, { timeout: 2200 });
-  else setTimeout(loadDecorativeBackground, 1200);
-}
+// The dotted background: waves of light run slowly over a grid of dots. The canvas has one pixel per dot; styles.css turns them into dots.
+{
+  const sheet = $('#dots'), canvas = sheet.firstElementChild, context = canvas.getContext('2d', { alpha: false, willReadFrequently: true });
+  const spacing = 16, black = 10; // The sheet is #0a0a0a.
+  let across = 0, down = 0, first = 0, picture, pixels, bright, falling, rising, time = 0, last = performance.now();
 
+  const layout = () => {
+    const page = document.documentElement.clientWidth, box = sheet.getBoundingClientRect();
+    const marginX = page % spacing / 2, marginY = box.height % spacing / 2;
+    first = Math.max(0, Math.ceil((box.left - marginX - 2) / spacing));
+    across = Math.min(Math.floor(page / spacing), Math.floor((box.right - marginX + 2) / spacing)) - first + 1;
+    down = Math.floor(box.height / spacing) + 1;
+    sheet.style.setProperty('--x', `${marginX + first * spacing - box.left - spacing / 2}px`);
+    sheet.style.setProperty('--y', `${marginY - spacing / 2}px`);
+    canvas.width = across; canvas.height = down;
+    canvas.style.width = `${across * spacing}px`; canvas.style.height = `${down * spacing}px`;
+    picture = context.createImageData(across, down);
+    pixels = new Uint32Array(picture.data.buffer);
+    falling = new Float32Array(across + down); rising = new Float32Array(across + down);
+    // A few dots always shine at full strength.
+    bright = Uint8Array.from(pixels, (_, k) => {
+      const spark = Math.sin((first + k % across) * 12.34) * Math.cos(Math.floor(k / across) * 56.78);
+      return spark > .98 ? 101 : spark < -.98 ? 93 : 0;
+    });
+    draw();
+  };
+  const draw = () => {
+    for (let n = 0; n < across + down; n++) {
+      const up = n + first - down;
+      falling[n] = .5 * Math.sin((n + first) * .1 + time * .2);
+      rising[n] = .5 * Math.sin(up * .1 + time * .8) + Math.sin(up * .05 + time * .8);
+    }
+    for (let row = 0, k = 0; row < down; row++) {
+      for (let col = 0; col < across; col++, k++) {
+        const wave = falling[col + row] + rising[col - row + down] - .1;
+        const level = wave <= 0 ? black : bright[k] || black + 121 * Math.min(.6, wave * .8);
+        pixels[k] = 0xff000000 + (level | 0) * 0x010101;
+      }
+    }
+    context.putImageData(picture, 0, 0);
+  };
+  layout();
+  addEventListener('resize', layout);
+  // 25 small steps a second look the same as redrawing for every screen refresh.
+  setInterval(() => {
+    const now = performance.now(), passed = Math.min(now - last, 100);
+    last = now;
+    if (!effects || document.hidden || reducedMotion.matches) return;
+    time += passed * .0016;
+    draw();
+  }, 40);
+}
 // Behind the Layers: each thumbnail opens into its layers, listed here from back to front.
-// images/layers/<id>.webp is the finished thumbnail and <id>-<layer>.webp is one of its layers. The last layer is drawn in CSS from tint and at.
+// images/layers/<id>.webp is the finished thumbnail and <id>-<layer>.webp is one of its layers, with a preview of it in images/layers/small.
+// The last layer is drawn in CSS from tint and at.
 const layerSets = [
   { id: 'army', tint: '214 40 255', at: '50% 27%', alt: 'Finished Minecraft thumbnail: a character in black holds a purple mace between two armies, with a castle in a purple cave behind', layers: [
     ['cave', 'Cave', 'Vines and webs, far away'], ['castle', 'Castle', 'Frames the character’s head'], ['armies', 'Armies', 'Both rows lead to the middle'],
@@ -640,7 +704,7 @@ const layerSets = [
       row.setAttribute('aria-pressed', 'true');
       row.querySelector('strong').textContent = name;
       row.querySelector('small').textContent = note;
-      if (file) row.querySelector('img').src = `images/layers/${set.id}-${file}.webp`;
+      if (file) row.querySelector('img').src = `images/layers/small/${set.id}-${file}.webp`;
     });
   };
   const fillStack = set => set.layers.forEach(([file, name], i) => {
